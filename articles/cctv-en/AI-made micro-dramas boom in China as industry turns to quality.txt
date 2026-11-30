@@ -1,0 +1,63 @@
+TITLE:
+AI-made micro-dramas boom in China as industry turns to quality
+
+PUBLISHED:
+2026-11-30
+
+SOURCE:
+CCTV English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.cctv.com/2026/11/30/ARTI21TtKEQztR3WtgdHyEi8261130.shtml
+
+ARTICLE TEXT:
+Staff members produce micro-dramas with the assistance of AI at the Dazhi Film and Television Base in Zhengzhou, central China's Henan Province, on April 9, 2026. (Xinhua/Ren Zhuoru)
+
+by Xinhua writer Zhang Yunlong
+
+BEIJING,
+
+Nov. 29 (Xinhua) -- Some 490,000 micro-dramas were released online in
+
+China in the first nine months of 2026 -- about 15 times the full-year
+
+tally for 2025 -- and more than 90 percent of these new titles were made
+
+with artificial intelligence (AI), according to a report unveiled at a
+
+major event in Beijing. Yet, by one industry executive's count, only
+
+about 0.5 percent became hits.
+
+That gap between what AI can produce and what audiences actually want to watch was a recurring theme at the 2026 Beijing International Audiovisual Conference, held on Nov. 26-27. Officials, platform executives, technologists and scholars grappled with a question: when a drama can be made so quickly and cheaply, what makes it worth watching?
+
+Micro-dramas, short serialized shows made mainly for phone screens, have more than 850 million cumulative users nationwide, according to the report released by the Beijing Netcasting Services Association. The genre has been identified as an emerging form of cultural industry in the outline of China's 15th Five-Year Plan (2026-2030), it said.
+
+Beijing accounts for about 60 percent of China's micro-drama output value. The city's own output rose from 33.6 billion yuan (5 billion U.S. dollars) in 2024 to 58.5 billion yuan in 2025 and is forecast to top 70 billion yuan this year, while the national total is projected to exceed 120 billion yuan.
+
+AI has powered much of that growth. Beijing had registered 223 large AI models with regulators by midyear, 12 of which are capable of generating video, the report said. But the report also acknowledged a side effect: AI has lifted output but also lowered the share of breakout hits and intensified competition.
+
+"The micro-drama industry has climbed its first mountain -- whether dramas can be made at scale -- and now faces a second: whether they can make money," said Huang Qiang, vice president of Kunlun Tech.
+
+Only about 2,450 of the 490,000 micro-dramas, or 0.5 percent, became hits, Huang said. Good AI tools do not guarantee good content: in Kunlun's own experience, even with the best video models, the success rate of turning a batch of 100 AI-generated clips into one good drama has never exceeded 20 percent, a shortfall he attributed to misaligned production workflows rather than the models themselves.
+
+Officials stressed that technology must go hand in hand with guidance. Fu Mingdong, deputy head of the Academy of Broadcasting Science under the National Radio and Television Administration, said recommendation algorithms should not chase clicks alone, since deciding which content gets traffic is itself a form of guidance. Major micro-drama platforms have also removed large numbers of vulgar and formulaic titles and set up funds for high-quality live-action productions, the report said.
+
+Local authorities in Beijing are encouraging the sector's development. The Beijing Economic-Technological Development Area in the city's southeast is home to the capital's first operational "token factory," which supplies creators with AI computing resources measured in tokens, the basic units AI models process. The area also offers vouchers for computing power, models and tokens to lower costs for small studios.
+
+Haidian District is developing an AI-and-audiovisual cluster around the Beijing Film Academy. Huairou District launched a micro-drama pitching and investment season this April and has opened a new "film capital" experience center that offers AI "cloud tours."
+
+On the content side, Beijing's "Chasing Light" international micro-drama contest drew 1,206 entries this year. The contest selected 100 outstanding projects, 64 of which have already been picked up by platforms. A showcase of the 100 works on seven platforms runs through Feb. 26, 2027.
+
+Several speakers said that as AI makes production cheap and widely available, what remains scarce is human judgment, including the choice of stories, aesthetic taste and cultural understanding.
+
+Cai Yiming, chief technology officer of animation and AI technology company Zhongying Niannian, said the key question for the much-discussed "one-person company" model, in which a single creator uses AI to do the work of a studio, is whether it can deliver high-quality content rather than the homogenized, low-quality work now flooding short-video platforms.
+
+What creators need, Cai said, is not more standalone tools but a complete, controllable and editable production system. Because no AI model can yet plan narrative and visual language with precision, human involvement remains essential, he said. "AI is no longer mainly about cutting costs; what the industry pursues now is controllability, high quality and new forms of content," he added.
+
+Jia Yao, editor-in-chief of Huace Film & TV (Beijing), said that the company's in-house AI model can assess a 1.2-million-character novel's adaptation potential in about half an hour, work that once took editors much longer. The time saved, he said, lets creators put more energy into character, emotion and cultural understanding.
+
+Huang of Kunlun Tech made a similar point about taste. AI can produce a hundred images, but choosing the right one is something only people can do, he said. "AI amplifies the taste of its users but cannot substitute for human taste."
