@@ -1,0 +1,33 @@
+TITLE:
+World's first 20-ton-payload uncrewed cargo aircraft enters engineering phase in NW China
+
+PUBLISHED:
+2026-11-30 20:31:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202611/1375349.shtml
+
+ARTICLE TEXT:
+Photo: Xi'an Fabu
+The world's first 20-ton-payload uncrewed cargo aircraft has officially entered the engineering development stage, with a demonstration aircraft now under development, China's special mission aircraft manufacturer the Shaanxi Aircraft Industry (Group) Corp announced last week, according to a release published by Xi'an Fabu, the official WeChat account of the Xi'an city government on Sunday. 
+The development of the Huanying 60 marks a major breakthrough for China in the field of large unmanned cargo aircraft. A Chinese analyst said on Monday that the latest development could fundamentally upgrade China's air logistics system into one that features uncrewed and intelligent operations both on the ground and in the air. 
+Large, medium and small uncrewed cargo aircraft could work together to build a more efficient, faster, safer and more reliable logistics network, the expert noted.
+The Huanying 60 boasts impressive specifications. It has a maximum takeoff weight of about 61 tons, with a maximum payload of 20 tons. Its range extends to 4,500 kilometers and the aircraft has a cruise speed of 500-550 kilometers per hour, placing it at an internationally advanced level among heavy uncrewed platforms, according to the release.
+Notably, the Huanying 60 has an upward-hinged nose cargo door designed to accommodate oversized and irregular freight such as extra-long wind turbine blades and large precision machine tools.
+The uncrewed aircraft can complete in just a few hours border-area supply missions that would take trucks two days and two nights, the company said.
+Compared with conventional cargo aircraft, uncrewed cargo aircraft can significantly reduce operating costs by eliminating the need for onboard pilots and related life-support equipment. They can also support more frequent flights without being constrained by pilots' working hours, provided the aircraft itself meets safety and technical requirements, Wang Ya'nan, editor-in-chief of Beijing-based Aerospace Knowledge magazine, told the Global Times on Monday.
+"A 60-ton-class aircraft with a payload capacity of 20 tons has considerable potential in China's logistics market. It could serve a wide range of needs, including bulk cargo transportation and the delivery of specialized industrial equipment," Wang said.
+The expert noted that the project has a solid industrial foundation as the Shaanxi Aircraft Industry (Group) Corp has long been a major base for China's transport aircraft manufacturing and has accumulated extensive experience in the design and production of transport aircraft, including the Y-8 and Y-9 series. 
+"Developing a 60-ton-class uncrewed transport aircraft at the company is a natural extension of its existing technological expertise and industrial capabilities, rather than an entirely new undertaking," Wang said.
+Building a pilotless transport aircraft that can take off, land and deliver cargo safely is technologically challenging. Designers have to meet extremely demanding autonomous flight control requirements, while exploring from scratch airworthiness certification rules for a 60-ton-class civil uncrewed transport aircraft, Chinese analysts noted.
+Key technologies include autonomous flight, intelligent obstacle avoidance, and unmanned control of four turboprop engines and propellers. "We must keep pace with artificial intelligence so the aircraft can follow preset routes while generating intelligent guidance commands for emergencies," local domestic portal sxdaily.com.cn cited Lin Jianwu, a senior official from the Xi'an UAV Industry Innovation and Development Alliance, as saying.
+Lin said China must keep smart flight and obstacle-avoidance control in its own hands and push forward control of turboprops.
+With the government treating low-altitude logistics as a strategic emerging industry, the Huanying 60 is set to bring air speed and lower unit costs into a wider logistics network as firms are eyeing regional aircraft to conduct cross-city services, hub transfers and emergency cargo deliveries, sxdaily.com.cn reported, citing an expert.
+"The engineering implementation of the aircraft means that preliminary engineering assessments and design validation have been completed, including conceptual verification and related experiments, and the project has now entered the demonstration development stage. The next step will involve developing experimental prototypes and conducting ground tests and flight trials," Wang said.
+Safety is a critical factor in the development of the low-altitude economy. Unmanned aircraft can follow predetermined routes and strictly comply with air traffic control instructions, reducing the risks associated with human operation. As long as the aircraft platform is safe and the technology is reliable, they can support high-frequency transportation, Wang said.

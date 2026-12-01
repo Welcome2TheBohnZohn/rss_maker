@@ -1,0 +1,22 @@
+TITLE:
+Nvidia drama a stress test of AI financing in US
+
+PUBLISHED:
+2026-12-01
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/01/WS6b0e0747e4b03ebf8519f837.html
+
+ARTICLE TEXT:
+For 11 days, the world's most valuable chip company had no captain. Then, late on Nov 23, Nvidia's board unanimously voted to reinstate Jensen Huang as president, CEO and board member of the company.
+By the closing bell in the United States, the stock had surged 31.48 percent, adding roughly $952 billion in market value in a single session — the largest one-day gain for a US company on record.
+But the rally lasted only a day. Nvidia fell 5.86 percent on Nov 24 and about 3.9 percent on Wednesday, shedding about $500 billion in market value over two sessions.
+But looking past the stock ticker, the episode was less a story about one individual than a stress test of the financing structure of artificial intelligence in the US.
+America's AI boom increasingly rests on the foundations of debt, guarantees and vendor financing — making the risk of a market bubble large — while China's AI chain relies more on parent-company cash flow and the diverse industrial application of the technology, experts and company executives said.
+Huang's return offered only a brief lift across China's AI supply chain. It did not alter the logic of the need for substitution by domestic chips, due to persistent US export controls. The comeback also failed to fully ease global investor concerns over the mounting costs of the US AI buildout or fears of a potential slowdown, they added.

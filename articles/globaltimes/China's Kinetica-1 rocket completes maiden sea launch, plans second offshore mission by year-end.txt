@@ -1,0 +1,35 @@
+TITLE:
+China's Kinetica-1 rocket completes maiden sea launch, plans second offshore mission by year-end
+
+PUBLISHED:
+2026-12-01 10:33:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375395.shtml
+
+ARTICLE TEXT:
+Photos: Courtesy of CAS China
+China's Kinetica-1 commercial carrier rocket successfully completed its maiden sea launch on Tuesday, sending three satellites into a Sun-synchronous orbit (SSO) at an altitude of more than 1,100 kilometers from waters off South China's Guangdong Province. The rocket's developer, CAS Space, plans to conduct a second sea launch before the end of 2026 to further verify its high-frequency launch capabilities, the Global Times learned from the company.
+The Kinetica-1 Y17 carrier rocket carried three satellites of the Tiangang system's first group, which will primarily be used to conduct high-precision navigation augmentation experiments based on low Earth orbit satellites.
+The mission marked the 17th flight of the Kinetica-1 rocket and the establishment of a combined land- and sea-based launch capability for the solid-propellant rocket.
+Lu Dan, a chief designer of the Kinetica-1 rocket, told the Global Times that sea launches offer advantages in both safety and orbital flexibility.
+By placing rocket debris drop zones in uninhabited waters, offshore launches can reduce potential risks to populated areas and infrastructure. Mobile offshore launch platforms also allow launch locations and directions to be selected according to specific satellite mission requirements, overcoming some of the limitations imposed by fixed land-based launch sites, Lu said.
+However, platform movements caused by waves and the corrosive marine environment present additional engineering challenges.
+Dou Xu'an, deputy chief designer of the Kinetica-1 rocket, told the Global Times that the development team introduced a new anti-tipping device featuring a passive unlocking mechanism, reducing the risk of unlocking failure caused by control system malfunctions.
+To protect precision equipment against salt spray, the team also adopted a mobile air-supported insulated facility. Compared with conventional steel structures, the facility doubles thermal insulation performance, weighs two-thirds less and reduces overall costs by about 80 percent, according to Dou.
+Another technical challenges lies in ensuring accurate orbital insertion from a moving launch platform.
+"We cannot calm the waves, but we can develop solutions adapted to offshore launches," Wu Weiping, another deputy chief designer of the rocket, told the Global Times.
+Wu said the team adopted moving-base self-alignment and dynamically integrated navigation technologies, supported by thousands of trajectory simulations and more than 10,000 Monte Carlo simulations, as well as upgrades to flight control and tracking systems, to ensure accurate orbital insertion under complex maritime conditions.
+The mission also saw the first operational application of a mobile integrated launch mount designed for 100-ton-class solid-propellant rockets.
+Combined with horizontal testing during transportation and optimized alignment procedures, the new equipment enables rocket-related operations between the completion of final assembly and testing, and final liftoff to be accomplished within 48 hours, Dou said.
+"We plan to conduct a second sea launch before the end of this year to verify our capability for high-frequency offshore launch delivery," Dou said.
+Through optimization in model and production, the annual production capacity of Kinetica-1 has reached 30 rockets. Its launch schedule currently extends into the second half of 2027, according to the company.
+The three satellites launched on Tuesday were jointly developed by Huoyan and Beijing-based MinoSpace. Equipped with navigation augmentation, inter-satellite communication and routing payloads, they will conduct technology verification and communication experiments in orbit.
+With Tuesday's mission, the Kinetica-1 has successfully delivered 122 satellites into space, making it the only Chinese commercial rocket model to have launched more than 100 satellites, according to CAS Space.
+The broader Kinetica rocket family has conducted 19 launches, successfully delivering one spacecraft and 142 satellites into space, with a combined orbital payload mass of nearly 28 tons.

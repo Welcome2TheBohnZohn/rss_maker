@@ -7,202 +7,179 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:59:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:47:25 +0000</lastBuildDate>
     <item>
-      <title>UNEP official hails China's climate role, experience</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0cb101e4b03ebf8519f457.html</link>
-      <description>Published: 2026-11-30
+      <title>China unveils 3D tech for atomic plants</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0e1ff5e4b03ebf8519f8db.html</link>
+      <description>Published: 2026-12-01
 
-China's experience in restoring forests and rapidly expanding clean energy offers valuable lessons for countries seeking to cut emissions without undermining natural ecosystems, said Martin Krause, director of the United Nations Environment Programme's Climate Change Division.
-China has pursued two priorities that are increasingly being linked in global climate policy: protecting and expanding forest coverage, and developing renewable energy and other clean technologies, Krause said in an exclusive interview with China Daily on the sidelines of the UN climate change conference in Antalya, Turkiye, which concluded on Nov 22.
-"The world actually needs to learn from China on how you have done it," he said, referring to China's reforestation efforts and its progress in wind power, renewable energy and electric transport.
-His comments came as the countries which met in Antalya work to implement two road maps launched by the Brazilian presidency of the previous UN climate conference. One focuses on transitioning away from fossil fuels, while the other addresses deforestation and forest degradation. The conference in Antalya concluded without an overarching deal, despite nearly 48 hours of overtime talks.
-The two road maps should not be treated as separate agendas, Krause said. Rapid emissions reductions and the protection and restoration of forests must advance together.
-Krause said that forests and oceans play an important role as natural carbon sinks. If forests continue to disappear, the world will have less capacity to remove carbon dioxide from the atmosphere.
-Krause said that China's reforestation of large areas over the past two to three decades was important not only for carbon absorption, but also for biodiversity conservation, water regulation and other ecosystem services.
-China has also embraced renewable energy technologies and clean transport, he said.
-The two priorities highlighted by the international road maps were already being pursued in China for many years before the road maps were introduced globally, he added.
-"What is clear to us and to many is that we need to pursue these two goals" at the same time, Krause stressed.
-He said that economic and financial incentives would be essential to achieving these goals. Simply telling communities, companies and investors not to cut down forests would not be enough, he said.
-Creating incentives
-Governments need to create incentives that make forest protection economically viable and encourage the private sector to participate.
-He cited the UNFCCC Framework, REDD+, as one example of how financial incentives can support forest protection. REDD stands for reducing emissions from deforestation and forest degradation. The "+"covers conserving and enhancing forest carbon stocks and sustainably managing forests. Under the framework, developing countries can seek payments for verified results.
-Mountains, river valleys, glaciers and forests provide valuable services to society, he said, but these services are often not properly valued because they are not directly monetized.
-Putting an economic value on ecosystem services could create market incentives to maintain natural systems, he said.
-Krause called for greater international cooperation based on the exchange of experience, technologies and knowledge in all directions.
-Countries should learn from one another regardless of whether they are classified as being from the "North" or the "South", he said. Effective innovations and examples can emerge from developing countries and be shared with other developing countries or with industrialized countries.
-Krause pointed to cooperation between China and Brazil as one example, noting that the two countries have worked together on scientific exchange, knowledge sharing and cooperation between universities.
-He also said that China was playing an active role in supporting African countries in their energy transition. Chinese partners were contributing ideas, technologies and, in some cases, financial resources, particularly in clean and renewable energy, he said.
-However, technology transfer alone would not be enough. Countries also need an enabling environment that includes appropriate policies, regulations, technical standards and financial services, Krause said.
-A complete system should include product standards, as well as access to suitable technologies and financing from banks and companies, including low-interest and concessional loans for startup businesses.
-Not every country needs to become a manufacturing hub for solar photovoltaic products, he added. Technologies can either be developed domestically or imported, depending on each country's specific circumstances.
-Krause also emphasized the role of scientific cooperation. China's experience could help other countries better understand the value of forests in terms of carbon storage and ecosystem services, he said.
-He suggested that Chinese universities and research institutions strengthen exchanges with African countries and other developing nations to build a shared understanding of the importance of forests and natural systems.
-As a science-based organization, Krause said that the UNEP attaches great importance to the scientific foundation of climate policies and their implementation.
-The financing challenge remains substantial. Krause said one assessment estimated that about $84 billion was flowing annually into forest conservation in a broad sense, including afforestation, while the actual need was about $300 billion.
-Krause said that the gap was part of a broader shortfall in financing for adaptation and resilience. If warming continues and natural systems deteriorate, the costs of adapting to a warmer world will rise sharply.
-houliqiang@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0cb101e4b03ebf8519f457.html</guid>
+China launched its first independently controllable 3D plant design software for the nuclear power sector in Beijing on Sunday, marking a pivotal step toward self-reliance in the "source tools" of nuclear engineering and underscoring the country's push to secure core industrial software.
+Named Heshu Longchen, the platform was jointly developed by China National Nuclear Corp and the China Academy of Building Research. The breakthrough extends China's nuclear self-reliance from core equipment and control systems upstream to the earliest stage of plant design, strengthening the resilience of the country's nuclear industrial and supply chains.
+Regarded as the foundational tool of nuclear engineering, 3D design software defines a power station's buildings, equipment layouts and piping networks, generating core data used across a facility's entire life cycle.
+While China has ranked first globally in nuclear construction scale for 19 consecutive years and achieved self-reliance in core equipment and digital control systems, the sector had long depended on foreign design software, said CNNC.
+Tightening overseas procurement restrictions, data security demands and the international expansion of homegrown third-generation reactors such as Hualong One have made domestic substitution an urgent strategic priority for the industry's long-term growth, it said.
+Capable of handling full-plant models with tens of millions of components, the software matched leading foreign rivals in startup speed and layout responsiveness during tests on a 500,000-component project model, said CNNC.
+Refined to rigorous nuclear industry standards, Heshu Longchen is also expected to expand into conventional power, oil and petrochemicals, offering a unified domestic platform adaptable across multiple heavy industries, it said.
+Data released by the National Energy Administration reveal that the country's nuclear power generation reached approximately 467 billion kilowatt-hours in 2025, drastically cutting standard coal use and reducing carbon dioxide emissions.
+Looking ahead, China's nuclear footprint is set to expand significantly. The China Nuclear Energy Association estimates that with socioeconomic demand for energy and electricity providing ample room for the development of nuclear power, China's installed nuclear power capacity is expected to reach 200 million kilowatts by 2040.
+According to Ye Xiaoning, a senior engineer at the new energy department of the State Grid Energy Research Institute, as computing power drives sustained, rapid growth in electricity loads, data centers need round-the-clock power that is both dependable and clean.
+Nuclear power is well-positioned to meet this demand, emerging as a viable new choice for delivering stable, zero-carbon electricity to the digital economy, he said.
+zhengxin@chinadaily.com.cn</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0e1ff5e4b03ebf8519f8db.html</guid>
     </item>
     <item>
-      <title>Liuli artistry a glass apart, a joy to behold</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0cb309e4b03ebf8519f45e.html</link>
-      <description>Published: 2026-11-30
+      <title>Interpol members adopt tool to track illegal assets</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0e1c10e4b03ebf8519f882.html</link>
+      <description>Published: 2026-12-01
 
-A pale blue figurine sits under museum lights, drawing crowds who lean in for a closer look at the China Ceramics and Glass Museum in Zibo, Shandong province. Its translucent liuli body catches light, casting soft ripples like moonlight on still water.
-Delicate floral reliefs curl across its rounded crown and layered skirt. This is Mega Royal Molly 400% Glow of Moonlit Waves, a limited-edition collaboration between Pop Mart and the Zibo Xu Yuezhu Colored Glass Art Museum.
-Made from liuli, China's intricate colored glass, this technically demanding collectible sold out immediately when it went online on Oct 23.
-Liuli is famously unforgiving. At peak firing heat hitting 1,400 C, molten glass flows wildly. Even a tiny miscalculation of temperature or time can make delicate limbs sag, warp or melt completely.
-"We underestimated how demanding this project would be," said Xu Lei, 37, general manager of the Xu Yuezhu art museum, who oversaw the entire development and production process.
-"There is a world of difference between achieving 99 percent complete and achieving perfect 100-percent quality," he said.
-Traditional liuli craftsmanship follows the natural flow of molten glass, favoring solid, rounded forms that are far easier to control during firing, he said.
-To pull off Molly's fine, detailed features, the team went all in on trial-and-error work. Their very first furnace batch brought almost nothing usable. Out of roughly 1,000 test pieces, only around 100 passed inspection.
-The team spent two years running repeated tests, refining venting structures and building custom molds before clearing the core technical hurdles six months ahead of launch.
-This modern-day win builds upon centuries-old know-how. The liuli-making craft of Boshan, a district of Zibo, was inscribed on the national intangible cultural heritage list in 2014. Xu Yuezhu, a master artisan in this field, has practiced the craft for more than 40 years.
-Fine Boshan liuli goes through multiple manual stages including batching, melting, blowing, shaping, carving and painting. Artisans bend hot glass into graceful curves, bold vivid colors and subtle flowing shapes, pushing hot-forming craftsmanship to impressive heights.
-For Xu Lei, the Pop Mart tie-in means much more than one hotselling toy.
-"This opens up a brand-new creative track. It gets more young people curious about liuli, and may even bring new talent into this craft community," he said.
-Wu Ningning, director of the Ceramics and Glass Industry Service Center of Boshan, regards intellectual property partnerships as a core strategy to keep ancient crafts relevant to modern audiences.
-"We want ancient crafts to move with the times, and IP collaboration is one major way we make that happen," she said.
-Nearly 1,000 intangible heritage workshops now operate across Zibo. Young practitioners make up 35 percent of the local ceramic and liuli workforce, and the artistic liuli sector generates nearly 100 million yuan ($15 m) in annual revenue.
-The craft also shines on big national stages. A liuli installation of 21 glass blooms representing APEC economies wowed international guests at a recent cultural showcase in Shenzhen, Guangdong province.
-One of the joys of visiting Zibo is how accessible liuli shopping can be with prices spanning widely for casual tourists and serious collectors alike.
-Many local shops add hands-on fun to the experience. At one store run by Ma Luyao, visitors can try shaping molten glass over an open flame themselves before choosing small keepsakes to take home.
-"We get around 100 guests every day during holidays," Ma said.
-"I first saw Zibo liuli clips on social media and immediately fell for them. These ornaments glow so beautifully and have such lovely designs," said a tourist surnamed Meng from Beijing.
-"I am grabbing several pieces — some to display at home, others as gifts for family and friends," she said.
-zhaoruixue@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0cb309e4b03ebf8519f45e.html</guid>
+Global policing leaders approved on Monday Interpol's Silver Notice, a tool designed to help track illegal assets, and called for stronger cross-border cooperation at the 94th session of Interpol's General Assembly in the Hong Kong Special Administrative Region.
+China also announced that it would provide 10,000 training opportunities for law enforcement personnel from developing countries over the next three years, as part of its commitment to international police and security cooperation.
+The four-day assembly, which began on Monday, is being held in the Hong Kong SAR for the first time and has brought together police chiefs and senior law enforcement officials from across Interpol's membership.
+Following a review of its pilot program, launched in early 2025, the assembly approved the Silver Notice for use by all Interpol members on Monday afternoon. The initiative enables authorities to circulate alerts and requests for information on illegal assets worldwide, helping to trace and recover them.
+Addressing the opening ceremony, Interpol Secretary-General Valdecy Urquiza described China as a long-term strategic partner of the organization. Against a backdrop of geopolitical tensions and pressure on multilateralism, international cooperation is an operational necessity, he said.
+Urquiza said Interpol would uphold its neutrality and transcend political differences, using the assembly to strengthen cross-border partnerships and promote new tools such as the Silver Notice.
+Chinese State Councilor and Minister of Public Security Wang Xiaohong said China has actively participated in and promoted international law enforcement cooperation and global security governance, demonstrating its commitment as a responsible major country.
+Traditional transnational crimes remain serious, while emerging offenses, including telecom fraud and online gambling, are spreading rapidly, Wang said. The misuse of new technologies such as artificial intelligence and drones has accelerated the shift toward networked and intelligent crime, while legal gaps and imbalances in global security governance remain challenges, he added.
+Wang reaffirmed China's willingness to deepen practical cooperation with other countries within the Interpol framework, guided by the concept of common, comprehensive, cooperative and sustainable security.
+He said China would promote cooperation to address shared challenges, innovation to strengthen security governance and the rule of law to uphold fairness and justice. China will also provide 10,000 training opportunities for law enforcement personnel from developing countries and regions over the next three years.
+China has a track record of supporting law enforcement capacity-building in the developing world. A police training center established in Fujian province in 2023 has invited more than 600 officers from Pacific island countries to China for training and exchanges, according to the Ministry of Public Security. The ministry has also dispatched police advisory teams to Pacific island states.
+Wang said China would continue supporting Interpol by expanding capacity-building assistance for developing members, helping more professionals from developing countries and regions take up positions at the organization, and working with other members on crime trend analysis and global law enforcement operations.
+Hong Kong Chief Executive John Lee Ka-chiu said the gathering places Hong Kong at the center of international dialogue on security and law enforcement cooperation.
+Lee stressed the need for stronger international collaboration as rapidly evolving crimes challenge conventional policing methods. No jurisdiction, however capable, can independently tackle threats that cross borders in an instant, he said.
+He also highlighted Rapid, an AI-powered analytical engine developed by Hong Kong police to track, analyze and counter cross-border digital threats. The system recently supported an Interpol operation targeting phishing links.
+wanqing@chinadailyhk.com</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0e1c10e4b03ebf8519f882.html</guid>
     </item>
     <item>
-      <title>Pakistani PM lauds astronaut's mission</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0cad83e4b03ebf8519f449.html</link>
-      <description>Published: 2026-11-30
+      <title>Preservation push seeks to save historical map</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0de692e4b03ebf8519f7fa.html</link>
+      <description>Published: 2026-12-01
 
-Pakistani Prime Minister Shehbaz Sharif held a video call on Saturday with Pakistan Air Force Wing Commander Muhammad Zeeshan Ali, the first Pakistani to reach orbit, hailing his space journey as a national achievement and a milestone in China-Pakistan relations.
-Speaking from the Islamabad headquarters of Pakistan's Space and Upper Atmosphere Research Commission, Sharif congratulated Ali, an experienced pilot from the PAF, on becoming the first foreign astronaut to board China's Tiangong space station, while also conveying his sincere greetings to Ali's fellow astronauts from China.
-Sharif said that 2026 marks the 75th anniversary of the establishment of diplomatic relations between Pakistan and China, adding that Ali's milestone mission demonstrates the enduring friendship between the two countries and proves that the Pakistan-China all-weather strategic cooperative partnership has reached an unprecedented height.
-Together with two Chinese astronauts, Ali took off in the Shenzhou XXIV spaceship on Wednesday morning from Jiuquan Satellite Launch Center in northwestern China. The crew entered the Tiangong space station on Wednesday afternoon, joining three Chinese astronauts from the Shenzhou XXIII mission who had already spent six months in space.
-Ali carried out several tasks related to China-Pakistan joint scientific experiments during his multiday flight, and is scheduled to return to Earth with two Chinese crew members of the Shenzhou XXIII mission.
-In his video call with the Pakistani astronaut, Sharif also thanked China for supporting Pakistan's participation in the nation's space exploration program.
-"This unparalleled action will forever be engraved in the hearts of the Pakistani people," he said.
-During the call, Ali said that he felt deeply honored to become the first Pakistani astronaut to fly around the Earth and the first foreign astronaut to enter the Chinese space station.
-He said that his work aboard the Chinese space station was progressing smoothly and he was making every effort to fulfill his duties and complete his scientific research work.
-Ali encouraged Pakistani youths to study hard and achieve excellence in the fields of science and technology.
-He expressed hope that the next generation of Pakistani astronauts, engineers and scientists will travel even further into space and explore for the betterment of humanity.
-zhaolei@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0cad83e4b03ebf8519f449.html</guid>
+A fundraising effort is underway to help restore a vital piece of geographical knowledge from 16th century China that has pride of place in the collection of London's Royal Geographical Society, or RGS.
+The Kunyu Wanguo Quantu map, which can be dated back to as early as 1644 because of its mention of the Qing Dynasty (1644-1911), is a derivation of a map first produced in 1602 by an Italian missionary to China, Matteo Ricci, the first westerner allowed into the Forbidden City, along with several local scholars and craftsmen, including editors Li Zhizao and Li Yingshi.
+The map shows five continents — Africa, which it calls Libya, Europe, Asia, America, and an unexplored southern land known as Magellanica, and also four oceans — the Atlantic, Indian, Pacific, and Arctic.
+Ricci introduced European-style cartography to the imperial court and Chinese scholars then inverted this knowledge on a new map, putting China at its center.
+Several examples of the original 1602 map still exist in Asia, and there are two versions of the updated six-panel woodblock print from 1644 in European collections — one in Vienna, and this one in London.
+"It's often touted as the first Chinese map made on western projections", Katherine Parker, cartographic collection manager at the RGS, told China Daily.
+"It has long been seen as a hybrid, but scholars more recently have tried to reclaim the Chinese element. Ricci introduced the European style and helped with some of the drafting, but there are about 20 artisans and scholars who took the idea and ran with it … then they also created others, stemmed off this (map) — hundreds of other Chinese people were involved in the creation of these."
+Mapmaking was just one example of Chinese technology that had already been coming to Europe long before this meeting of minds, via the Silk Road, but it is the fusion of the two cartographic traditions and localization that make this piece so valuable.
+"What European mapmakers tend to do is to compile knowledge, likewise the Chinese take all the geographic theories, compare and contrast them," Parker explained. "They grasped the mathematical underpinning of projection and inverted it, so they put the Pacific Ocean in the middle of the map rather than the Atlantic, because that was more important to them."
+The global geography displayed, she added, "is very recognizable — on any Chinese map from this period, China is the most densely-known part, so that's very detailed, and, as we get further away, the knowledge is more continental and less specific".
+"Chinese and European scribal culture at the time was much more similar than people would think," Parker said. "Scholars who start to work with these maps are very interested in taking what Europeans know, holding it up to what Chinese scholars say, and taking that knowledge forward."
+The space around the central map leaves room on the page for astronomical charts, and the producers of the map benefitted from imperial patronage, and also a general public interest in the new knowledge.
+"There are surviving records (from the time) saying that people brought their own paper to have copies made from the printing blocks, and the very fact we get multiple states of (the maps) shows there was popularity beyond the limits of the royal court — there was wider interest," she said.
+It was one of these maps that ended up in the RGS archives, bought in 1858 from a medical missionary called William Lockhart, who was one of the first people to introduce Western medicine to China. In 1844, Lockhart founded what went on to become the modern day Renji Hospital in Shanghai.
+Despite being nearly 400 years old, the print is still in good enough condition to be on display at the RGS building in Kensington, West London, but a recent preliminary inquiry revealed the full extent of the restoration work that is needed.
+A program called the Big Give, which is run by the grant-giving National Lottery, means that for a limited time in December, any public donations toward restoration work will be matched by funding from the National Lottery.
+"The map is made of East Asian paper, which is without doubt the best paper to have an object on, and it's fronted and backed in silk, which for nearly 400 years has bound the papers together, but now it's fraying and pulling ink with it," Parker explained. "This year, we took it off the wall for the first time since it was hung in the 1930s, and it was assessed by conservators who can see where cleaning and repair need to happen.
+"There are minimal areas of loss, and our goal, if we can fundraise, is to clean and repair it, but not to add back, as that loss is part of its story. If it's repaired, we can rehang in a better, more protective frame, and it could be on the wall for several more generations."
+julian@mail.chinadailyuk.com</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0de692e4b03ebf8519f7fa.html</guid>
     </item>
     <item>
-      <title>Lijiang's 'music spa' hits all the right notes</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0d4111e4b03ebf8519f758.html</link>
-      <description>Published: 2026-11-30
+      <title>Yunnan Delights EP 6: A green feast rooted in mountain wisdom</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0e0008e4b03ebf8519f80c.html</link>
+      <description>Published: 2026-12-01
 
-Lijiang has it all. In one courtyard, you can enjoy Baisha Fine Music, hailed as a "living fossil" of Chinese classical music, English-language stand-up comedy, Chinese and international folk songs, and even a Yunnan-style dance circle to round off the experience. Soak up the vibes and spend a day here!</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0d4111e4b03ebf8519f758.html</guid>
+A feast served entirely on banana leaves, with no bowls or chopsticks needed — welcome to the signature green leaf feast of the Jingpo people!
+Pai Mabao, an inheritor of this culinary tradition, forages for fresh ingredients in the mountains and prepares them using time-honored techniques, from pounding ingredients to wrapping food in banana leaves and roasting them over an open fire.
+From remote mountain villages to diplomatic banquets, this green leaf feast showcases the Chinese people's time-honored culinary traditions and wisdom in making the most of nature's bounty.
+Join China Daily reporter Yan An in Dehong, Southwest China's Yunnan province, and discover the authentic flavors of the mountains. Tune in to the 6the episode of our Yunnan Delights series!</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0e0008e4b03ebf8519f80c.html</guid>
     </item>
     <item>
-      <title>Xi urges advancing rule of law to a higher level in China</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0d4677e4b03ebf8519f772.html</link>
-      <description>Published: 2026-11-30
+      <title>Golden harvest brings flavor of season to Chinese tables</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0e063ae4b03ebf8519f830.html</link>
+      <description>Published: 2026-12-01
 
-BEIJING -- President Xi Jinping has underscored efforts to advance the building of a socialist country under the rule of law at a higher level.
-Xi, also general secretary of the Communist Party of China (CPC) Central Committee and chairman of the Central Military Commission, made the remarks in a recent instruction on work related to publicity and education on the rule of law.
-Xi stressed the importance of upholding and strengthening the leadership of the CPC, promoting socialist rule of law, and enforcing a system of responsibility for popularizing legal knowledge.
-Efforts should be made to advance lifelong education on the rule of law for citizens, continuously improve officials' ability to act in accordance with the law, and enhance public awareness of the rule of law, Xi noted.
-He called for fostering a sound social atmosphere in which everyone respects, learns about, observes, and applies the law.
-Xi's instruction was conveyed at a national meeting on work related to publicity and education on the rule of law on Monday.
-Zhao Leji, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and chairman of the National People's Congress Standing Committee, attended and addressed the meeting.
-Zhao said that, guided by Xi Jinping Thought on the Rule of Law, positive results have been achieved in work related to publicity and education on the rule of law, laying a solid foundation for comprehensively advancing law-based governance in the new era.
-He called for continuously improving the quality of such work and further implementing the system of lifelong education on the rule of law for citizens, while enhancing officials' awareness of the rule of law and their ability to perform duties in accordance with the law.
-Zhao also stressed the importance of integrating public legal education into the entire process of legislation, law enforcement, judicial work and legal services.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0d4677e4b03ebf8519f772.html</guid>
+When Zhou Liying traveled in November to Jiangdong village in Tengchong, Yunnan province, she found herself walking beneath ancient ginkgo trees, the ripe fruit lying scattered over a thick carpet of fallen leaves.
+"When the fan-shaped canopy turns bright gold, it only takes the slightest of breezes or a gentle shake of a branch to make the fruit fall," Zhou said.
+Popularly known as "ginkgo village", Jiangdong is home to more than 40,000 ginkgo trees, the oldest of which has been standing for over 1,300 years.
+The fruit harvest peaks around xiao xue, or Minor Snow, one of China's "24 solar terms", which fell on Nov 22 this year. Enveloped by the crisp mountain air, the village comes alive with visitors gathering fallen fruit in bamboo baskets.
+For Zhou, however, the ginkgo harvest offered more than a golden autumn landscape.
+The local cuisine was a highlight of her trip.
+"The roasted ginkgo nuts were remarkably tender. Once peeled, they revealed a beautiful jade-green color with a texture that was both soft and slightly chewy," she said.
+What impressed her most was chicken stewed with ginkgo nuts, a signature dish of Huang Gangjin, a 55-year-old chef in the village.
+According to Huang, preparing the stew begins with slow-cooking chicken over a wood fire in traditional vessels for two to three hours. Timing is crucial when adding the nuts, he said.
+"If you put them in too early, they turn mushy and lose their crunch," Huang explained.
+Over nearly two decades of cooking in the kitchen of Guoping Farmhouse, the family-run restaurant he started in 2007, Huang has created an autumn menu around ginkgo nuts, turning what falls from the trees in his courtyard into the defining taste of the season.
+Across China, ginkgo nuts, commonly known as baiguo, have long held a treasured place in food culture and traditional dietary practices. According to the Compendium of Materia Medica, compiled by Ming Dynasty (1368-1644) physician Li Shizhen, cooked ginkgo nuts benefit the lungs, relieve coughs and asthma, and help regulate urination.
+Across different regions, local climates and culinary habits have also shaped distinct methods of preparing the seasonal ingredient.
+In Taixing in East China's Jiangsu province, ginkgo fruit is prized for its plump shape and glutinous texture, and is often ground into dough or folded into fillings to make ginkgo noodles and wontons.
+Farther north in Shandong province, ginkgo takes on a sweeter form in shili yinxing, a classic dish of Kong Family Cuisine. Its name, meaning "poetry and rites ginkgo", is associated with the Shili Hall at Confucius' former residence. To make the dish, cooked ginkgo nuts are heated with honey over a low flame until the sauce reduces and the nuts take on a golden, amber-like appearance.
+However, the seasonal delicacy calls for moderation. Ginkgo nuts contain naturally occurring toxins that can interfere with the absorption of vitamin B6. They should never be eaten raw, and it is suggested that healthy adults consume no more than 10 a day, and children and older adults no more than three.
+Back in Jiangdong, ginkgo trees are more than a source of seasonal food — they embody a deep family bond. Growing beside homes and across family fields, they are cherished as symbols of longevity and prosperity, carefully protected across generations.
+For Huang the chef, that bond is personal.
+"I am an authentic farmer of ginkgo village, and my young grandson is already the 25th generation of our family living here," Huang said. "Our ginkgo trees grow right in front of and behind our homes, and on our own land. They are woven into our family life."
+guojiatong@i21st.cn</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0e063ae4b03ebf8519f830.html</guid>
     </item>
     <item>
-      <title>Shanghai's luxury shopping image built brick by brick</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0cb9c4e4b03ebf8519f471.html</link>
-      <description>Published: 2026-11-30
+      <title>Nvidia drama a stress test of AI financing in US</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0e0747e4b03ebf8519f837.html</link>
+      <description>Published: 2026-12-01
 
-As Shanghai presses ahead with a new round of urban renewal and strives to establish itself as an international consumption hub, the city's shopping districts are upgrading or enhancing their identities and appeal.
-Multinational corporations are also gearing up to open more stores in the city — some of them flagship outlets — as consumers continue to show a strong willingness and capability to spend, senior executives and industry experts said.
-Qi Xiaozhai, vice-chairman of the Commerce Economy Association of China, said Shanghai's three-year action plan for upgrading the city's commercial districts from 2024 to 2026 had been well executed.
-The plan aims to create an international metropolitan commercial system that was balanced, appropriately scaled, comprehensive and vibrant.
-"The targets have been achieved, including keeping the total floor area of commercial buildings below 100 million square meters and introducing more than 800 new debut stores every year, which lays a solid foundation for the next three-year action plan on urban regeneration through 2028," said Qi.
-Middle Huaihai Road
-Chen Haide, a 29-year-old retail employee, said her first choice for shopping is now Middle Huaihai Road.
-"I used to favor Xujiahui or Zhongshan Park, near where I lived after moving to Shanghai five years ago. But around 2024, I gradually began to realize that Middle Huaihai Road was becoming an increasingly interesting place to shop and explore," she said.
-Chen's impression has grown stronger since last year, as more multinational corporations and domestic retailers opened new stores along the road, turning it into a competitive hot spot for customers frequenting offline retailers.
-Popular Chinese brands such as Songmont and Pane, along with international companies including Nike and Adidas, have upgraded existing stores or opened new ones. Newcomers have made the area's retail scene more diverse, attracting both domestic consumers and inbound tourists, Chen said.
-Japanese lifestyle company Muji has reaffirmed its presence on Middle Huaihai Road. During the ninth China International Import Expo, which concluded in early November, the brand announced the development of a new flagship store on the street.
-China is Muji's largest market outside Japan, and the company recorded growth in both revenue and profit in the Chinese mainland during the 2026 fiscal year.
-Muji established a wholly owned subsidiary in Shanghai in 2005 and opened its first Chinese mainland store in West Nanjing Road the same year. The company now operates more than 50 stores in Shanghai.
-"China has a highly open and developed market environment. More importantly, it is a market with a rich cultural heritage and a strong industrial foundation, both of which have supported Muji's continuous growth in the country," said Horiguchi Kenta, chief executive officer of Muji China, who is also executive officer of Muji's parent company Ryohin Keikaku.
-As part of its expansion of brick-and-mortar retail operations in China over the past two years, US-based lingerie retailer Victoria's Secret &amp; Co opened its new Shanghai flagship store in late September, returning to Middle Huaihai Road, where it opened its first flagship store in China in 2017.
-After operating in China for 10 years, Victoria's Secret is stepping up its expansion and expects to have more than 70 stores across the country by year-end.
-"China remains a key driver for our international business and continues to represent a meaningful growth opportunity," Hillary Super, CEO of Victoria's Secret, said earlier this year.
-Japanese apparel brand Uniqlo officially unveiled its new global flagship store in Shanghai on Oct 30, marking an important milestone in its long-term commitment to the Chinese market.
-"This place is still full of energy. It's a bit different from 13 years ago, but what has not changed is that it is still full of vitality and business life. So we wanted to reopen here and provide even better service," said Huang Jiaying, marketing director of Uniqlo China.
-After operating in China for more than two decades, the Japanese brand regards China as an important market globally and a key driver of innovation and growth, Huang said.
-Covering about 2,800 square meters, the three-story store has significantly upgraded its products and space and provides a wider range of services than the previous global flagship store.
-Zhong Huiyong, an associate professor at Shanghai Jiao Tong University's Antai College of Economics and Management, said the strong interest shown by international brands demonstrated Middle Huaihai Road's long-term market value as one of Shanghai's core commercial districts, following the upgrades in recent years.
-"As a well-established commercial district, Middle Huaihai Road has a distinctive Shanghai-style cultural atmosphere, which makes it highly attractive to brands," said Zhong.
-Flagship stores are not only places to sell products but also platforms for showcasing brand image, launching new products, offering unique services, and gaining direct insights into consumer needs, he said.
-"The recent changes in the brand mix along Middle Huaihai Road also reflect consumers' more diverse requirements for product quality, design, price, and lifestyle. The competitiveness of a mature commercial district does not lie in keeping the same brands forever but in continuously adjusting its retail offerings to meet evolving consumer needs," Zhong added.
-West Nanjing Road
-West Nanjing Road resonates with consumers through its rich history. Laid out in 1862, the area became Shanghai's first Western-style road and has long been one of the city's trendiest destinations.
-More than 2,000 international brands now operate there. Among the latest additions is The Louis, which opened last year as a distinctive landmark combining exhibitions, fine dining and retail. It has so far attracted visitors from 106 countries and regions.
-Shaped like a boat, The Louis boasts a 1,600-square-meter three-story floor space, 114.5 meters long and 30 meters high, consisting of retail outlets, Le Cafe Louis Vuitton and the Louis Vuitton Visionary Journeys exhibition.
-This year, West Nanjing Road became the nation's first business district to record annual retail sales exceeding 101 billion yuan ($15.13 billion), putting it on a par with leading international shopping precincts such as the Champs-Elysees in Paris, Fifth Avenue in New York and Oxford Street in London.
-The momentum has continued, with retail sales at 14 key commercial properties rising nearly 18 percent year-on-year in the first half of this year. The district also ranked first in the Chinese mainland for retail rents among comparable shopping areas, the Shanghai Observer reported.
-Among the many shopping destinations available, Zhangyuan on West Nanjing Road is a special place, said Chen.
-"The buzz generated by The Louis, together with a series of retail adjustments and the introduction of experiential and immersive spaces, makes Zhangyuan a really fun place," Chen said.
-Since 2022, Zhangyuan has had more than 60 brand debuts and special concept stores opened by leading brands, and hosted more than 360 product launches and other high-profile debut events. Daily foot traffic has ranged from 50,000 to 80,000 customer visits, according to Emma Wu, general manager of Zhangyuan Commercial Management Co.
-"Particularly during the weeklong National Day holiday, sales revenue soared 200 percent from a year earlier, making it a hub for trendy Shanghai-style fashion," Wu said.
-Among the debut stores is JD 101Home, which opened on West Nanjing Road in late September. E-commerce giant JD.com bills it as the company's brand-new retail mode.
-Featuring more than 1,000 lifestyle brands and over 10,000 products, JD 101Home's retail concept brings together home products, trends and socializing.
-"Our preliminary research showed that the commercial district where our store is situated has a core consumer base aged between 25 and 45, with many of them middle-income consumers. At the same time, the commercial district's role as a showcase for global product launches aligns perfectly with JD 101Home's positioning as a global trendy lifestyle experience space," said Bao Qing, head of the JD 101Home project.
-According to Bao, the Shanghai global flagship store will continue to optimize its products, spaces and services so that consumers can discover lifestyles better suited to their consumption needs.
-"Nearly 100,000 people visited during the weeklong National Day holiday, with sales of international furniture brands including Vitra, Fritz Hansen and Gubi, as well as several domestic original designer brands, each exceeding 1 million yuan," said Bao.
-Zhong said that as the country's first commercial district with annual retail sales exceeding 100 billion yuan, West Nanjing Road benefits from Shanghai's large market and the commercial district's decades of development.
-"Through brand debuts, cultural exhibitions and specialty services, the commercial district has enhanced its appeal by combining shopping with dining, art, tourism and other activities," he said.
-Zhong advised other commercial districts against simply copying West Nanjing Road's model. Instead, they should develop distinctive business models suited to their own conditions, upgrade commercial facilities and strengthen connections between major shopping malls and surrounding streets, turning concentrated foot traffic into broader consumer spending.
-Future action plan
-Zhu Zhongming, mayor of Shanghai, said the city will keep enhancing the capacity of core commercial districts, making them the city's calling card.
-The comment was made at a news conference on the 38th International Business Leaders' Advisory Council for the Mayor of Shanghai. He said upgrades and renovations in key areas, including East Nanjing Road and Middle Huaihai Road, will continue. The city will also develop a number of distinctive commercial districts and specialized shopping areas for jewelry, fashion and technology, making urban consumption more vibrant.
-"Since 2021, when Shanghai was tasked with building itself into an international consumption center city, it has seen across-the-board improvements in its consumption capacity, quality and influence, supported by a series of policies to boost consumption and service spending, as well as efforts to create more diverse consumption scenarios," Zhu noted.
-According to Zhu, Shanghai now attracts more than 1,000 debut stores and hosts more than 3,000 debut activities each year, making the city one of the world's largest hubs for international retailers.
-It is home to more than 90 percent of global high-end brands and 98 percent of top international brands.
-Zhang Hong, head of group sales and marketing at the Shanghai Xin Jing'an Real Estate Group Co, said Zhangyuan's expansion would continue. The aim is to turn Zhangyuan into a model for urban renewal in Shanghai as well as a world-renowned fashion and cultural landmark.
-"The expansion of Zhangyuan is progressing steadily. In the future, it will bring together diverse formats such as boutique hotels, art galleries and high-end offices. The goal is to build Zhangyuan into a global benchmark district where history, an international outlook and local vibrancy come together, while continuously supporting the high-quality development of the West Nanjing Road business area," Zhang said.
-wang_ying@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0cb9c4e4b03ebf8519f471.html</guid>
+For 11 days, the world's most valuable chip company had no captain. Then, late on Nov 23, Nvidia's board unanimously voted to reinstate Jensen Huang as president, CEO and board member of the company.
+By the closing bell in the United States, the stock had surged 31.48 percent, adding roughly $952 billion in market value in a single session — the largest one-day gain for a US company on record.
+But the rally lasted only a day. Nvidia fell 5.86 percent on Nov 24 and about 3.9 percent on Wednesday, shedding about $500 billion in market value over two sessions.
+But looking past the stock ticker, the episode was less a story about one individual than a stress test of the financing structure of artificial intelligence in the US.
+America's AI boom increasingly rests on the foundations of debt, guarantees and vendor financing — making the risk of a market bubble large — while China's AI chain relies more on parent-company cash flow and the diverse industrial application of the technology, experts and company executives said.
+Huang's return offered only a brief lift across China's AI supply chain. It did not alter the logic of the need for substitution by domestic chips, due to persistent US export controls. The comeback also failed to fully ease global investor concerns over the mounting costs of the US AI buildout or fears of a potential slowdown, they added.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0e0747e4b03ebf8519f837.html</guid>
     </item>
     <item>
-      <title>21st ICH Session kicks off in Xiamen, Chinese food under review</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0cd53ae4b03ebf8519f5a7.html</link>
-      <description>Published: 2026-11-30
+      <title>Chinese cuisine inscribed on UNESCO intangible cultural heritage list</title>
+      <link>https://www.chinadaily.com.cn/a/202612/01/WS6b0e766ce4b03ebf8519fa89.html</link>
+      <description>Published: 2026-12-01
 
-The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage will be held in Xiamen, Fujian province, from Nov 30 to Dec 5. This marks the first time the high-level intergovernmental meeting is held in China. Intangible cultural heritage is not a static exhibit in a display case, but a living tradition shared by communities, passed down through generations and constantly evolving. The session will review 64 nominations submitted by 82 countries: 59 for the Representative List and four for the Urgent Safeguarding List. China's nomination is "Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food." Watch the video to learn more about what to expect at this session.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0cd53ae4b03ebf8519f5a7.html</guid>
+Chinese cuisine has been inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, recognizing the knowledge, skills and social practices associated with the preparation and enjoyment of food in China.
+The decision was made on Tuesday at the 21st Session of the UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage in Xiamen, Fujian province.
+With the inscription, China now has 46 items included on UNESCO's intangible cultural heritage lists and register, the highest number of any country.
+Titled "Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food", the nomination covers a broad range of practices, including the selection, processing and combination of ingredients, cooking methods, and customs surrounding the enjoyment and sharing of food.
+According to China's nomination, the heritage encompasses diverse culinary techniques, from marinating, fermenting and air-drying to stir-frying, steaming and braising. It also highlights the balance of color, aroma, taste and presentation, as well as the nutritional value and cultural symbolism of food.
+The inscription recognizes the philosophies underpinning Chinese culinary traditions, including harmony between humanity and nature, attention to seasonal changes and the balancing of five flavors — sour, sweet, bitter, spicy and salty.
+Food preparation and sharing are deeply rooted in everyday life and feature in family meals, traditional festivals and social gatherings. Occasions such as New Year's Eve dinners, wedding banquets and birthday celebrations bring people together, while family members pass down culinary knowledge, cooking skills and dining customs across generations.
+The inscription also highlights the role of chefs in teaching specialized skills through apprenticeships, as well as the contribution of community activities and festive traditions to preserving regional food customs.
+Beyond its cultural significance, the nomination points to the contribution of Chinese culinary practices to food security, public health, employment, environmental sustainability and social cohesion. It notes that the diversity of ingredients, attention to seasonal changes and emphasis on sharing food reflect the relationship between culinary traditions, community life and the natural environment.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/01/WS6b0e766ce4b03ebf8519fa89.html</guid>
     </item>
     <item>
-      <title>Where rivers weave stories</title>
-      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b091a52e4b03ebf8519f09a.html</link>
+      <title>Geographic history</title>
+      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0d4c4ce4b03ebf8519f77c.html</link>
       <description>Published: 2026-11-30
 
-Editor's note: China Daily reporters leverage local expertise to devise diverse itineraries that showcase a blend of historical landmarks and natural wonders in highly recommended cities and sites, offering practical guidance to experience the country.
-At the confluence of the Minjiang, Qingyi and Dadu rivers, the rushing waters have shaped every layer of Leshan's story in Southwest China's Sichuan province.
-Rising above the riverside cliffs, the 71-meter-tall seated Maitreya Buddha was carved into the rock more than 1,300 years ago. The Leshan Giant Buddha makes an imposing visual statement while bearing witness to the ingenuity of ancient Chinese artisans. For generations, it has been celebrated as a masterpiece of Chinese Buddhist art and ancient stone carving.
-About 40 kilometers west of the city, Mount Emei rises abruptly from the plains, its slopes draped in layered forests, with its Golden Summit reaching 3,079 meters above sea level.
-One of China's sacred Buddhist mountains, Mount Emei has been revered for centuries as the abode of Samantabhadra (Puxian) Bodhisattva. Nearly 30 temples remain active along its trails, including Baoguo and Fuhu, each nestled into the mountain's terrain and integrated with its natural surroundings.
-Beyond its celebrated sea of clouds and spectacular sunrises, the mountain offers other rewards to those who make the trek: a cup of locally grown mountain tea, a vegetarian meal at a temple, or an encounter with its lively troops of macaques.
-In 1996, Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area, was inscribed on UNESCO's World Heritage List as a cultural and natural heritage property. UNESCO describes the site as an area of natural beauty into which human elements have been integrated "with skill and subtlety".
-The meeting of landscape and faith has also inspired generations of poets. From Tang Dynasty (618-907) poets Li Bai and Cen Shen to Song Dynasty (960-1279) literati Su Shi, Huang Tingjian and Lu You, successive generations of writers have left behind verses celebrating the rivers and the misty ridges of Mount Emei.
-During the Chinese People's War of Resistance Against Japanese Aggression (1931-45), Leshan also became a refuge for China's cultural and educational institutions. Wuhan National University (today's Wuhan University) relocated westward to Leshan, bringing its students and faculty to continue teaching amid the upheaval of war.
-The city also sheltered about 16,600 cases of national treasures mainly evacuated from the Palace Museum in Beijing.
-To understand the city, follow the water. Its rivers tell the story of the Buddha carved to tame their currents, the poets who traveled along them, the university, and the national treasures that found refuge here during wartime. They also sustain flavors of a local food culture that continues to draw residents and visitors alike.
-Contact the writer at xulin@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b091a52e4b03ebf8519f09a.html</guid>
+One of the world's oldest surviving Chinese-produced maps of the world is on display at London's Royal Geographical Society. Discover its history and what it tells us about ancient knowledge.
+Presenter: Julian Shea 
+Video: Brian Chang</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0d4c4ce4b03ebf8519f77c.html</guid>
+    </item>
+    <item>
+      <title>Xi urges joint protection of global heritage</title>
+      <link>https://www.chinadaily.com.cn/a/202611/30/WS6b0d9b69e4b03ebf8519f7f1.html</link>
+      <description>Published: 2026-11-30
+
+China stands ready to cooperate closely with UNESCO and join hands with all countries to implement the Global Civilization Initiative, President Xi Jinping said in a congratulatory letter to the 21st Session of the UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage on Monday.
+He called for joint efforts to protect, inherit and make good use of intangible cultural heritage, so that different civilizations can coexist in harmony through exchanges and mutual learning, thereby adding greater vitality to the garden of world civilizations.
+Xi said that intangible cultural heritage is an important testimony to the continuity of civilization and a vivid embodiment of human cultural diversity and creativity.
+He added that China earnestly implements the Convention for the Safeguarding of the Intangible Cultural Heritage, continuously strengthens systematic protection, and promotes the integration of intangible cultural heritage into modern life, bringing out its brilliance in modern times.
+Xi's congratulatory letter was read out at the opening ceremony of the session. Li Shulei, a member of the Political Bureau of the Communist Party of China Central Committee and head of the Publicity Department of the CPC Central Committee, delivered a keynote speech at the event.
+The 21st session opened on Monday in the coastal city of Xiamen, Fujian province, marking the first time that the annual meeting has been held in China. It is hosted by UNESCO and co-organized by the Ministry of Culture and Tourism and the Fujian provincial government. The meeting, which will run through Saturday, has brought together more than 2,000 participants from over 130 countries and regions, including government representatives, experts and practitioners.
+Addressing the session's opening, UNESCO Director-General Khaled El-Enany emphasized that inscription on the organization's intangible cultural heritage lists should not be regarded as an end in itself. "The fundamental purpose is to contribute to the safeguarding and transmission of living heritage," he said.
+El-Enany said that the 2003 Convention for the Safeguarding of the Intangible Cultural Heritage has transformed the understanding of heritage by giving greater recognition to living traditions, knowledge and skills.
+The convention's lists and register now encompass 849 elements from 157 countries, reflecting the richness and diversity of cultures worldwide, he added.
+El-Enany cited China's efforts to safeguard Hezhen Yimakan storytelling, a sung and spoken tradition, as an example of how sustained protection can help revive endangered traditions.
+Hezhen Yimakan, a tradition of the Hezhe ethnic group, one of China's smallest ethnic groups, who live mainly along the rivers of Heilongjiang province in Northeast China, was inscribed in 2011 on UNESCO's List of Intangible Cultural Heritage in Need of Urgent Safeguarding. In 2025, it was transferred to the Representative List of the Intangible Cultural Heritage of Humanity, while China's safeguarding program for the tradition was also selected for the Register of Good Safeguarding Practices.
+UNESCO is developing a global platform to enable communities and practitioners to exchange experiences and learn from one another, El-Enany said.
+At a news conference held on the sidelines of the session, Gao Zheng, vice-minister of culture and tourism, said that China had been a committed supporter of the Convention for the Safeguarding of the Intangible Cultural Heritage and an active participant in its implementation since joining it in 2004.
+Gao said that, to date, 45 elements from China have been inscribed on UNESCO's intangible cultural heritage lists and register — 40 on the Representative List of the Intangible Cultural Heritage of Humanity, three on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding and two on the Register of Good Safeguarding Practices.
+During the Xiamen session, the committee will examine 64 nominations submitted by 82 countries, according to UNESCO's advance announcement. These include nominations involving cooperation among multiple countries, reflecting growing efforts to safeguard cultural practices shared across national borders.
+The committee will also review periodic reports on safeguarding efforts, cooperation with nongovernmental organizations and requests for international assistance.
+China's nomination, "Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food", will be considered for inscription on the Representative List of the Intangible Cultural Heritage of Humanity.
+The committee, comprising 24 member states elected by the General Assembly of States Parties to the World Heritage Convention, is responsible for overseeing its implementation, reviewing nominations and considering international assistance for safeguarding efforts.
+Nayef Al-Fayez, UNESCO's assistant director-general for culture, said that China was among the countries whose experience in safeguarding living heritage could provide valuable insights for others.
+He also highlighted the importance of sharing best practices, guidance and training through international cooperation.
+yangfeiyue@chinadaily.com.cn</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0d9b69e4b03ebf8519f7f1.html</guid>
     </item>
     <item>
       <title>China's Shenzhou XXIII return capsule touches down on Earth</title>
@@ -217,16 +194,6 @@ After orbiting Earth three times, the vessel began its re-entry into the atmosph
 The capsule traveled through the atmosphere at hypersonic speed. Friction with the air generated extreme heat, which was held off by the vessel's heat shield. For a brief "blackout" period, all radio contact with the ground was lost.
 When the capsule was about 10 kilometers above the ground, its landing recovery system activated, with multiple parachutes deployed. As it continued to fall, the capsule released its bottom heat shield to expose the retro-thrusters underneath. When the capsule was 1 meter from the ground, four retro-thrusters at its base fired downward to ensure a smooth touchdown.</description>
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/30/WS6b0c97ede4b03ebf8519f435.html</guid>
-    </item>
-    <item>
-      <title>Dutch FM: Optimistic on Netherlands-China cooperation</title>
-      <link>https://www.chinadaily.com.cn/a/202611/29/WS6b0b7cafe4b03ebf8519f39e.html</link>
-      <description>Published: 2026-11-29
-
-Tom Berendsen, minister of Foreign Affairs of the Netherlands, concluded a successful visit to China from Nov 23 to 25. In an interview with China Daily, Berendsen said that in Shenzhen, he experienced firsthand the strong innovation momentum of China's economy.
-In his view, water management, agriculture and the healthcare industry are areas for China and the Netherlands to leverage their complementary strengths. The Netherlands' mature technological expertise can pair with the Chinese market to deliver mutual empowerment and shared benefits.
-Watch the video!</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202611/29/WS6b0b7cafe4b03ebf8519f39e.html</guid>
     </item>
   </channel>
 </rss>

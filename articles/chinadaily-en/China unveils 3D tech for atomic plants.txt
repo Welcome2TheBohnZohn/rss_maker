@@ -1,0 +1,28 @@
+TITLE:
+China unveils 3D tech for atomic plants
+
+PUBLISHED:
+2026-12-01
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/01/WS6b0e1ff5e4b03ebf8519f8db.html
+
+ARTICLE TEXT:
+China launched its first independently controllable 3D plant design software for the nuclear power sector in Beijing on Sunday, marking a pivotal step toward self-reliance in the "source tools" of nuclear engineering and underscoring the country's push to secure core industrial software.
+Named Heshu Longchen, the platform was jointly developed by China National Nuclear Corp and the China Academy of Building Research. The breakthrough extends China's nuclear self-reliance from core equipment and control systems upstream to the earliest stage of plant design, strengthening the resilience of the country's nuclear industrial and supply chains.
+Regarded as the foundational tool of nuclear engineering, 3D design software defines a power station's buildings, equipment layouts and piping networks, generating core data used across a facility's entire life cycle.
+While China has ranked first globally in nuclear construction scale for 19 consecutive years and achieved self-reliance in core equipment and digital control systems, the sector had long depended on foreign design software, said CNNC.
+Tightening overseas procurement restrictions, data security demands and the international expansion of homegrown third-generation reactors such as Hualong One have made domestic substitution an urgent strategic priority for the industry's long-term growth, it said.
+Capable of handling full-plant models with tens of millions of components, the software matched leading foreign rivals in startup speed and layout responsiveness during tests on a 500,000-component project model, said CNNC.
+Refined to rigorous nuclear industry standards, Heshu Longchen is also expected to expand into conventional power, oil and petrochemicals, offering a unified domestic platform adaptable across multiple heavy industries, it said.
+Data released by the National Energy Administration reveal that the country's nuclear power generation reached approximately 467 billion kilowatt-hours in 2025, drastically cutting standard coal use and reducing carbon dioxide emissions.
+Looking ahead, China's nuclear footprint is set to expand significantly. The China Nuclear Energy Association estimates that with socioeconomic demand for energy and electricity providing ample room for the development of nuclear power, China's installed nuclear power capacity is expected to reach 200 million kilowatts by 2040.
+According to Ye Xiaoning, a senior engineer at the new energy department of the State Grid Energy Research Institute, as computing power drives sustained, rapid growth in electricity loads, data centers need round-the-clock power that is both dependable and clean.
+Nuclear power is well-positioned to meet this demand, emerging as a viable new choice for delivering stable, zero-carbon electricity to the digital economy, he said.
+zhengxin@chinadaily.com.cn
