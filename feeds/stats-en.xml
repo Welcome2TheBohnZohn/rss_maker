@@ -7,7 +7,167 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:45:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:03:25 +0000</lastBuildDate>
+    <item>
+      <title>Purchasing Managers’ Index for November 2026</title>
+      <link>https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html</link>
+      <description>Published: 2026-12-01 09:30:00
+
+Purchasing Managers’ Index for November 2026
+Department of Service Statistics of NBS of China
+China Federation of Logistics &amp; Purchasing (CFLP)
+I. Manufacturing Purchasing Managers’ Index
+In November, the purchasing managers’ index (PMI) of China’s manufacturing industry was 49.4%, an increase of 0.1 percentage points from the previous month, indicating a slight recovery in the manufacturing climate.
+By enterprise size, the PMI for large enterprises was 49.6%, a decrease of 0.6 percentage points from the previous month; the PMI for medium and small-sized enterprises were 49.8% and 47.8%, respectively, an increase of 1.4 percentage points and 0.3 percentage points from the previous month.
+By sub-index, among the five sub-indexes that constitute the manufacturing PMI, the production index and the supplier delivery time index were both above the threshold; the new order index, the raw materials inventory index and the employment index were all below the threshold.
+The production index was 50.5%, an increase of 0.7 percentage points from the previous month, indicating an expansion of production activities in the manufacturing industry.
+The new order index was 49.4%, unchanged from the previous month, indicating that the market demand climate of the manufacturing industry remained stable.
+The raw materials inventory index was 47.8%, a decrease of 0.6 percentage points from the previous month, indicating a decline in the inventories of main raw materials in the manufacturing industry.
+The employment index was 48.3%, a decrease of 0.1 percentage points from the previous month, indicating a slight decline in the employment climate of the manufacturing industry.
+The supplier delivery time index was 50.1%, a decrease of 0.1 percentage points from the previous month, but remained above the threshold, indicating that the delivery time of raw material suppliers in the manufacturing industry shortened compared with the previous month.
+Table 1 China’s Manufacturing PMI and Sub-indexes (Seasonally Adjusted)
+| Unit: % |  |  |  |  |  |  | 
+|  | PMI |  |  |  |  |  | 
+|  |  | Production Index | New Order Index | Raw Materials Inventory Index | Employment Index | Supplier Delivery Time Index | 
+| 2025-November | 49.2 | 50.0 | 49.2 | 47.3 | 48.4 | 50.1 | 
+| December | 50.1 | 51.7 | 50.8 | 47.8 | 48.2 | 50.2 | 
+| 2026-January | 49.3 | 50.6 | 49.2 | 47.4 | 48.1 | 50.1 | 
+| February | 49.0 | 49.6 | 48.6 | 47.5 | 48.0 | 49.1 | 
+| March | 50.4 | 51.4 | 51.6 | 47.7 | 48.6 | 49.5 | 
+| April | 50.3 | 51.5 | 50.6 | 49.3 | 48.8 | 49.5 | 
+| May | 50.0 | 51.2 | 49.9 | 48.6 | 48.6 | 49.2 | 
+| June | 50.3 | 51.4 | 51.2 | 48.4 | 48.5 | 49.9 | 
+| July | 49.2 | 49.9 | 48.5 | 48.3 | 49.0 | 49.5 | 
+| August | 49.8 | 50.4 | 50.6 | 48.1 | 48.7 | 50.1 | 
+| September | 50.1 | 51.7 | 50.5 | 48.2 | 48.4 | 50.1 | 
+| October | 49.3 | 49.8 | 49.4 | 48.4 | 48.4 | 50.2 | 
+| November | 49.4 | 50.5 | 49.4 | 47.8 | 48.3 | 50.1 | 
+Table 2 Other Related Indexes of China’s Manufacturing PMI (Seasonally Adjusted)
+| Unit: % |  |  |  |  |  |  |  |  | 
+|  | New Export Order Index | Import Index | Purchase Quantity Index | Main Raw Materials Purchase Price Index | Producer Price Index | Finished Goods Inventory Index | Existing Order Index | Production and Operation Expectation Index | 
+| 2025-November | 47.6 | 47.0 | 49.5 | 53.6 | 48.2 | 47.3 | 45.5 | 53.1 | 
+| December | 49.0 | 47.0 | 51.1 | 53.1 | 48.9 | 48.2 | 46.0 | 55.5 | 
+| 2026-January | 47.8 | 47.3 | 48.7 | 56.1 | 50.6 | 48.6 | 45.1 | 52.6 | 
+| February | 45.0 | 45.6 | 48.2 | 54.8 | 50.6 | 45.8 | 44.0 | 53.2 | 
+| March | 49.1 | 49.8 | 50.9 | 63.9 | 55.4 | 46.7 | 47.1 | 53.4 | 
+| April | 50.3 | 50.1 | 51.1 | 63.7 | 55.1 | 47.5 | 46.2 | 54.5 | 
+| May | 48.6 | 48.8 | 49.8 | 60.5 | 51.9 | 49.3 | 46.8 | 53.9 | 
+| June | 50.1 | 49.6 | 51.4 | 54.2 | 48.2 | 47.7 | 47.1 | 54.3 | 
+| July | 49.6 | 47.5 | 49.4 | 53.2 | 47.8 | 48.6 | 45.8 | 54.1 | 
+| August | 50.1 | 48.6 | 50.5 | 56.6 | 50.4 | 48.4 | 46.7 | 53.8 | 
+| September | 50.0 | 49.2 | 51.0 | 60.8 | 54.0 | 47.6 | 46.0 | 53.8 | 
+| October | 48.7 | 47.0 | 48.9 | 56.8 | 51.7 | 47.5 | 44.1 | 53.4 | 
+| November | 48.9 | 46.8 | 48.5 | 49.5 | 46.3 | 48.9 | 45.5 | 52.6 | 
+II. Non-manufacturing Purchasing Managers’ Index
+In November, the non-manufacturing business activity index was 49.7%, unchanged from the previous month.
+By industry, the business activity index for the construction industry was 49.5%, an increase of 1.5 percentage points from the previous month; that for the service industry was 49.7%, a decrease of 0.3 percentage points from the previous month. In terms of the service industry, the business activity indexes for sectors such as post, telecommunication, radio, television and satellite transmission services, and monetary and financial services were all in the relatively high climate range of above 55.0%; those for retail, real estate and other sectors were below the threshold.
+The new order index was 45.7%, an increase of 1.3 percentage points from the previous month, indicating an improvement in the market demand climate of the non-manufacturing industry. By industry, the new order index for the construction industry was 45.5%, an increase of 5.5 percentage points from the previous month; that for the service industry was 45.8%, an increase of 0.6 percentage points from the previous month.
+The input price index was 49.1%, a decrease of 2.4 percentage points from the previous month, indicating a decline in overall input prices for business operations among non-manufacturing enterprises. By industry, the input price index for the construction industry was 48.5%, a decrease of 3.9 percentage points from the previous month; that for the service industry was 49.2%, a decrease of 2.2 percentage points from the previous month.
+The sales price index was 47.7%, a decrease of 1.8 percentage points from the previous month, indicating a continued decline in overall sales prices of non-manufacturing enterprises. By industry, the sales price index for the construction industry was 48.4%, a decrease of 0.5 percentage points from the previous month; that for the service industry was 47.6%, a decrease of 2.0 percentage points from the previous month.
+The employment index was 45.8%, a decrease of 0.2 percentage points from the previous month, indicating a slight decline in the employment climate among non-manufacturing enterprises. By industry, the employment index for the construction industry was 41.8%, a decrease of 0.2 percentage points from the previous month; that for the service industry was 46.5%, a decrease of 0.2 percentage points from the previous month.
+The business activity expectation index was 54.8%, an increase of 0.1 percentage points from the previous month, indicating that non-manufacturing enterprises remained confident in market development. By industry, the business activity expectation index for the construction industry was 54.2%, an increase of 1.9 percentage points from the previous month; that for the service industry was 54.9%, a decrease of 0.3 percentage points from the previous month.
+Table 3 Main Sub-indexes of China’s Non-manufacturing PMI (Seasonally Adjusted)
+| Unit: % |  |  |  |  |  |  | 
+|  | Business Activity Index | New Order Index | Input Price Index | Sales Price Index | Employment Index | Business Activity Expectation Index | 
+| 2025-November | 49.5 | 45.7 | 50.4 | 49.1 | 45.3 | 56.2 | 
+| December | 50.2 | 47.3 | 50.2 | 48.0 | 46.1 | 56.5 | 
+| 2026-January | 49.4 | 46.1 | 50.0 | 48.8 | 46.1 | 56.0 | 
+| February | 49.5 | 45.2 | 50.9 | 48.8 | 46.0 | 55.0 | 
+| March | 50.1 | 45.0 | 52.3 | 49.9 | 45.2 | 54.2 | 
+| April | 49.4 | 44.3 | 51.7 | 48.1 | 45.5 | 54.7 | 
+| May | 50.1 | 45.0 | 52.2 | 48.8 | 45.6 | 54.8 | 
+| June | 50.2 | 48.0 | 49.7 | 48.4 | 45.8 | 55.3 | 
+| July | 49.0 | 44.4 | 49.7 | 47.9 | 45.4 | 55.4 | 
+| August | 49.0 | 44.1 | 51.1 | 49.3 | 45.4 | 55.0 | 
+| September | 50.2 | 46.5 | 52.5 | 50.3 | 45.9 | 55.5 | 
+| October | 49.7 | 44.4 | 51.5 | 49.5 | 46.0 | 54.7 | 
+| November | 49.7 | 45.7 | 49.1 | 47.7 | 45.8 | 54.8 | 
+Table 4 Other Sub-indexes of China’s Non-manufacturing PMI (Seasonally Adjusted)
+| Unit: % |  |  |  |  | 
+|  | New Export Order Index | Existing Order Index | Inventory Index | Supplier Delivery Time Index | 
+| 2025-November | 47.9 | 43.6 | 44.8 | 51.2 | 
+| December | 47.5 | 43.5 | 45.2 | 51.3 | 
+| 2026-January | 46.9 | 42.5 | 44.8 | 51.1 | 
+| February | 44.7 | 42.3 | 45.4 | 50.5 | 
+| March | 48.8 | 43.2 | 43.5 | 51.5 | 
+| April | 47.3 | 42.4 | 45.3 | 50.9 | 
+| May | 48.1 | 43.8 | 45.1 | 51.2 | 
+| June | 47.9 | 44.2 | 45.3 | 51.3 | 
+| July | 47.0 | 43.3 | 45.1 | 50.9 | 
+| August | 47.0 | 42.8 | 45.6 | 51.2 | 
+| September | 48.5 | 43.8 | 46.3 | 51.3 | 
+| October | 46.5 | 43.0 | 44.7 | 50.7 | 
+| November | 48.1 | 43.0 | 45.4 | 51.0 | 
+III. Composite PMI Output Index
+In November, the composite PMI output index was 50.0%, an increase of 0.3 percentage points from the previous month, indicating a recovery in the overall production and business activities of Chinese enterprises.
+Annotations:
+1. Notes on Main Indicators
+Purchasing Managers’ Index (PMI) is a composite index based on the results of the monthly survey of purchasing managers in enterprises. It encompasses various aspects, including procurement, production, and distribution, across both the manufacturing and non-manufacturing industries. It is one of the internationally recognized leading indicators for monitoring macroeconomic trends, with strong predictive and early warning functions. Composite PMI Output Index is a comprehensive indicator within the PMI indicator system that reflects the overall changes in output across all industries (manufacturing and non-manufacturing) during the current period. A PMI reading above 50% indicates an expansion in the overall economy compared to the previous month, while a reading below 50% reflects a contraction.
+2. Statistical Coverage
+The survey involves 3,200 samples from 31 manufacturing industries and 4,300 samples from 43 non-manufacturing industries, as classified in the Industrial Classification for National Economic Activities (GB/T 4754-2017).
+3. Survey Method
+The PPS (Probability Proportional to Size) sampling method is adopted in the purchasing managers’ survey, with the manufacturing and non-manufacturing industries serving as strata. The sample size for each industry is determined in proportion to its share of value added in the total value added of manufacturing or non-manufacturing industries. Within each stratum, samples are selected with probabilities proportional to the enterprises’ principal business revenue.
+The survey is organized and implemented by survey teams directly affiliated with the NBS of China. The Online Reporting System of the NBS of China is used to conduct monthly survey questionnaires among the purchasing managers of the selected enterprises.
+4. Calculation Methods
+(1) Calculation Method of Sub-indexes. The index system of the manufacturing purchasing managers’ survey includes 13 sub-indexes, namely production, new orders, new export orders, existing orders, finished goods inventory, purchase quantity, import, main raw materials purchase price, producer price, raw materials inventory, employment, supplier delivery time, and production and operation expectation indexes. The index system of the non-manufacturing purchasing managers’ survey includes 10 sub-indexes, namely business activities, new orders, new export orders, existing orders, inventory, input price, sales price, employment, supplier delivery time, and business activity expectation indexes. Sub-indexes adopt the diffusion index calculation method, i.e., the percentage of enterprises with positive answers plus half of the percentage of those reporting no change. Since there is no composite index for the non-manufacturing industry, the business activity index is generally adopted internationally to reflect the overall changes in non-manufacturing economic development.
+(2) Calculation Method of Manufacturing PMI. Manufacturing PMI is a weighted composite index calculated from five diffusion indexes (sub-indexes). Five sub-indexes and their weights are determined in accordance with their leading impact on the economy. Specifically, the new order index has a weight of 30%; the production index has a weight of 25%; the employment index has a weight of 20%; the supplier delivery time index has a weight of 15%; the raw materials inventory index has a weight of 10%. Among them, the supplier delivery time index is an inverted index, which is inversely calculated when compiling the manufacturing PMI.
+(3) Calculation Method of Composite PMI Output Index. Composite PMI Output Index is calculated as a weighted sum of the manufacturing production index and the non-manufacturing business activity index. Their weights are respectively determined by the proportion of manufacturing and non-manufacturing industries in GDP.
+5. Seasonal Adjustments
+The purchasing managers’ survey is conducted on a monthly basis. Due to the influence of seasonal factors, the data may fluctuate significantly. All released indexes have been seasonally adjusted.</description>
+      <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html</guid>
+    </item>
+    <item>
+      <title>Latest Releases</title>
+      <link>http://www.stats.gov.cn/english/PressRelease/</link>
+      <description>Published: 2026-12-01
+
+Chinese(GB)
+RSS
+Organizational Chart
+Data
+Communiqués
+Legal Framework
+Classifications &amp; Methods
+Latest Releases
+International Cooperation
+Understanding Statistics
+Agency
+Release Calendar
+Home
+&gt;
+Latest Releases
+1.Purchasing Managers’ Index for November 2026
+2026-12-01
+2.Profits of Industrial Enterprises above the Designated Size from January to October in ...
+2026-11-28
+3.Market Prices of Important Means of Production in Circulation,November 11-20, 2026
+2026-11-24
+4.Industrial Production Operation in October 2026
+2026-11-17
+5.Investment in Fixed Assets from January to October 2026
+2026-11-17
+6.Investment in Real Estate Development from January to October 2026
+2026-11-17
+7.Total Retail Sales of Consumer Goods from January to October 2026
+2026-11-17
+8.Energy Production in October 2026
+2026-11-17
+9.National Economy was Generally Stable with Innovation-Led and High-Quality Development ...
+2026-11-16
+10.Sales Prices of Commercial Residential Buildings in 70 Medium and Large-sized Cities in...
+2026-11-16
+11.Market Prices of Important Means of Production in Circulation,November 1-10, 2026
+2026-11-14
+12.Consumer Price Index in October 2026
+2026-11-10
+13.Industrial Producer Price Indexes in October 2026
+2026-11-10
+14.Market Prices of Important Means of Production in Circulation,October 21-31, 2026
+2026-11-04
+15.Purchasing Managers’ Index for October 2026
+2026-11-01</description>
+      <guid isPermaLink="false">http://www.stats.gov.cn/english/PressRelease/</guid>
+    </item>
     <item>
       <title>Profits of Industrial Enterprises above the Designated Size from January t...</title>
       <link>https://www.stats.gov.cn/english/PressRelease/202611/t20261130_1965970.html</link>
@@ -120,58 +280,6 @@ Financial reports of industrial enterprises above the designated size are subjec
 V. Industrial Classification Standard
 The Industrial Classification for National Economic Activities (GB/T 4754-2017) was implemented.</description>
       <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202611/t20261130_1965970.html</guid>
-    </item>
-    <item>
-      <title>Latest Releases</title>
-      <link>http://www.stats.gov.cn/english/PressRelease/</link>
-      <description>Published: 2026-11-28
-
-Chinese(GB)
-RSS
-Organizational Chart
-Data
-Communiqués
-Legal Framework
-Classifications &amp; Methods
-Latest Releases
-International Cooperation
-Understanding Statistics
-Agency
-Release Calendar
-Home
-&gt;
-Latest Releases
-1.Profits of Industrial Enterprises above the Designated Size from January to October in ...
-2026-11-28
-2.Market Prices of Important Means of Production in Circulation,November 11-20, 2026
-2026-11-24
-3.Industrial Production Operation in October 2026
-2026-11-17
-4.Investment in Fixed Assets from January to October 2026
-2026-11-17
-5.Investment in Real Estate Development from January to October 2026
-2026-11-17
-6.Total Retail Sales of Consumer Goods from January to October 2026
-2026-11-17
-7.Energy Production in October 2026
-2026-11-17
-8.National Economy was Generally Stable with Innovation-Led and High-Quality Development ...
-2026-11-16
-9.Sales Prices of Commercial Residential Buildings in 70 Medium and Large-sized Cities in...
-2026-11-16
-10.Market Prices of Important Means of Production in Circulation,November 1-10, 2026
-2026-11-14
-11.Consumer Price Index in October 2026
-2026-11-10
-12.Industrial Producer Price Indexes in October 2026
-2026-11-10
-13.Market Prices of Important Means of Production in Circulation,October 21-31, 2026
-2026-11-04
-14.Purchasing Managers’ Index for October 2026
-2026-11-01
-15.Business Revenue of Enterprises above the Designated Size Engaged in Culture and Relate...
-2026-10-31</description>
-      <guid isPermaLink="false">http://www.stats.gov.cn/english/PressRelease/</guid>
     </item>
     <item>
       <title>Market Prices of Important Means of Production in Circulation,November 11-...</title>
@@ -320,101 +428,6 @@ Attached Table: Specifications of Market Price Monitoring Products of Important 
 | 49 | Pulp | Imported Coniferous Pulp | Tensile Index≥85.0N·m/g, Burst Index≥6.5KPa·m2/g, Tearing Index≥9.0mN·m2/g | 
 | 50 | Corrugated Paper | AA Grade, 120g | 120±5g/m2 |</description>
       <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202611/t20261123_1965936.html</guid>
-    </item>
-    <item>
-      <title>Investment in Fixed Assets from January to October 2026</title>
-      <link>https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965880.html</link>
-      <description>Published: 2026-11-17 10:00:00
-
-Investment in Fixed Assets from January to October 2026
-From January to October 2026, the national investment in fixed assets (excluding rural households) was 36,482.4 billion yuan, a year-on-year decrease of 8.1% (calculated on a comparable basis; see Annotation 7 for details). Specifically, the investment in intellectual property products increased by 9.2% year on year.
-By industry, the investment in the primary industry was 701.8 billion yuan, a year-on-year decrease of 6.1%; the investment in the secondary industry was 14,233.3 billion yuan, down 3.6%; and the investment in the tertiary industry was 21,547.3 billion yuan, down 10.9%.
-The industrial investment decreased by 3.6% year on year. Specifically, the investment in mining increased by 2.5%, the investment in manufacturing decreased by 2.9%, and the investment in production and supply of electricity, heat power, gas and water decreased by 7.7%.
-The investment in infrastructure (see Annotation 1 for details of statistical scope) decreased by 5.1% year on year. Specifically, the investment in information transmission increased by 32.0%, the investment in air transportation increased by 12.5%, and the investment in water transportation increased by 12.5%.
-By region, the investment in the eastern region decreased by 11.5% year on year, the investment in the central region decreased by 12.9%, the investment in the western region decreased by 9.2%, and the investment in the northeastern region decreased by 25.9%.
-By statistical category of registration, the investment in fixed assets of domestic-invested enterprises decreased by 7.9% year on year, the investment in fixed assets of enterprises funded by investors from Hong Kong, Macao, and Taiwan decreased by 8.4%, and the investment in fixed assets of foreign-invested enterprises decreased by 6.6%.
-From January to October 2026, non-governmental investment in fixed assets decreased by 11.4% year on year. On a month-on-month basis, the investment in fixed assets (excluding rural households) decreased by 2.93% in October.
-Investment in Fixed Assets (Excluding Rural Households) from January to October 2026
-| Indicator | Growth Rate Y/Y (%) | 
-| Investment in Fixed Assets (Excluding Rural Households) | -8.1 | 
-| Of which: State-holding | -4.0 | 
-| Of which: Non-governmental investment | -11.4 | 
-| By component |  | 
-| Construction and installation | -11.0 | 
-| Purchase of equipment and instruments | 8.9 | 
-| Other expenses | -13.2 | 
-| By industry |  | 
-| Primary industry | -6.1 | 
-| Secondary industry | -3.6 | 
-| Tertiary industry | -10.9 | 
-| By sector |  | 
-| Agriculture, forestry, animal husbandry and fishery | -6.2 | 
-| Mining | 2.5 | 
-| Manufacturing | -2.9 | 
-| Of which: Processing of food from agricultural and sideline products | -4.1 | 
-| Manufacture of foods | -10.7 | 
-| Textile industry | 2.8 | 
-| Manufacture of raw chemical materials and chemical products | -8.4 | 
-| Manufacture of medicines | -9.2 | 
-| Smelting and pressing of non-ferrous metals | -4.9 | 
-| Manufacture of metal products | -9.9 | 
-| Manufacture of general-purpose machinery | -1.2 | 
-| Manufacture of special-purpose machinery | -9.0 | 
-| Manufacture of automobiles | -7.9 | 
-| Manufacture of railway, ship, aerospace and other transport equipment | 14.1 | 
-| Manufacture of electrical machinery and apparatus | -0.1 | 
-| Manufacture of computers, communication equipment and other electronic equipment | 9.9 | 
-| Production and supply of electricity, heat power, gas and water | -7.7 | 
-| Transport, storage and postal services | 0.7 | 
-| Of which: Road transportation | -10.9 | 
-| Water conservancy, environment and public facilities management | -14.4 | 
-| Of which: Water conservancy management | -16.7 | 
-| Management of public facilities | -14.1 | 
-| Education | -15.7 | 
-| Health and social services | -14.1 | 
-| Culture, sports and entertainment | -18.5 | 
-| By statistical category of registration |  | 
-| Of which: Domestic-invested enterprises | -7.9 | 
-| Enterprises funded by investors from Hong Kong, Macao, and Taiwan | -8.4 | 
-| Foreign-invested enterprises | -6.6 | 
-| Note: The growth rates in this table are not adjusted for price factors. |  | 
-Annotations:
-1. Notes on Indicators
-Investment in fixed assets (excluding rural households): It is a general term representing the monetary value of the workload completed in a certain period concerning the construction and acquisition of fixed assets, as well as the related expenses.
-Investment in infrastructure: According to the current statistical rules, investment in infrastructure includes investment in fixed assets in the following industries: production and supply of electricity and heat power, production and supply of gas, production and supply of water, railway transportation, road transportation, water transportation, air transportation, pipeline transport, multi-modal transportation and forwarding agency, loading, unloading and delivery, postal services, telecommunications, radio, TV and satellite transmission services, internet and related services, water conservancy management, ecological conservation and environmental governance, and management of public facilities. The growth rate of investment in infrastructure is calculated on a comparable basis.
-State-holding enterprises: Absolute state-holding where the proportion of the paid-in capital (equity) owned by contributors with a state-owned economic component in the total paid-in capital (equity) of the enterprise is greater than 50%.
-Relative state-holding where the proportion of the paid-in capital (equity) owned by contributors with a state-owned economic component in the total paid-in capital (equity) of the enterprise is no greater than 50%, but is more than the proportion of contributors with any other economic component; or state-holding by agreement where the proportion of contributors with a state-owned economic component is no greater than that of contributors with other economic components, but the actual control of the enterprise is exercised by contributors with a state-owned economic component according to the agreement.
-For enterprises in which both parties each hold 50% and no absolute controlling party is specified, if one of the parties is a state-owned economic component, the enterprise shall be classified as state-holding.
-The investment projects of administrative and public institutions are classified as state-holding.
-Statistical category of registration: The classification is conducted in accordance with the Regulations on the Statistical Classification of Market Entities (Guotongzi [2023] No.14), jointly issued by the National Bureau of Statistics of China and the State Administration for Market Regulation.
-2. Statistical Coverage
-Investment in fixed asset projects with a total planned investment of 5 million yuan or more, as well as investment in all real estate development projects.
-3. Survey Method
-Statistics on investment in fixed assets are collected through a comprehensive monthly survey (with reporting exempted for January).
-4. Definition of Eastern, Central, Western and Northeastern Regions
-The eastern region includes 10 provinces (municipalities), namely, Beijing, Tianjin, Hebei, Shanghai, Jiangsu, Zhejiang, Fujian, Shandong, Guangdong, and Hainan; the central region includes 6 provinces, namely, Shanxi, Anhui, Jiangxi, Henan, Hubei, and Hunan; the western region includes 12 provinces (municipalities and autonomous regions), namely, Inner Mongolia, Guangxi, Chongqing, Sichuan, Guizhou, Yunnan, Xizang, Shaanxi, Gansu, Qinghai, Ningxia, and Xinjiang; the northeastern region includes 3 provinces, namely, Liaoning, Jilin and Heilongjiang.
-5. Industrial Classification Standard
-The Industrial Classification for National Economic Activities (GB/T 4754-2017) was implemented.
-6. Revision of Month-on-Month Data
-According to the results of automatic correction based on the seasonal adjustment model, the month-on-month growth rates of investment in fixed assets (excluding rural households) since October 2025 have been revised. The revised results and month-on-month data for October 2026 are as follows:
-| Year | Months | Growth Rate M/M (%) | 
-| 2025 | October | 1.09 | 
-|  | November | -1.65 | 
-|  | December | -2.87 | 
-| 2026 | January | 2.03 | 
-|  | February | 0.10 | 
-|  | March | -0.54 | 
-|  | April | -2.95 | 
-|  | May | -1.15 | 
-|  | June | -0.20 | 
-|  | July | -0.77 | 
-|  | August | -0.53 | 
-|  | September | 0.85 | 
-|  | October | -2.93 | 
-7. Explanation of Year-on-Year Growth Rate
-In accordance with the reform of investment statistical methods, statistical law enforcement inspections, and other regulations, the data on investment in fixed assets for the same period of the previous year have been revised, and the growth rates of investment in fixed assets are calculated on a comparable basis.
-Due to cross‑regional investment, there are limitations to the comparability between regional investment growth rates and the national investment growth rate.</description>
-      <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965880.html</guid>
     </item>
     <item>
       <title>Industrial Production Operation in October 2026</title>

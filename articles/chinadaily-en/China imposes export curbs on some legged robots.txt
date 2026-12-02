@@ -1,0 +1,32 @@
+TITLE:
+China imposes export curbs on some legged robots
+
+PUBLISHED:
+2026-12-02
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/02/WS6b0f5c46e4b03ebf8519fbf8.html
+
+ARTICLE TEXT:
+China's decision to impose export controls on certain legged robots and related technologies showed its efforts to safeguard national security while providing greater certainty for the safe and orderly development of the global technology industry, industry experts said on Tuesday.
+They made the comments as the Ministry of Commerce and the General Administration of Customs announced on Monday that the controls, covering certain legged and wheel-legged robots, key components, software and technologies, will take effect on Dec 29.
+A Commerce Ministry spokesperson said that such items have clear dual-use characteristics, with potential military applications, including reconnaissance and explosive ordnance disposal.
+The measures are consistent with established international practices and are intended to safeguard national security and interests and fulfill international obligations, including those related to non-proliferation, the spokesperson said.
+Gao Junyao, a researcher at the School of Mechatronics Engineering at the Beijing Institute of Technology, said: "China's quadruped robot technology ranks among the world's most advanced and that domestic manufacturers have achieved mass production. While four-legged robots offer considerable commercial potential in areas such as industrial inspection, emergency response and disaster relief, some high-performance models also carry potential military risks."
+"Introducing targeted export controls at this stage would help China safeguard its national interests and security, contribute to world peace and fulfill its international non-proliferation obligations," he added.
+According to market research firm Counterpoint Research, global shipments of quadruped robots reached about 35,000 units in the first half of 2026, compared with 46,000 for the whole of 2025.
+Chinese manufacturers accounted for nearly 90 percent of the global market, with Unitree Robotics leading the industry with a 37 percent share in the first half.
+Counterpoint expects global shipments to exceed 90,000 units this year for the first time, with annual industry revenue forecast to reach $1.5 billion.
+Guo Peng, director of the export control compliance research and service center at Shanghai University of International Business and Economics, said that the new measures were designed to target sensitive items through clearly defined technical criteria rather than impose blanket restrictions on the robotics industry.
+"The detailed criteria would improve regulatory transparency and predictability, allowing companies to better identify controlled items and establish clear compliance procedures. The controls do not amount to an export ban, nor do they mean that Chinese robotics companies should abandon overseas markets," he emphasized.
+Rather, they establish clearer policy expectations for legitimate trade and international cooperation, he said.
+Under the new rules, certain single-legged and two-legged robots that cannot be assembled into controlled robotic systems are excluded from the relevant hardware restrictions. However, the controls also cover specified software and technologies designed for all types of legged robots, making their scope broader than hardware alone.
+"For Chinese robotics manufacturers, the measures could add to compliance costs in the short term. Over the longer term, however, the clearly defined regulatory boundaries could help companies manage cross-border business risks," Guo said.
+Robotics companies should improve their internal export compliance systems and incorporate licensing requirements into their business planning, turning regulatory compliance into a source of brand credibility and market competitiveness, he added.
+chengyu@chinadaily.com.cn
