@@ -1,0 +1,38 @@
+TITLE:
+Two PLA Air Force stealth UAVs with undisclosed designations draw attention as state media reveals their designs and potential roles ahead of Zhuhai airshow
+
+PUBLISHED:
+2026-12-02 20:50:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1375501.shtml
+
+ARTICLE TEXT:
+A previously undisclosed stealth UAV sits in the outdoor exhibition area at Airshow China in Zhuhai, South China's Guangdong Province. Photo: Screenshot from CCTV News military channel
+As preparations are underway for the upcoming 16th China International Aviation and Aerospace Exhibition (Airshow China), footage of two stealth unmanned aerial vehicles (UAVs) aired by the CCTV News military channel on Tuesday evening has captured widespread attention on Chinese social media, with some netizens expressing curiosity about their possible model designations. 
+The Global Times spoke with military experts on Wednesday to get their insights into the duo's distinctive aerodynamic layouts and likely operational missions.
+CCTV News military channel presented footage of the two stealth UAVs at the exhibition compound for the airshow. One aircraft appears to be a previously unseen stealth UAV, whereas the second was among the new drones featured in the September 2025 V-Day military parade. 
+After seeing the footage, some netizens discussed the increasingly sophisticated designs of stealth aircraft and the technologies developed to detect and counter them. Speculation over the UAVs' potential roles also abounded, ranging from loyal wingman drones and reconnaissance platforms to stealth target drones. Some netizens even joked that using such an advanced-looking aircraft as a target drone would be quite a luxury.
+Judging from its exterior, the first aircraft incorporates several features consistent with stealth design. Its fuselage and nose have a diamond-shaped configuration, while the air intake is positioned on the upper surface of the fuselage, Fu Qianshao, a Chinese military affairs expert, said in the CCTV video.
+Its wing design is particularly distinctive as it features two stepped trailing edges. The inner wing section has a relatively long chord and larger wing area, providing greater structural strength and enabling the aircraft to carry heavier loads. This configuration is also beneficial for maneuverability during flight, Fu explained.
+The expert also pointed to several small protrusions on the tail and beneath the wings. These house actuators that control the movement of the aircraft's movable control surfaces. Enclosing the actuators within these protrusions helps reduce drag while improving the aircraft's stealth.
+As for its potential mission profile, the aircraft bears some resemblance to a loyal wingman drone, Fu noted. However, a closer examination reveals that it does not appear to have an internal weapons bay in its belly. This raises questions about whether it could serve in such a role, as carrying missiles beneath its wings would compromise its stealth performance.
+Another possibility is that it could be a stealth reconnaissance UAV, Fu said. Yet, the aircraft does not appear to have visible optical windows or sensors, which would normally be visible if it were designed for electro-optical reconnaissance. It remains unclear whether it carries radar equipment, although the nose section appears to offer space for such a system.
+The aircraft might also serve other purposes, including being a stealth target drone, Fu said, adding that its actual role remains uncertain.
+The second UAV, whose model designation has yet to be disclosed, was previously spotted during China's V-Day military parade in September 2025. The formation then included multiple new types of drones, including new armed reconnaissance drones, wingman drones, air superiority drones, and shipborne unmanned helicopters. These aircraft were all debuting for the first time. They are capable of stealth attacks, with wide coverage and autonomous collaboration, bringing innovative new paradigms to future air combat.
+A new type of unmanned aerial vehicle makes its debut during China's V-day military parade on September 3, 2025. Photo: Screenshot from the Xinhua News Agency
+Zhang Junshe, another Chinese military affairs expert, told the Global Times on Wednesday that several features of its exterior suggest an emphasis on reducing its radar signature.
+First, its smooth, pointed, triangular-shaped nose helps reduce the likelihood of detection by opposing radar systems.
+Second, its air intake is located on the upper surface of the fuselage, a configuration that can reduce exposure to ground-based radar detection. Such an arrangement offers multiple advantages: It contributes to stealth performance while freeing up space inside the fuselage for internal weapons bays, detection and reconnaissance equipment, or landing gear. The elevated position of the air intake also improves the aircraft's adaptability during takeoff and landing, making it less susceptible to damage from foreign objects on the ground.
+Third, the aircraft features a V-shaped tail, which can further enhance its stealth. Conventional aircraft generally feature separate horizontal and vertical tail surfaces. A V-tail combines these functions into two inclined surfaces, reducing the number of independent control surfaces and structural components while simplifying the aircraft's overall shape.
+Some UAVs dispense with tail surfaces altogether to reduce their radar cross-section, but this also increases the complexity of flight control. The V-tail therefore represents a compromise between achieving a high degree of stealth and maintaining manageable flight control, Zhang said.
+The CCTV video suggests that the aircraft could potentially serve as a "loyal wingman."
+Wingman drones, also known as "loyal wingmen," represent a key concept in recent years within the drone sector and are widely regarded as a vital component of future unmanned combat systems.
+A technical expert told the Global Times previously that wingman drones can operate in close formation with manned warplanes, enabling efficient coordination in air superiority, air defense and suppression, as well as escort tasks. This approach not only addresses limitations such as the limited operational capacity of manned aircraft and aging fleets but also facilitates the development of new unmanned combat capabilities to establish a manned-unmanned collaborative warfare paradigm.
+So far, a wide variety of UAVs have already arrived at the exhibition site ahead of Airshow China, which is set to be held in Zhuhai, South China's Guangdong Province, from December 7 to 13 and will offer visitors a closer look at the latest developments in unmanned aviation.

@@ -1,0 +1,30 @@
+TITLE:
+China's core AI industry exceeds 1.2 trillion yuan, as applications expand across manufacturing, consumer devices
+
+PUBLISHED:
+2026-12-03 15:07:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375548.shtml
+
+ARTICLE TEXT:
+Dozens of industrial humanoid robots carry out training tasks at a smart factory in the Qianwan New Area in Ningbo, East China's Zhejiang Province. Photo: VCG 
+China's core artificial intelligence (AI) industry has surpassed 1.2 trillion yuan ($180.1 billion) in market size, with the number of AI enterprises exceeding 6,600, as the technology continues to gain traction in sectors including manufacturing and consumer electronics, the CCTV News reported on Wednesday.
+The 2026 "AI Plus" Industrial Ecosystem Conference, the second edition of the event, jointly organized by the Internet Society of China (ISC) and the World Data Organization (WDO), was held in Beijing from Tuesday to Thursday, focusing on the large-scale application of AI and industrial collaboration across data, computing power, AI models and smart devices. 
+Wei Wei, director-general of the Department of Science and Technology of the Ministry of Industry and Information Technology (MIIT), said at the conference that the adoption rate of AI technologies among manufacturing enterprises above the designated size in China had exceeded 30 percent, while the number of humanoid robot models had surpassed 400. And, shipments of smart devices, including AI-powered smartphones and personal computers, exceeded 100 million units in the first half of this year, according to the CCTV News.
+In the consumer electronics sector, Chinese smartphone manufacturers are stepping up cooperation with AI companies to integrate AI agents into their smart devices.
+Chinese smartphone maker OPPO and Alibaba have agreed to deepen strategic partnership, with cooperation focusing on personal AI agents, greater openness in the Qwen ecosystem and large language model technologies, as the two companies explore a next-generation model combining smart devices with personal AI agents, Alibaba Cloud announced on Thursday.
+The two companies plan to combine Alibaba's Qwen model and AI agent technologies with OPPO's expertise in smart devices and consumer use cases to deliver more personalized, proactive and seamless AI-powered services.
+In September, Alibaba launched Qwen Intelligence, a full-stack AI agent solution designed for smartphone manufacturers. According to Alibaba Group, the solution provides smartphone makers with access to a Qwen-powered agent platform, enabling next-generation smartphones to perform complex tasks across multiple applications.
+As AI applications continue to expand, the supply of high-quality training data has also become a key issue for the industry.
+Xia Bing, deputy head of the National Data Administration (NDA), said at the conference that the administration had guided 106 leading organizations responsible for developing high-quality industry datasets, 140 pilot organizations and a nationwide data annotation network in identifying training data needs, with the aim of better aligning data supply with practical application requirements.
+Beyond data supply, fragmented application scenarios and high deployment costs remain challenges to the large-scale adoption of AI. According to the ISC, the association announced the results of its 2026 "AI Plus" application case collection initiative at the conference. The association also launched a talent development program focused on the practical engineering and deployment of AI technologies in partnership with the China Academy of Information and Communications Technology (CAICT).
+At the policy level, this year's Government Work Report, delivered in March, proposed for the first time the development of new forms of the intelligent economy, calling for accelerated adoption of next-generation smart devices and AI agents, as well as the commercialization and large-scale application of AI in key industries.
+A State Council executive meeting held on October 16 called for using practical applications to drive technological innovation, deepening the "AI Plus" initiative and strengthening coordination between supply and demand with a focus on the real economy, while encouraging joint research and development and expanding application scenarios.
+Global Times
