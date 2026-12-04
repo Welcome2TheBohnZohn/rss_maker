@@ -31,31 +31,29 @@ RSS FEED: feeds/mfa-cn.xml
 
 SOURCE: China Military English
 URL: http://eng.chinamil.com.cn/index.html
-STATUS: SOURCE FAILED
-CANDIDATE LINKS FOUND: 0
-ARTICLES ATTEMPTED: 0
-ARTICLES WITH TEXT: 0
-ARTICLES WITH PUB DATE: 0
+STATUS: WORKING
+CANDIDATE LINKS FOUND: 30
+ARTICLES ATTEMPTED: 10
+ARTICLES WITH TEXT: 10
+ARTICLES WITH PUB DATE: 10
 ARTICLES WITH PUB TIME: 0
 ARTICLES WITH EXPLICIT TIMEZONE: 0
 ARTICLES SKIPPED/FAILED: 0
 RSS FEED: feeds/chinamil-en.xml
-ERROR: HTTPConnectionPool(host='eng.chinamil.com.cn', port=80): Max retries exceeded with url: /index.html (Caused by NewConnectionError("HTTPConnection(host='eng.chinamil.com.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 
 ----------------------------------------------------------------------
 
 SOURCE: 81 CN
 URL: http://www.81.cn/?big=jian
-STATUS: SOURCE FAILED
-CANDIDATE LINKS FOUND: 0
-ARTICLES ATTEMPTED: 0
-ARTICLES WITH TEXT: 0
-ARTICLES WITH PUB DATE: 0
+STATUS: WORKING
+CANDIDATE LINKS FOUND: 30
+ARTICLES ATTEMPTED: 10
+ARTICLES WITH TEXT: 10
+ARTICLES WITH PUB DATE: 10
 ARTICLES WITH PUB TIME: 0
 ARTICLES WITH EXPLICIT TIMEZONE: 0
 ARTICLES SKIPPED/FAILED: 0
 RSS FEED: feeds/81-cn.xml
-ERROR: HTTPConnectionPool(host='www.81.cn', port=80): Max retries exceeded with url: /?big=jian (Caused by NewConnectionError("HTTPConnection(host='www.81.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 
 ----------------------------------------------------------------------
 
@@ -341,14 +339,14 @@ RSS FEED: feeds/cctv-en.xml
 
 SOURCE: CCTV Chinese
 URL: https://www.cctv.com/
-STATUS: WORKING
+STATUS: PARTIAL
 CANDIDATE LINKS FOUND: 30
-ARTICLES ATTEMPTED: 29
-ARTICLES WITH TEXT: 10
-ARTICLES WITH PUB DATE: 10
-ARTICLES WITH PUB TIME: 1
+ARTICLES ATTEMPTED: 30
+ARTICLES WITH TEXT: 9
+ARTICLES WITH PUB DATE: 9
+ARTICLES WITH PUB TIME: 2
 ARTICLES WITH EXPLICIT TIMEZONE: 0
-ARTICLES SKIPPED/FAILED: 19
+ARTICLES SKIPPED/FAILED: 21
 RSS FEED: feeds/cctv-cn.xml
 
 ----------------------------------------------------------------------
