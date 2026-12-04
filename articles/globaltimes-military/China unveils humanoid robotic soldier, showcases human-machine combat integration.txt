@@ -1,0 +1,30 @@
+TITLE:
+China unveils humanoid robotic soldier, showcases human-machine combat integration
+
+PUBLISHED:
+2026-12-03 14:44:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1375547.shtml
+
+ARTICLE TEXT:
+China has unveiled a lifelike humanoid robot soldier, with CCTV's military channel releasing footage of the machine carrying out a wide range of combat tasks alongside quadruped "robot wolves" at the 16th China International Aviation and Aerospace Exhibition (Airshow China).
+The video, released by CCTV's military channel on Wednesday, showed the robot at a Chinese ordnance testing ground. The Global Times noted that the machine, which was taller than the reporter and clad in body armor, was shown operating in a simulated battlefield environment. The robot's human-like proportions and full upper and lower limb configuration allow it to use roads built for people and perform actions designed for human bodies, the report said.
+In the video, the robot squats on one leg and waves toward three robot wolves behind it. The gesture is described as a signal that the area ahead is safe and that it is possible to advance.
+The coordination was made possible by a communications node mounted on the robot, which enables regional interconnection between different unmanned platforms. The system uses optical fiber, 5G and frequency pairing technology, and can link up with both quadruped and humanoid unmanned systems equipped with similar devices, the report said.
+The robot was also filmed crawling forward and placing a blasting cylinder, an explosive-filled demolition tube. The ability to crawl, grip and place objects reflects the natural advantages of a bipedal design, allowing the machine to traverse the same paths as humans and perform human-like actions. In a real battlefield, such tasks would spare soldiers from direct exposure to danger, CCTV News military channel reported.
+Lifelike humanoid robotic soldiers and quadruped robot "wolves" are seen at the upcoming 16th China International Aviation and Aerospace Exhibition (Airshow China) in Zhuhai, South China's Guangdong Province. Photo: Screenshots from CCTV News military channel
+Current prototypes have been assigned specialized roles including combat engineer, chemical defense and reconnaissance, the report said. The machine was also tested in a simulated urban street-fighting environment, where unmanned intelligent equipment is gradually filling dangerous gaps on the battlefield in future combat concepts. Footage showed a reporter following a smaller robot wolf into the mock streets.
+Three robot wolves accompanied the humanoid soldier. One, a smaller model making its first public appearance, is designed for unmanned demolition and can carry explosive payloads for suicide attacks and tracking strikes. It was shown moving at high speed through narrow obstacles and confined spaces.
+Quadruped robots have natural advantages in mobility through tight spaces and in carrying weapon payloads, while the humanoid can operate in environments built for people. Together, the two systems form a complementary force, the report said.
+In a separate demonstration, a reporter put on a wearable teleoperation device that turned the humanoid robot beside her into a "surrogate body." She said its movements - extending the left arm, lowering both hands, squatting, standing and walking forward - matched her own almost exactly. The robot repeated each action in real time, as the video showed.
+"The feeling was extraordinary," said the reporter. "It means the robot can go to dangerous places instead of a human soldier. Today, when the humanoid 'brain' has not yet fully broken through and evolved, we can copy human experience to the dangerous front line. Human-machine coordination from science fiction films is becoming reality," she said.
+Wang Xiaosen, a news spokesperson for China North Industries Group Corporation Limited at the airshow, said the robot possesses strong situational awareness, with optical and radar sensors that enable autonomous navigation, autonomous patrol and risk control over key areas. Its multi-degree-of-freedom manipulator can be used to handle hazardous situations, he added.
+Military expert Song Zhongping told the Global Times that judging from the video, the displayed robot still requires human control to avoid obstacles and is not yet fully autonomous.
+"It will take some time before it can completely replace human soldiers. But with the continuous development of China's AI technology, this could become reality in the future," he noted. "Through wearable devices, humanoid robot soldiers could become stand-ins for real soldiers one day."
