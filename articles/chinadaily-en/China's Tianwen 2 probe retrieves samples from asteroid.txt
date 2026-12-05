@@ -1,0 +1,31 @@
+TITLE:
+China's Tianwen 2 probe retrieves samples from asteroid
+
+PUBLISHED:
+2026-12-05
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/05/WS6b13ca34e4b03ebf851a07c4.html
+
+ARTICLE TEXT:
+China's Tianwen 2 robotic probe carried out its first sampling operation on asteroid 2016 HO3 on Saturday, successfully retrieving samples from the asteroid.
+The move marks the first-ever asteroid sampling by China and also the third time that the nation has collected extraterrestrial substances, following two successful lunar sampling missions in December 2020 and June 2024. It has also made China the third country that has successfully sampled an asteroid, after Japan and the United States.
+According to the China National Space Administration, the sampling operation began on Saturday morning at an altitude of 30 meters above the asteroid. The spacecraft synchronized its velocity and attitude with the asteroid's rotation and aligned with the target sampling site through autonomous navigation and control.
+It then descended vertically, made high-precision contact at 11:59 am with the designated area on the 2016 HO3, and soon collected samples via its brush/gas-excitation sample acquisition mechanism, and lifted off smoothly after completing the maneuvers.
+Video data from the sampling-process monitoring camera onboard the spacecraft confirmed the successful completion of the sampling procedures, the administration said.
+The Tianwen 2 mission, which represents China's first attempt to bring pristine asteroid samples back to Earth, was launched on May 29, 2025, when a Long March 3B rocket carrying the probe blasted off from the Xichang Satellite Launch Center in Sichuan province.
+En route to the asteroid, the probe carried out a series of operations, including deep-space maneuvers and mid-course corrections.
+In early July, it rendezvoused with 2016 HO3 after traveling around 1 billion kilometers in a 400-day interplanetary journey.
+After that, Tianwen 2 carried out scientific observations at varying altitudes above the asteroid, collecting high-resolution imagery, spectral readings, thermal radiation and other key data.
+By analyzing these datasets, the mission team derived the asteroid's orbit, rotational properties, dimensions, morphology and surface characteristics.
+This marks the world's first close-range investigation of 2016 HO3. The findings have helped to advance scientific understanding of near-Earth asteroids, according to the administration.
+The 2016 HO3, which is also known as 469219 Kamo'oalewa, orbits the sun and, therefore, is a constant companion of Earth. It is too distant to be considered a true satellite of Earth, but is the best and most stable example to date of a quasi-satellite.
+The administration explained that the asteroid exhibits complex rotational behavior and is the smallest celestial body ever targeted for sample return, posing extreme technical challenges and risks.
+"To address this, the mission team adopted an approach of 'flying, surveying, designing and deciding in parallel'. Researchers maintained continuous monitoring and analysis of the asteroid's rotation patterns, refined sampling strategies, and ran ground simulation and validation tests, and performed trials of flight control maneuvers... and sampling methods, laying the technical groundwork for the first sample collection attempt," it said in a statement.
+Ahead of its scheduled return to Earth in April 2027, Tianwen 2 will continue sample acquisition and scientific observations as soon as the probe's safety is ensured, the administration noted.
