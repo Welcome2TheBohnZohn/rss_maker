@@ -1,0 +1,29 @@
+TITLE:
+China unveils CS-200, CS-500 drones with annual production capacity of up to 100,000 units
+
+PUBLISHED:
+2026-12-07 15:43:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1375776.shtml
+
+ARTICLE TEXT:
+A row of CS-500 drones on display at the 16th China International Aviation and Aerospace Exhibition Photo: Liu Xuanzun/Global Times
+China has unveiled two domestically developed high-speed drone systems, the Cloud Shadow-200 (CS-200) and CS-500, at the 16th China International Aviation and Aerospace Exhibition, which opened on Monday in Zhuhai, South China's Guangdong Province, showcasing a new approach to low-cost, large-scale drone manufacturing that draws on automotive production techniques.
+The two systems, developed by the Aviation Industry Corporation of China, made their public debut at the exhibition. Their manufacturers are applying automotive manufacturing processes and supply-chain practices to drone production, with a focus on streamlining manufacturing, reducing costs and enabling mass production. The production lines are designed to support a regular annual output of 10,000 units, with maximum capacity reaching 100,000, according to information obtained by the Global Times at the exhibition. 
+The CS-500 is a medium-sized, high-speed drone system designed for low-cost, high-volume production and expendable deployment. It also features intelligent swarm coordination capabilities.
+Both drone systems are powered by simplified, compact turbojet engines and can cruise at speeds of up to Mach 0.5, simulating low-subsonic flight conditions. They are designed around streamlined assembly-line production, automotive-grade components and a fully domestic supply chain, while minimizing precision machining to reduce manufacturing costs. 
+Their production model draws on the economies of scale of the automotive industry, while rocket-assisted launch systems enable rapid deployment and simplified logistical support.
+The CS-500 can carry a payload of up to 100 kilograms, while the smaller CS-200 has a payload capacity of 50 kilograms. Both feature integrated inertial navigation and satellite navigation systems, allowing them to follow pre-planned flight routes autonomously. Flying at extremely low altitudes is intended to reduce the likelihood of radar detection. 
+Both systems are also equipped with intelligent automated combat management capabilities. The CS-500 can dynamically assess battlefield conditions, integrate intelligence and formulate tactical responses, while remaining compatible with existing command systems across different military branches. Its capabilities can also be refined through continuous updates based on operational data.
+The CS-200 features the Kongming intelligent automated combat management system, which similarly supports battlefield awareness, intelligence integration and rapid tactical planning.
+The two systems are designed for multiple tactical roles, including acting as decoys to exhaust an adversary's air defense missiles and overwhelm air defense networks, as well as operating in coordinated swarms to penetrate conventional air defense systems.
+The CS-500 can be deployed in swarms to conduct saturation attacks against high-value targets, while the CS-200 is designed to provide coordinated strikes against important targets such as command facilities and air defense positions.
+Their debut highlights an emerging manufacturing approach that combines automotive-style mass production with intelligent drone coordination, potentially expanding the scale and affordability of unmanned aerial systems, the Global Times learned. 
+This year's event, running from Monday to Sunday, is set to bring together more than 1,100 exhibitors, over 3,000 pieces of equipment and more than 170 aircraft. Over the years, the event has evolved into an important platform that showcases China's advances in defense technology and equipment.

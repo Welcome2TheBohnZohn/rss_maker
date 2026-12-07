@@ -1,0 +1,36 @@
+TITLE:
+Long March-9B heavy-lift rocket leads reusable rocket lineup at Airshow China
+
+PUBLISHED:
+2026-12-07 12:47:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375764.shtml
+
+ARTICLE TEXT:
+A model Long March-9B stands on display at Airshow China in Zhuhai, South China's Guangdong Province, on December 7, 2026. Photo: Deng Xiaoci/Global Times
+What will the next generation of Chinese launch vehicles look like? At the 16th Airshow China in Zhuhai, South China's Guangdong Province, the state-owned aerospace giant China Aerospace Science and Technology Corporation (CASC) offered its answer on Monday: greater payload capacity, full reusability and the ability to support space launches on an industrial scale.
+At the heart of this vision is the Long March-9B heavy-lift rocket. With both stages designed to be fully reusable, the rocket is currently undergoing research and verification of key technologies, the Global Times learned from CASC. Alongside it, a growing family of reusable launch vehicles is taking shape to meet China's increasingly diverse demand for space exploration and commercial space transportation.
+The year 2026 marks both the 70th anniversary of the founding of China's space program and the 30th anniversary of Airshow China. At this year's exhibition, CASC is presenting nearly 100 technological achievements, with new exhibits expected to account for more than 70 percent of the total. Reusable and heavy-lift rockets are being displayed on the largest scale in the history of the air show, according to the corporation.
+A towering model of the Long March-9B and a full-scale model of its first-stage engine section are among the most striking exhibits in the CASC exhibition area. An array of 30 engines gives visitors a sense of the scale of China's future heavy-lift launch vehicle.
+Yet the significance of the Long March-9B lies not only in what it will be able to carry into space, but also in what it is designed to bring back. Unlike launch vehicles designed for first-stage recovery alone, the Long March-9B is designed to achieve full reusability, with both stages adopting vertical recovery methods, according to the China Academy of Launch Vehicle Technology under CASC.
+The academy noted that once operational, the rocket's 50-ton-class payload capacity to low Earth orbit, combined with the cost advantages of full reusability, will provide strong support for the rapid deployment of large-scale satellite constellations, the transportation of heavy payloads for crewed lunar landing missions and more complex deep-space exploration missions.
+While full reusability remains a development objective for the Long March-9B, another exhibit in Zhuhai demonstrates that China has already achieved a major breakthrough in first-stage recovery during an actual orbital launch mission.
+Making their air show debut are the Long March-10B rocket and its maritime net-based recovery system. In July this year, the rocket completed its maiden flight from the Hainan commercial spacecraft launch site, with its second stage successfully entering orbit and its first stage recovered through a net-based capture system.
+CASC described the achievement as China's first successful controlled recovery of a rocket first stage following an actual orbital-class flight profile and the world's first net-based rocket recovery, marking a historic breakthrough in the country's reusable rocket development.
+CASC is also developing the Long March-10C, a next-generation medium-lift reusable launch vehicle that uses liquid oxygen and methane as propellants in both stages. Its payload capacity to low Earth orbit in a reusable configuration is designed to reach the 25-ton class, enabling it to better accommodate different commercial launch missions.
+Recovering a rocket is an engineering achievement, but turning reusable rockets into a reliable and readily available means of transportation presents another challenge. For China's rapidly developing commercial space sector, the ability to manufacture launch vehicles in batches could be just as important as the ability to recover them.
+The Long March-12B, another major exhibit at this year's air show, has been developed with precisely this demand in mind.
+As the first launch vehicle developed under the overall leadership of CASC's commercial rocket subsidiary, the Long March-12B completed its maiden flight in June this year after a development period of just 21 months, according to CASC.
+Specifically developed to meet demand for large-scale satellite internet constellation deployment, the rocket is designed to achieve a 20-ton-class payload capacity to low Earth orbit in a reusable configuration following iterative upgrades.
+With its substantial payload capacity, reusable technology roadmap and batch production capabilities, the Long March-12B has been described by its developer as a "space heavy truck," intended to provide reliable, efficient and sustainable launch services for China's low Earth orbit satellite internet constellations.
+CASC said it is working to optimize its launch vehicle portfolio, reduce the overall cost of placing payloads into orbit, strengthen launch service capabilities and establish rocket recovery and reuse systems to meet growing demand for large-scale, low-cost access to space.
+CASC is also presenting its latest space-based intelligent technologies, including an intelligent satellite constellation, a space-based AI information infrastructure platform and AI foundation models. These technologies are intended to make satellites more capable of processing information in orbit and delivering useful results to users on the ground.
+Beyond commercial applications, China's deep-space exploration program has also brought a fresh scientific achievement to this year's air show. On Saturday, just two days before the exhibition opened, the Tianwen-2 probe successfully conducted its first sampling operation on asteroid 2016HO3, acquiring samples from the celestial body.
+A full-scale model of the probe, reproducing the actual configuration of its main spacecraft and return capsule, is on display in Zhuhai, allowing visitors to take a closer look at a spacecraft that is currently carrying out one of China's most ambitious deep-space exploration missions.

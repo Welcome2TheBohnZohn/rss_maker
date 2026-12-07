@@ -1,0 +1,27 @@
+TITLE:
+GT Voice: US chip controls can't define China's 2027 AI development
+
+PUBLISHED:
+2026-12-07 22:31:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375805.shtml
+
+ARTICLE TEXT:
+AI Photo: VCG
+Bloomberg Intelligence recently predicted that American artificial intelligence (AI) labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders. Such predictions echo the thinking behind US chip restrictions, which is that by cutting off China's access to American-made chips, the US can preserve its lead in AI. 
+However, such a narrative is overly simplistic, if not naive. The development of the AI industry is far more complex than some anti-China hawks in the US seem to think, and its direction cannot simply be dictated by geopolitical calculations in Washington. Restrictions have not stopped or even slowed China's rising technological capabilities before, and there is no reason to believe they will in the future. On the contrary, the US restrictions may very well restrict its own tech development.
+However advanced Nvidia's chips may currently be, they should not be put on a pedestal. Their technological edge alone is not enough to define the upper limit of China's AI industry. In recent years, the US has tightened restrictions on chip exports to China, yet China's AI industry has continued to advance, accompanied by faster progress in developing homegrown computing power. 
+Each time the US pushes down harder on one end by tightening export controls, China pushes back from the other by accelerating its technological innovation. In fact, there are good reasons to believe that China's drive for self-reliance and innovation could gather even greater momentum, potentially tipping the balance in its favor.
+China's AI industry is already answering through concrete results. Notably, recently, while many in the US pushed for more restrictions on chip exports to China, DeepSeek officially open-sourced the production-grade inference code for DeepInfer on Huawei's Ascend platform. This has been hailed by many industry analysts as a true milestone for China's AI development that deserves a standing ovation. Why? Because it is rooted in a domestically built Ascend computing foundation rather than being a mere laboratory demo.
+None of this is to suggest that Nvidia's technological edge or the impact of US chip export controls should be underestimated. The advantages of advanced US chips in performance and training efficiency remain clear. But Chinese developers are finding ways to overcome or mitigate the constraints imposed by limited access to Nvidia chips, and to train competitive models on homegrown computing power.
+The DeepSeek-Huawei cooperation is likely just the beginning of the story for China's homegrown computing power. It only offers a glimpse of what China's computing-power industry has achieved so far. But the industry is advancing rapidly, with progress emerging month by month. This momentum is widely expected to accelerate further in 2027, particularly as discussions of tighter US chip export controls add to the impetus for China to develop its own capabilities.
+Chinese technology companies are stepping up their investment in this area. If some in Washington are concerned that China's AI industry may lack sufficient investment, there is little reason for such concern. Whatever their profit margins may be, Chinese technology companies have increasingly recognized the importance of investing more in research and development. This determination is giving a strong boost to homegrown innovation, and the drive to invest in technological progress is set to grow even stronger.
+China is building a broad-based foundation for AI development, with progress spanning multiple fields and layers of the industry. This gives its AI sector a solid footing and greater resilience. China's AI industry will accelerate further in 2027. How fast it develops will not depend on US chip export controls, but on the strength of its own internal drive for innovation and technological progress.
+Predicting a slowdown in China's AI development just because the US may further tighten its restrictions on chip exports reflects the arrogance of some in the US who lack the proper understanding of what drives China's AI development. Such a prediction, like many pessimistic forecasts about China's economy before it, will prove wrong in time. Indeed, the Bloomberg Intelligence's prediction underscores the growing anxiety of many in the US over the country's AI development.

@@ -1,0 +1,27 @@
+TITLE:
+Chinese researchers develop world's most accurate gravity field model
+
+PUBLISHED:
+2026-12-07 20:45:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375791.shtml
+
+ARTICLE TEXT:
+A map provided by the Chinese Academy of Surveying and Mapping shows global geoid heights. Photo: Xinhua report
+Chinese researchers have developed the most accurate model of Earth's gravity field of its kind, with a spatial resolution of about 1.85 kilometers and accuracy improvement of up to 37 percent in some regions compared with the previous model, the Xinhua News Agency reported on Sunday, citing the Chinese Academy of Surveying and Mapping (CASM).
+Co-developed by the CASM and Wuhan University, the model, known as WHU-CASM-UGM2025, extends the representation of Earth's gravity field to spherical harmonic degree and order 11,000. It has been evaluated by the International Center for Global Earth Models (ICGEM) and made publicly available, according to Xinhua and the ICGEM database.
+Speaking at the CASM's annual achievements showcase held in Beijing over the weekend, Jiang Tao, a researcher at the academy and leader of the research team, said the highest degree among nine ultra-high-degree models released by the ICGEM was 5,540, with errors still reaching tens of milligals in complex terrain.
+The Chinese research team integrated gravity and topographic data from around the world. Validation in complex-terrain areas of China, the US and Europe showed accuracy gains of up to about 37 percent over the previous 5,540-degree XGM2019e model, Xinhua reported.
+A global gravity anomaly map provided by the Chinese Academy of Surveying and Mapping Photo: Xinhua report
+In an earlier study published in the academic journal Surveys in Geophysics in February, researchers used an iterative downward continuation method to extend the existing XGM2019e model over continental areas to a degree and order of 10,799 in ellipsoidal harmonics. Validation against ground-based observations showed that the enhanced model improved accuracy by approximately 25 percent in Colorado, the US and 37 percent in Switzerland compared with XGM2019e. 
+Gravity field models, constructed using measurements from ground-based gravimeters or data derived from satellite orbital perturbations, provide a foundation for establishing unified elevation reference systems and supporting precise autonomous navigation for ships and aircraft. A higher spherical harmonic degree allows a model to capture finer details of Earth's gravity field.
+According to Jiang, the model can help convert heights measured through satellite positioning into elevations above sea level, significantly reducing the workload of conventional elevation surveys over long distances. Its potential applications include transportation infrastructure, water conservancy projects, natural resource management, urban development and satellite-based mapping worldwide, Xinhua reported. 
+High-precision gravity field models can also help reduce the accumulation of errors in inertial navigation and support autonomous positioning when satellite navigation signals are disrupted, according to the report.
+Global Times
