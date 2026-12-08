@@ -1,0 +1,23 @@
+TITLE:
+China's core AI industry tops 1.2 trillion yuan as enterprise count exceeds 6,600
+
+PUBLISHED:
+2026-12-02
+
+SOURCE:
+PRC Government English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.www.gov.cn/news/202612/02/content_WS6b1015d0c6d00ca5f9a0ebb9.html
+
+ARTICLE TEXT:
+BEIJING, Dec. 2 -- China's core artificial intelligence industry has surpassed 1.2 trillion yuan (about 178.9 billion U.S. dollars), with the number of AI enterprises exceeding 6,600, a senior official said at an industry conference in Beijing.
+Wei Wei, director of the science and technology department at the Ministry of Industry and Information Technology (MIIT), released the figures at the 2026 AI Plus industrial ecosystem conference, held in Beijing from Dec. 1 to 3.
+The application of AI technologies among major manufacturing enterprises has exceeded 30 percent since China launched a special initiative to integrate AI into manufacturing in late 2025. More than 400 models of humanoid robots have been developed, while shipments of intelligent terminals, including AI-powered smartphones and computers, exceeded 100 million units in the first half of 2026, Wei was quoted by a China Media Group report on Wednesday as saying.
+The MIIT will continue to push for breakthroughs in key core technologies such as high-end chips and underlying algorithms, and make forward-looking arrangements for frontier technologies including brain-inspired intelligence and world models, Wei said.
+The ministry will focus on key industries such as raw materials and equipment manufacturing, promote a batch of high-value scenarios and typical applications, and leverage the guiding role of the national AI fund to drive greater social capital investment, the official added.
+Addressing the data underpinning AI development, Xia Bing, deputy director of the National Data Administration, said the administration will promote and facilitate the precise and efficient alignment of data supply with AI application scenarios.
+Xia noted that the administration has guided 106 industry consortia in building high-quality datasets and designated 140 pilot units, while establishing a national data annotation network covering seven pilot cities and 32 additional cities, and carrying out extensive collection of demand for various types of training data.

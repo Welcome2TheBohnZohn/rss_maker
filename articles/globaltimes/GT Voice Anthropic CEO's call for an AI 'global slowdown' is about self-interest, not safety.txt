@@ -1,0 +1,30 @@
+TITLE:
+GT Voice: Anthropic CEO's call for an AI 'global slowdown' is about self-interest, not safety
+
+PUBLISHED:
+2026-12-08 23:19:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375886.shtml
+
+ARTICLE TEXT:
+AI Photo: VCG
+In a comment on social media platform X, Anthropic CEO Dario Amodei said that the US artificial intelligence (AI) industry should not unilaterally pause unless China joined a "truly global, verifiable pause." 
+He put the chances of that happening as "very low" and proposed instead a "global slowdown," involving measures such as "export controls on chips, crackdowns on distillation, and rapid increases in lab security" to "slow down China enough that we can afford the pacing in democracies." 
+This is not a global AI safety strategy; it is a blatant attempt to use AI safety as a pretext for containing China's technological progress.
+AI safety is a shared challenge for humanity, not a tool for individual companies to pursue their own commercial interests. The purpose behind Amodei's idea is clear: He is seeking to capitalize on public concerns about AI safety to slow China's AI development, including by restricting China's access to advanced chips. 
+As the head of a US tech company, Amodei is in effect looking to draw on Washington's political power to hold back his company's Chinese competitors. This is a matter of unfair commercial competition, not global AI safety.
+Amodei's remarks reflect the anxiety some US tech companies appear to feel as Chinese AI developers make progress. Rather than competing on the strength of their own technological capabilities, they may see restricting Chinese competitors as a way to protect their market position. By invoking AI safety, they are seeking to justify restrictive measures to hold back those competitors, even at the cost of a global slowdown in AI development.
+Amodei has expressed similar views before, but the context of his latest remarks is noteworthy. In the wake of the controversy surrounding Nvidia CEO Jensen Huang, calls for tighter controls on advanced chip exports to China have grown louder in the US. Against this backdrop, Amodei's renewed call to "slow down China" risks further complicating public debate in the US, deepening divisions within the American tech industry and adding to uncertainty across global technology supply chains.
+According to Bloomberg, the US in November announced new rules requiring a license to purchase advanced AI chips from American manufacturers, including Nvidia, for data center operators in Singapore, Malaysia, Thailand, and Indonesia. These measures risk disrupting global technology supply chains. They raise questions about whether preserving America's AI advantage is being given greater weight than the broader interests of AI development, with a global slowdown seemingly treated as an acceptable price to pay.
+China's AI development will not be slowed down by such pressure. On the contrary, it is likely to move forward at an even faster pace, increasingly driven by indigenous innovation and homegrown technologies. Whether through export controls on advanced chips or other technological restrictions, attempts to hold China back will not stop its AI industry from advancing. If anything, such pressure will only reinforce China's determination to strengthen its own technological capabilities and accelerate its pursuit of innovation.
+China's pursuit of AI development does not mean it is paying any less attention to safety. On the contrary, China has consistently placed great importance on AI safety and has taken concrete steps to address the risks posed by the technology. These efforts will continue to deepen as AI advances. China, the US and other economies have considerable scope to cooperate on AI safety. 
+Chinese Foreign Ministry spokesperson Mao Ning said on Tuesday that AI development and governance require the practice of true multilateralism. China supports in-depth exchanges and practical cooperation on AI safety and security at the UN and other multilateral platforms to build a global governance framework on broad-based consensus, and ensure it is safe, reliable and controllable, said the spokesperson.
+China is advancing AI development while strengthening safeguards, demonstrating that progress and safety can go hand in hand. Its efforts are not only contributing to the growth of China's own AI industry but also bringing new momentum to the global AI sector. This helps accelerate international AI development, rather than contributing to a "global slowdown" designed to preserve the competitive advantage of certain US companies.
+Amodei's call is less about making AI safer than about slowing competitors' progress. Using AI safety to justify measures that serve the commercial interests of individual companies risks undermining global supply chains and the shared progress of AI development.
