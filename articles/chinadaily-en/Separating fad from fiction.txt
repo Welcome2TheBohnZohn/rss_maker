@@ -1,0 +1,82 @@
+TITLE:
+Separating fad from fiction
+
+PUBLISHED:
+2026-12-08
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/08/WS6b174087e4b03ebf851a0cdf.html
+
+ARTICLE TEXT:
+During this year's Spring Festival holiday, 36-year-old Du Jiatong made productive use of her time by producing a hit micro-drama series.
+With the help of artificial intelligence she independently wrote and produced a fantasy romance series, The Enchanting Foxes of Qingqiu. The two — to three-minute episodes, which combine 3D animation with lifelike AI characters, have nearly 1 million views across Xiaohongshu (Red-Note), Douyin and Kuaishou platforms.
+Du said AI makes it possible to bring magical worlds and characters to the screen without the constraints of conventional filming. Based in Shenzhen, Guangdong province, she works in AI-generated content training management at a film and television company, and pursues screenwriting and content creation in her spare time.
+With eight years of part-time voice-acting experience, she first encountered AI short dramas through a voice-acting project in 2025 and later took courses on how to produce them. After she comes up with a concept, small-scale series usually take her five to 10 days to complete.
+Du said she starts by identifying the tastes of her target audiences. She then builds a story featuring contrasting characters and plot hooks, while taking production consistency into account.
+"For The Enchanting Foxes of Qingqiu, I drew on audiences' familiarity with Qingqiu-themed fantasy, avoiding heavy, tragic romance and focusing instead on an empress's responsibilities to her country and the warmth of family life," said Du.
+AI is quickly reshaping China's microshort drama industry, lowering production barriers for individuals and small teams and intensifying competition for audiences. It is also raising questions about sustainable business models.
+AI technology can reduce short-drama production costs by 80 to 90 percent compared with conventional live-action productions, making production several times more efficient, a report by DianDian Data Research Institute estimated.
+For content creators like Du, common production problems include distorted faces, inconsistent visual styles, unnatural movements and discontinuity between shots. She said she typically makes three to five rounds of revisions, refining prompts, regenerating images and reediting to improve the final result.
+As AI tools evolve, Du believes the focus is shifting from generating images to shaping narratives. "Ultimately, it comes down to what content is more likely to resonate with audiences," said Du.
+Small, nimble
+China's market for AI-generated dramas and animated series is projected to reach 40 billion yuan ($6 billion) in 2026, including more than 20 billion yuan in AI video model-related services, the DataEye Research Institute forecast.
+Wu Feng, 30, heads Xi'an Asende Cultural Technology, which was founded in 2024 and now has more than 30 employees. The company has moved from live-action post-production into AI dramas.
+"AI helps us push beyond our original boundaries. But what AI can't replace is aesthetics and storytelling. The ability to tell a good story still depends on people, on good directors and editors," said Wu.
+After the script is ready, a complex AI short drama takes 15 to 30 days to produce, depending on the number of characters and the difficulty of the scenes. Production teams have just six to 10 members, including a director, AI generation specialists, artists and editors.
+The company estimates its monthly production capacity at roughly 800 minutes of finished AI short dramas. Wu said computing costs for AI generation range from 200 to 600 yuan per finished minute for vertical-format productions, while those for horizontal-format productions are 30 to 50 percent higher.
+"The hardest part is generating the material you actually want. Someone with good editing skills may not necessarily be good at generating AI footage. Getting the material to meet our expectations takes the most time," said Wu.
+Maintaining consistency across shots and adjusting AI-generated emotions and movements remain challenging.
+"AI still can't deliver everything perfectly. We have to keep adjusting the material according to the emotions we want the characters to convey and the movements required by the story," he said.
+AI has also made smaller production teams possible. Live-action short-drama crews traditionally involve 20 to 30 people, Wu said, but some AI production teams now have as few as five or six.
+About 95 percent of the company's work involves supplying AI short dramas to overseas platforms, with the remainder mainly AI advertising projects in China.
+As returns from domestic short-drama platform Hongguo flattened, the company started accepting overseas jobs in March and April, Wu said.
+Its overseas productions include Western fantasy, modern urban stories, and werewolf and vampire themes.
+Wu said different markets require different approaches to character design, storytelling, dialogue and visual aesthetics. "You can't simply take a time-travel script made for Chinese audiences and put it in front of Western audiences. Their understanding of male and female characters, and what appeals to different audiences, can be very different," he said.
+Despite the growing overseas demand, Wu believes the industry's commercial model is still maturing. "The barrier to entry is low, but the ceiling is very high," he said.
+The company hopes to expand beyond production into script development and distribution, building a more integrated AI content business.
+"Short dramas themselves don't really make money. Their value lies in driving consumption, but the commercial chain isn't fully developed. Making quick money is difficult, so we need to be patient and focus on creating good content," he said.
+Intensifying competition
+The overseas market is a major growth area for AI short-drama content. At an industry conference in July, TikTok for Business said AI-generated content accounted for 40 percent of short-drama viewing time on its platform.
+According to data analytics company Sensor Tower, global short-drama app downloads exceeded 850 million in the first quarter of 2026, up 140 percent year-on-year. In-app purchase revenue reached approximately $750 million, up 20 percent year-on-year.
+Competition has also intensified. A report on overseas short dramas and AI-generated series, released by the DataEye Research Institute in July, estimated that advertising creatives for overseas short dramas surged 324 percent year-on-year to 19.61 million in the first half of 2026.
+Yet market growth does not necessarily translate into stable returns for producers and distributors.
+Cai Ao, a partner and the general manager of Heya Global, a company involved in AI short-drama production and overseas distribution, said increasing competition is putting pressure on earnings.
+"In early 2026, we noticed TikTok was testing a short-drama platform. At the time, many people in China were focused on making AI short dramas, but hardly anyone was paying attention to TikTok's test," said Cai.
+Her team approached TikTok with a selection of productions, including a Chinese costume drama featuring AI-generated characters that the company had released on Hongguo in September 2025. TikTok encouraged the team to provide more content adapted to overseas audiences.
+By April, Heya had assembled a team dedicated to overseas short dramas. Its first production for the initiative, featuring young children, secured an exclusive agreement with TikTok and generated relatively good returns.
+The company now distributes primarily through TikTok and YouTube, targeting North American audiences.
+"From the audience response to some of our productions, we found that viewers care more about the plot and content than how refined the images are," she said.
+She added that female-led stories attract interest, but audience preferences change frequently.
+"Once people saw that the returns were quite good, everyone rushed in. But from July, especially in July and August, earnings per 10,000 views began to fall as the number of new dramas increased and competition intensified," said Cai.
+TikTok's payouts to short-drama partners kept rising, however, exceeding $29 million in July, according to figures it released.
+Cai said returns on TikTok now generally range from $1 to $20 per 10,000 qualifying views, depending on where the views originate, with Southeast Asia generating the lowest rates.
+As the market evolved, Heya expanded its distribution and operations services for other producers. These activities now account for roughly two-thirds of its business, Cai said. The company also began paid promotional campaigns in August and September.
+"Most distributors split revenue equally with copyright owners, but under our arrangement, Heya receives 30 percent and copyright owners get 70 percent," she said.
+She added that teams producing three to five dramas a month may struggle to qualify for YouTube advertising revenue without dedicated platform staff. "The biggest problem right now is revenue. For companies focused purely on production, it can be difficult to survive on revenue sharing alone when staffing and other fixed costs remain," said Cai.
+By October, Heya had largely stopped promoting domestic short dramas and begun producing AI films, while continuing to develop its overseas distribution business.
+Cai sees more stable, long-term opportunities overseas, where distribution is less concentrated than in China.
+"Chinese teams have an advantage in production because they've already gone through the development of the domestic short-drama industry. But localization still has to be adjusted according to the conditions of each market," she said.
+The National Radio and Television Administration has stepped up measures to improve the quality of AI micro-short dramas, including the implementation of tiered classification guidelines in July. On Dec 1, the NRTA outlined eight priority measures to address traffic-driven practices, excessive entertainment, vulgar content and repetitive storylines.
+Human touch needed
+AI-generated micro-short dramas face challenges in production quality and audience acceptance.
+According to a report by Mininglamp Technology, based on a survey of 1,000 respondents conducted in February, 87.4 percent were optimistic about the prospects for AI technology in short dramas. In separate questions, 27.6 percent identified visual stability as an area for improvement, while 24.8 percent cited a lack of emotional expression in AI-generated dubbing as a concern.
+China's AI short-drama industry is moving from technological experimentation toward more controlled, industrial-scale production, said Leng Song, director of the Audiovisual Research Office and a researcher at the Chinese Academy of Social Sciences.
+While AI has lowered production barriers, the industry remains in an exploratory stage, with high-quality footage often requiring repeated tweaks.
+"AI generation is still a bit like opening a blind box," said Leng. "High-quality content often requires dozens of attempts, and we haven't yet reached the point where AI can reliably produce exactly what creators want."
+To develop a more mature production system, creators need reusable visual assets, stronger narrative consistency and integrated workflows linking storyboards, generation, quality checks and editing, he said.
+While AI handles execution and experimentation, human creators remain responsible for aesthetic judgment and emotional expression. This places greater emphasis on imagination and storytelling rather than manpower and resources, Leng said.
+"Technology is an amplifier, not an engine. It can amplify a good story, but it can also amplify empty content. Some AI dramas still lack a human touch, with characters resembling cardboard cutouts and emotions that feel artificially imposed," said Leng.
+Yue Yue, a 36-year-old office worker from Xuzhou, Jiangsu province, has watched AI short dramas every day for about two years.
+She now mainly watches the dramas on Weibo, sometimes searching for a series after coming across a clip she likes and following her favorites across multiple seasons. But she rarely goes looking for unfamiliar titles.
+"There are so many short dramas coming out that I simply can't keep up with them all. If I don't like the title, promotional image or character design, I usually drop the drama right away," she said.
+Yue said the greatest difference between AI short dramas and live-action ones is that the AI works can be released and updated faster. "Once the character designs meet my expectations, I find AI dramas more appealing than live-action ones, partly because I mostly follow stories centered on the main protagonist," she said.
+While Yue finds AI micro-short dramas appealing for now, she is unsure whether that appeal will last. She said multiple versions and seasons of the same storyline can dim the viewing experience.
+Leng believes that sustaining audience interest will ultimately depend on distinctive storytelling, emotional resonance and recognizable visual styles.
+"Quickly produced AI dramas are like audiovisual snacks. They can attract attention in the short term, but what audiences really want is something more substantial — stories with depth and emotional connection. Competition must shift from the speed of generating images to the warmth of the content," he said.
+sunnyu923@163.com
