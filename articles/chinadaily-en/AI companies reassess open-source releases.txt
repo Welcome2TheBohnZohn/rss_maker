@@ -1,0 +1,32 @@
+TITLE:
+AI companies reassess open-source releases
+
+PUBLISHED:
+2026-12-09
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/09/WS6b197879e4b03ebf851a141b.html
+
+ARTICLE TEXT:
+Leading Chinese artificial intelligence companies are adjusting their plans of releasing the weights of their most advanced models amid concerns over potential misuse, reflecting growing global industry efforts to balance open innovation with safety.
+Model weights are numerical parameters that determine how an AI model functions. Making them publicly available allows developers to independently deploy and modify models.
+Chinese AI startup MiniMax recently delayed the release of the weights of its latest flagship model, M4, over concerns that its advanced cryptanalysis capabilities could be exploited by malicious actors, according to Li Guancheng, head of AI safety at MiniMax.
+"Cryptography is the foundation of the entire cyberworld," Li said, adding that once a model's cryptanalysis capabilities cross a certain threshold, companies have a social responsibility to restrict their use.
+The company said that it would proceed with releasing its model weights after completing internal and third-party safety evaluations.
+DeepSeek, another leading Chinese AI company, outlined four major categories of systemic AI risks in a recently disclosed policy document — cyberattacks, chemical and biological risks, harmful manipulation and loss of control over AI models.
+It also proposed adopting differentiated safety measures based on the level of risk posed by each model.
+Li Wangminghui, an associate professor at Tongji University's College of Electronic and Information Engineering, said the industry's most advanced models are unlikely to face blanket restrictions on open releases, but future releases would increasingly be subject to safety requirements.
+"The industry may move toward a tiered approach to openness, with lower-risk models remaining openly available and some potentially high-risk capabilities of frontier models being made accessible through controlled interfaces," she said.
+"Such an approach could help to preserve a vibrant open-source ecosystem while reducing the risks of technological misuse," she added.
+Balancing openness with safety has become a common challenge for the global AI industry, with leading international companies including OpenAI, Anthropic and Google having previously introduced similar restrictions.
+OpenAI launched its Trusted Access for Cyber program in February, offering vetted users enhanced cybersecurity capabilities. Anthropic initially limited access to its Claude Mythos Preview model to selected organizations in April over cybersecurity concerns.
+Industry experts said that strengthening safety measures does not necessarily mean compromising open-source development, which remains an important driver of technological innovation.
+At the 2026 World Internet Conference Wuzhen Summit in November, Gao Xi, an engineer at DeepSeek, noted that safety risks are not unique to open-source models and that companies could strengthen safeguards by assessing model risks and restricting access to certain capabilities.
+At the same conference, Liu Dayiheng, head of Alibaba's Qwen large language model, said that open-source development and safety governance are not at odds.
+"While open-source development accelerates the spread of AI technology and innovation, safety governance ensures that its capabilities are unlocked responsibly. The two complement each other, enabling AI to develop faster and more safely," he said.

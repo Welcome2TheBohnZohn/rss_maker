@@ -1,0 +1,26 @@
+TITLE:
+China starts to develop 1st mandatory national standard for metaverse, to set up unified digital human identity system
+
+PUBLISHED:
+2026-12-09 16:41:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375925.shtml
+
+ARTICLE TEXT:
+Digital human File photo: VCG
+China's first mandatory national standard for the metaverse is being drafted. The standard, which sets requirements for the classification, identification, and identity marking of digital humans, was approved for development, meaning the country will establish a unified system for digital human identity identification, China Media Group (CMG) learned from the China Electronics Standardization Institute on Wednesday.
+The standard will clarify the coding rules for digital human identities and set requirements for identity registration and presentation. It will apply to digital humans created using all modeling methods, including AI generation, scanning and reconstruction, and manual modeling, promoting the standardized and more sophisticated development of the industry, experts said.
+Digital humans serve as the interactive entry point and identity carrier for users in the metaverse, and are an important component of the metaverse. The metaverse, in turn, provides digital humans with a space for existence, rules, social environment, and an economic system.
+While technologies such as AI generation, virtual simulation, and 3D reconstruction are driving the development of the metaverse industry, they have also given rise to security issues including the impersonation of digital humans, theft of digital assets and content tampering, Chen Jing, a vice president of the Technology and Strategy Research Institute, told the Global Times on Wednesday.
+"The first mandatory national standard will establish a unified national digital human identity system, setting out coding rules and requirements for registration and presentation. It will cover digital humans generated through all modeling methods, making them verifiable, accountable and subject to oversight. This will protect user rights as well as content and transaction security, while also helping to regulate market order," Chen said.
+According to the Xinhua News Agency, the number of digital human-related enterprises in China has exceeded 1.14 million. Estimates show that the country's digital human industry surpassed 40 billion yuan ($5.96 billion) in 2025, generating a market worth more than 600 billion yuan for related industries.
+"Digital humans are already widely used in fields such as performance and hosting, e-commerce livestreaming, brand marketing, customer service, and education and training. Under the standard, all digital humans used for commercial and communications purposes in China are expected to be assigned a unique code," Tian Feng, former dean of SenseTime's Intelligence Industry Research Institute, told the Global Times on Wednesday.
+This will turn digital humans into "assets" with verifiable ownership rights that can be traded and held accountable when problems arise, thereby building trusted AI data assets, Tian noted.
+Currently, the institute has widely solicited participation from relevant organizations across society in developing the standard. The Ministry of Industry and Information Technology and other government departments are also accelerating the formulation of a national metaverse industry standard, said the CMG.

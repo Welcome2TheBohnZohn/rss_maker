@@ -1,0 +1,32 @@
+TITLE:
+Chinese scientists find evidence of past liquid water activity in Chang'e-6 lunar samples
+
+PUBLISHED:
+2026-12-09 19:19:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375932.shtml
+
+ARTICLE TEXT:
+Electron microscope images of Chang'e-6 lunar soil samples Photo: Courtesy of Zhang Aicheng
+Chinese scientists have found nanoscale magnetite veinlets in a lunar soil particle returned by the Chang'e-6 mission, providing the first petrological evidence that liquid water once existed on the Moon, according to the researchers. 
+The findings were published online in Geochimica et Cosmochimica Acta in a paper titled "Lunar aqueous activity revealed by magnetite veinlets in Chang'e-6 soil." 
+The joint research team, led by scientists from Nanjing University and the National Center for Nanoscience and Technology, focused on a tiny mineral fragment measuring about 80 micrometers long and 55 micrometers wide.
+The particle, composed mainly of ilmenite, contains numerous fractures. Researchers found nanoscale mineral veinlets growing along the walls on both sides of some fractures. Less than 200 nanometers wide, the veinlets are only a few hundredths of the diameter of a human hair. Notably, they do not completely fill the fractures, leaving gaps in the middle.
+Further analysis using electron microscopy confirmed that the veinlets were primarily composed of magnetite, accompanied by small amounts of iron sulfides. Individual magnetite crystals making up the veinlets measured just 5 to 15 nanometers across.
+While magnetite has been reported in previous lunar samples, its occurrence and growth pattern in the Chang'e-6 particle caught the researchers' attention. Unlike previously identified granular magnetite, the newly found magnetite occurs in vein-like structures along fracture walls, suggesting a different formation process.
+Zhang Aicheng, corresponding author of the study and a professor at the School of Earth Sciences and Engineering at Nanjing University, told the Global Times that the finding provides a new perspective on the role of water in lunar geological processes.
+The most significant finding is evidence that liquid water once existed on the Moon and played an active role in its geological processes, Zhang said. The researchers concluded that a reaction between liquid water and metallic iron produced the magnetite veinlets in the lunar soil.
+On Earth, when water carrying dissolved substances enters rock fractures, changes in environmental conditions can cause these substances to gradually precipitate and form new minerals along the fracture walls. These minerals can remain preserved even after the water has disappeared. The magnetite veinlets in the Chang'e-6 lunar soil display precisely this kind of growth pattern.
+In the case of the Moon, the formation of vein-like magnetite points to a process involving liquid water, according to Zhang. The same interpretation could also apply to geological processes on Earth, Mars and asteroids, offering a potential way to identify traces of past liquid water activity on other celestial bodies, Zhang added.
+Previous research has established the presence of hydrogen and various forms of water on the Moon, but evidence of liquid water activity has remained elusive. In 2008, US researchers reported evidence of indigenous hydrogen in lunar volcanic glass beads. Subsequent studies documented hydrogen on the Moon and its evolution, while other observations provided evidence of water ice, particularly in the lunar polar regions. However, these findings did not establish that liquid water had once been present, Zhang said.
+Although the newly identified minerals provide evidence of past liquid water activity, the process could happen again. Water ice exists on the Moon, while meteorite impacts continue to generate heat. Under suitable subsurface conditions, heat from these impacts could melt some of the ice, allowing liquid water to form temporarily and react with surrounding materials, Zhang added.
+The findings come from samples returned by Chang'e-6, which completed the world's first sample-return mission from the lunar far side in June 2024, bringing back 1,935.3 grams of lunar soil.
+The mission has given scientists access to material from a region of the Moon that had never before been sampled directly. By examining the returned particles, researchers can test scientific questions that previously relied largely on remote observations and theoretical models, Zhang said.
+"As our country's lunar exploration program advances and research into the returned samples continues, these precious lunar particles are expected to offer further insights into the Moon's geological history," said Zhang.
