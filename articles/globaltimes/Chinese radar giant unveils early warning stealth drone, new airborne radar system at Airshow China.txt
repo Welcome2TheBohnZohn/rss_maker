@@ -1,0 +1,30 @@
+TITLE:
+Chinese radar giant unveils early warning stealth drone, new airborne radar system at Airshow China
+
+PUBLISHED:
+2026-12-10 19:53:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1375999.shtml
+
+ARTICLE TEXT:
+Models of the unmanned airborne early warning system (right) and the JY-201G airborne multifunctional surveillance radar system are on display at the Airshow China in Zhuhai, South China's Guangdong Province. Photo: Cui Meng/Global Times
+China Electronics Technology Group Corporation (CETC), one of China's leading radar developers, unveiled two new unmanned airborne early warning and surveillance systems at the 16th China International Aviation and Aerospace Exhibition in Zhuhai, South China's Guangdong Province, showcasing two approaches to expanding airborne early warning and surveillance capabilities through unmanned platforms.
+The first system, known as the "unmanned airborne early warning system," made its debut at the airshow. Developed by a research institute under CETC, the system uses a mature unmanned aerial vehicle (UAV) platform equipped with early warning radar, electronic reconnaissance sensors and other detection equipment to detect, monitor and identify aerial and maritime targets, meeting a range of early warning and surveillance requirements, according to CETC.
+A model displayed at the exhibition shows the system mounted on a tailless flying-wing stealth UAV, with large conformal radar arrays integrated above and below the wings.
+CETC also showcased the JY-201G airborne multifunctional surveillance radar system, designed to provide real-time battlefield intelligence across multiple operational environments.
+The system can be installed on both manned and unmanned aircraft. Its capabilities include high-resolution synthetic aperture radar (SAR) imaging of fixed ground targets, as well as long-range search and tracking of mobile targets on the ground, at sea and in the air. It can also be expanded to support weather detection, terrain-matching navigation and inverse synthetic aperture radar (ISAR) imaging.
+With multiple operating modes ranging from wide-area surveillance to high-resolution imaging reconnaissance, the radar can work in conjunction with an airborne multi-source intelligence processing system. By integrating information gathered by multiple UAVs and sensors, it can help provide an integrated intelligence chain for armed reconnaissance and strike drones, according to the developer.
+A model on display shows the JY-201G carried in a pod mounted beneath the wing of a conventional UAV, illustrating how the system can be deployed without requiring an aircraft to be specifically designed as an early warning platform.
+The two systems represent different approaches to the development of unmanned airborne early warning capabilities, Chinese military affairs expert Song Zhongping told the Global Times on Thursday.
+The first approach uses a dedicated flying-wing stealth UAV with large conformal radar arrays integrated into its airframe, while the second relies on an externally mounted radar pod that can be carried by existing manned or unmanned aircraft.
+Both approaches are technically feasible, Song said, noting that the pod-mounted configuration offers greater flexibility as a wider range of existing UAV platforms, particularly high-altitude drones, could be adapted to perform early warning missions. It could carry out tactical-level airborne early warning missions, while the purpose-built flying-wing platform could undertake missions at the operational level or even the strategic level, depending on its size and capabilities.
+Traditional manned early warning aircraft serve as important information and command nodes in modern warfare, but their high value and distinctive characteristics also make them potential high-priority targets. The loss of such an aircraft could significantly undermine an opponent's battlefield awareness and command capabilities, Song said.
+Unmanned systems could offer an alternative by substantially reducing deployment costs while eliminating the risk of losing onboard crew members. In particular, mounting surveillance radar pods on conventional armed reconnaissance and strike UAVs could enable early warning capabilities that can be deployed at relatively low cost and potentially on a much larger scale, Song said. The stealth platform, on the other hand, has stronger survivability on its own.
+The growing maturity of artificial intelligence is also creating new possibilities for unmanned early warning systems, making the transition toward greater autonomy an emerging direction in the development of airborne surveillance capabilities, Song noted.

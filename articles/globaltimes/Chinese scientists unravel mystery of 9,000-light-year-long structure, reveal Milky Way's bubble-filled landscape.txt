@@ -1,0 +1,46 @@
+TITLE:
+Chinese scientists unravel mystery of 9,000-light-year-long structure, reveal Milky Way's bubble-filled landscape
+
+PUBLISHED:
+2026-12-10 23:27:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376030.shtml
+
+ARTICLE TEXT:
+An artist's illustration contrasts the conventional view of the Milky Way's smooth spiral arms with the complex network of cavities and dust shells revealed by Chinese researchers using LAMOST and Gaia data. The enlarged section shows how superbubbles opening in alternating directions give rise to the wave-like shape of the Radcliffe Wave. Photo: Courtesy of the research team led by Yuan Haibo
+Chinese scientists have conducted a three-dimensional (3D) "CT scan" of interstellar space surrounding the Sun, identifying 30 massive superbubbles breaking through the Galactic disk and shedding light on the origin of the Radcliffe Wave, a mysterious structure stretching approximately 9,000 light-years across the Milky Way. The findings, featured on the cover of the latest issue of 
+Nature
+ on Thursday, offer new insights into the structure and evolution of our galaxy.
+The study is the first astronomy paper produced entirely by a Chinese research team to be featured on 
+Nature
+'s cover, according to materials provided to the Global Times by the research team on Thursday.
+The study was conducted by a team led by Yuan Haibo, a professor at Beijing Normal University, in collaboration with researchers from the National Astronomical Observatories of the Chinese Academy of Sciences and Yunnan University, among other institutions. The team combined observational data from China's independently developed Large Sky Area Multi-Object Fiber Spectroscopic Telescope (LAMOST), also known as the Guoshoujing Telescope, and the European Space Agency's Gaia space telescope.
+While the Milky Way has long been depicted as having smooth, regular spiral arms, the team's high-precision 3D dust mapping reveals a much more intricate galactic disk, crisscrossed by a network of cavities and dense dust shells, CCTV News reported on Thursday.
+Previous efforts to map the 3D distribution of interstellar dust had largely been limited to relatively small regions around the Sun because of constraints in observational coverage and measurement accuracy, Yuan told the Global Times on Thursday. 
+The Chinese team's map spans approximately 22,800 light-years and includes the largest collection of superbubbles mapped in three dimensions to date, according to a separate news article published by Nature on Wednesday.
+The research is impressive for its comprehensive coverage of nearby regions in the Milky Way and for expanding the spatial range of existing observations, said Mordecai-Mark Mac Low, a computational astrophysicist at the American Museum of Natural History in New York City, according to Nature. 
+"Dust does not emit light at optical wavelengths, but the dimming and reddening of starlight as it passes through dust leave a faithful record of the density of dust along its path," Wang Tao, the paper's first author and a doctoral student at Beijing Normal University, told the Global Times. 
+Using high-precision stellar spectra from LAMOST and spectra and precise distance measurements for more than 100 million stars from Gaia, the team reconstructed the 3D distribution of interstellar dust around the Sun, Wang said.
+Powerful winds from massive stars and supernova explosions continuously reshape interstellar gas and dust, carving out enormous cavities known as superbubbles. These structures vary in size and shape, and those extending beyond the Galactic disk serve as important channels for the exchange of matter and the transfer of energy, CCTV News reported.
+The 30 open superbubbles identified by the team fall into three categories: 10 bowl-shaped structures opening toward the Galactic north, 12 dome-shaped structures opening toward the Galactic south, and eight "cosmic chimneys" extending through both sides of the Galactic disk, according to the research team.
+Rather than being isolated cavities, they form an interconnected network through which hot gas and dust can travel toward the Galactic halo.
+First discovered in 2020, the Radcliffe Wave is a giant, wave-shaped chain of dense gas clouds in the solar neighborhood. A study published in Nature in 2024 suggested that the structure was undergoing coherent oscillation driven by the Milky Way's gravity.
+However, the latest study by the Chinese team offers a different explanation. Rather than a single, coherently oscillating structure, the Radcliffe Wave is a composite of several superbubbles seen in projection. Their alternating opening directions account for both the observed wave-like shape and motion, according to CCTV News and the study. 
+"When we plotted the 3D shapes of these superbubbles and saw how they were connected and nested within one another, a thought suddenly struck us: Could the Radcliffe Wave be the cumulative imprint of these superbubbles, whose openings face alternating directions?" Yuan recalled.
+By comparing cross-sections of their 3D dust map taken along the Radcliffe Wave with the reconstructed shells of superbubbles, the researchers found that the wave's crests corresponded to the tops of south-opening, dome-shaped superbubbles, while its troughs coincided with the bottoms of north-opening, bowl-shaped superbubbles, according to the team.
+The team also traced the past trajectories of young star clusters along the Radcliffe Wave, grouping them according to their associated superbubbles. The researchers found that each group was expanding radially outward, with the direction of its vertical motion closely matching the opening direction of its corresponding superbubble.
+The findings also helped explain previously puzzling motions near the center of the Radcliffe Wave, where the expansion of young star clusters is associated with the Orion-Eridanus superbubble, according to the team.
+Cross-sections of the 3D dust map show how the crests and troughs of the Radcliffe Wave correspond to superbubbles opening in opposite directions (top), while the motions of young star clusters reveal radial expansion from their respective superbubbles (bottom). Photo: Courtesy of the research team led by Yuan Haibo
+The researchers also identified several similar wave-like structures in other directions across the Galactic disk, suggesting that the Radcliffe Wave may not be a unique phenomenon but a natural consequence of the distribution of superbubbles opening in alternating directions.
+The team also compared its 3D dust map with mid-infrared images of NGC 628, also known as the Phantom Galaxy, captured by the James Webb Space Telescope. At comparable physical scales, both galaxies exhibit networks of nested cavities and fragmented shells, as well as similar statistical distributions of bubble sizes.
+The similarities suggest that giant superbubbles grow as smaller bubbles expand, overlap and merge, driven by stellar feedback, according to the research team.
+A 3D dust map showing 30 open superbubbles in the solar neighborhood (left) is compared with a mid-infrared image of the Phantom Galaxy (NGC 628) captured by the James Webb Space Telescope (right), revealing strikingly similar networks of cavities and shells. Photo: Courtesy of the research team led by Yuan Haibo
+The findings fulfill a scientific vision dating back nearly two decades. Over more than a decade, China's independently developed LAMOST has accumulated tens of millions of high-quality stellar spectra, while Gaia has mapped the 3D positions of around a billion stars with unprecedented precision, according to the research team.
+"Advances in observational facilities and data have enabled us, for the first time, to systematically observe how stellar feedback can reshape gas and dust across the Galactic disk on kiloparsec scales," said Liu Jifeng, a co-corresponding author of the paper. Yuan said the study goes beyond unraveling the mystery of the Radcliffe Wave.

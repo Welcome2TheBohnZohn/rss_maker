@@ -1,0 +1,31 @@
+TITLE:
+China showcases autonomous unmanned platoon with drones, robotic wolves and ground vehicles
+
+PUBLISHED:
+2026-12-10 20:45:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376007.shtml
+
+ARTICLE TEXT:
+Robotic wolves of an unmanned autonomous platoon are on display at the Airshow China, in Zhuhai, Guangdong Province. Photo: Cui Meng/Global Times
+An autonomous unmanned platoon comprising drones, robotic wolves and unmanned ground vehicles made its debut at the 16th China International Aviation and Aerospace Exhibition in Zhuhai, South China's Guangdong Province, pointing to a possible future direction for information-enabled infantry operations, where multiple types of unmanned platforms work together to carry out reconnaissance, fire support and assault missions.
+The system, displayed at the exhibition area of China North Industries Group Corporation (Norinco), is designed as a platoon-level combat platform for infantry units combining manned and unmanned elements. Centered on a command-and-control and communications system, it mainly consists of lightweight unmanned equipment and follows an operational concept of "unmanned systems at the front and personnel behind, with air-based operations as the mainstay and ground-based operations as a supplement."
+According to an introduction, the system is designed to enable intelligent command and control, as well as coordinated operations among heterogeneous unmanned platforms operating in the air and on the ground.
+The overall system consists of a platoon command unit, an aerial firepower unit and a ground assault unit.
+The platoon command unit is equipped with various types of drones, including long-endurance UAVs, aerial reconnaissance and surveying drones, and tethered drones. These platforms provide intelligence gathering and reconnaissance, battlefield situation assessment, mission planning and operational command capabilities.
+The aerial firepower unit consists of first-person-view (FPV) suicide drones and fire-support UAVs, while the ground assault unit is equipped with reconnaissance and strike robotic wolves and suicide robotic wolves. Working together, the systems can conduct coordinated air-ground fire strikes and target-clearing operations in complex environments. They are also designed to intercept low-altitude, slow-speed and small aerial targets, as well as suppress ground targets.
+Robotic wolves of an unmanned autonomous platoon are on display at the Airshow China, in Zhuhai, South China's Guangdong Province. Photo: Liang Rui/Global Times
+At the exhibition site, numerous robotic wolves and drones were on display alongside a platoon-level assault and counter-UAV command vehicle. An unmanned all-terrain ground vehicle was also among the equipment showcased, illustrating the range of platforms that can be integrated into the unmanned formation.
+The exhibition also featured engines designed for unmanned aircraft, including the TWS800J twin-spool turbofan engine. Featuring an aerodynamic design optimized for efficiency, the engine delivers a maximum thrust of 1,050 kilograms-force and supports flight at altitudes of up to 18,000 meters. It is designed to provide stable and reliable operation as well as extended endurance, and is primarily intended for high-altitude, long-endurance UAVs and loyal wingman platforms, which can undertake missions including long-range reconnaissance, armed reconnaissance and strikes, according to its developer.
+The emergence of such an unmanned formation points to a shift from the use of individual robotic platforms alongside human troops to more integrated unmanned combat units capable of carrying out a wider range of battlefield tasks, Chinese military affairs expert Wang Yunfei told the Global Times on Thursday.
+The unmanned platoon is designed as a relatively complete tactical unit, incorporating reconnaissance, maneuver, firepower and assault capabilities, with specific tasks assigned to different teams, Wang said.
+For example, robotic systems can be deployed forward to conduct reconnaissance and explosive ordnance disposal, while aerial and ground platforms provide surveillance and fire support. Together, these capabilities cover a broader range of functions than those traditionally available to a conventional infantry platoon, where reconnaissance, surveillance and information-sharing capabilities have typically been more limited, he said.
+With an integrated information network and data links connecting different platforms, the unmanned formation can bring together more comprehensive battlefield resources and stronger strike capabilities, Wang said, adding that its overall operational capabilities could match or even exceed those of traditional infantry formations.
+The combination displayed at the airshow represents a potential development direction for future informationized infantry units, in which multiple unmanned platforms are organized into a coordinated formation to undertake a full range of tactical missions, he said.

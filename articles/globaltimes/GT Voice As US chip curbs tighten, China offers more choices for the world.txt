@@ -1,0 +1,27 @@
+TITLE:
+GT Voice: As US chip curbs tighten, China offers more choices for the world
+
+PUBLISHED:
+2026-12-10 22:46:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376023.shtml
+
+ARTICLE TEXT:
+Workers operate smart equipment in the packaging and testing of power chips at a semiconductor company in Suqian, East China's Jiangsu Province on September 16, 2026. Photo: VCG
+The US Congress is on track to pass new export controls in the coming days, with lawmakers from both parties seeking to block companies such as Nvidia and ASML from selling advanced artificial intelligence (AI) chips and equipment to China, Bloomberg reported on Wednesday. If enacted, the measures are expected to further disrupt the global semiconductor supply chain and inevitably impede the development of the global AI industry.
+Meanwhile, developments in China tell a different story. Chinese customs data showed on Tuesday that the value of China's integrated circuit (IC) exports rose 112.1 percent year-on-year in the first 11 months of 2026. The growth points to the Chinese semiconductor industry's expanding international presence. While continuing to serve its domestic market, China's chip industry is increasingly making its mark on the global stage and contributing to the development of the international AI industry.
+For years, the US has sought to tighten its grip on the global semiconductor supply chain, from the equipment used to manufacture chips to the chips themselves. Washington appears intent on steering the global semiconductor supply chain to serve US interests, using its influence over chip supplies to gain a say in how the global AI industry develops.
+Yet as US restrictions have widened, China has kept strengthening its semiconductor supply chain, from upstream materials to finished chips for a wide range of applications. This growing set of capabilities, increasingly built on homegrown innovation, opens a new possibility for the global AI industry: an alternative source of chips and technology outside the US-led supply chain.
+As the US tightens its grip on the global semiconductor industry, supply chains are coming under growing strain, making diversification increasingly important. A more diverse supply base would make the global chip industry more resilient, and China's growing capacity to develop its own chips and expand exports can contribute to that diversification by giving global markets more sources of supply.
+China's chip exports are already bringing fresh momentum to supply chains around the world, including in developing economies. Vietnam is one example. In the first 10 months of 2026, Vietnam was the second-largest destination for China's chip product exports by value, with the value of exports rising 139.9 percent year-on-year, according to a report by the Digital Economy Laboratory at the University of International Business and Economics. These exports can support Vietnam's electronics manufacturing industry and the broader industrial base underpinning AI development.
+This does not mean that China has reached the technological forefront in every area of the semiconductor industry. But its progress is unmistakable: China is developing its own chipmaking capabilities while expanding its presence in global markets. This international expansion is still at an early stage, with considerable room for further growth. ICs have already become the largest export subcategory within China's mechanical and electrical products, surpassing mobile phones in value.
+In the first 11 months of 2026, China's IC export volume grew by 3.1 percent year-on-year, while its export value jumped 112.1 percent. Despite the modest increase in volume, the sharp rise in export value reflects the growing recognition of Chinese ICs in international markets. At a time when the AI boom is driving up global chip demand and supply remains tight, China's expanding IC exports are making a positive contribution to global supply, helping ease pressure on the market.
+China is not seeking to build a separate semiconductor bloc outside the US-led supply chain. Its semiconductor industry remains open to international cooperation and is part of a deeply interconnected global market. As China's AI and semiconductor industries expand, they are also creating new opportunities for chipmakers and equipment suppliers worldwide.
+Global chipmakers and equipment suppliers need not choose between the US and Chinese semiconductor industries. But as China's capabilities grow and its market expands, its semiconductor industry is becoming an increasingly important part of the global supply chain and a more attractive market for international companies. The more diverse this supply chain becomes, the harder it is for any single country to dominate the global semiconductor industry.
