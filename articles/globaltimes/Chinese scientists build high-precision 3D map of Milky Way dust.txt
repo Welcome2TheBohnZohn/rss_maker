@@ -1,0 +1,27 @@
+TITLE:
+Chinese scientists build high-precision 3D map of Milky Way dust
+
+PUBLISHED:
+2026-12-11 08:34:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376040.shtml
+
+ARTICLE TEXT:
+Photo taken on June 19, 2015 shows the Large Sky Area Multi-Object Fiber Spectroscopic Telescope (LAMOST) at the Xinglong observation station of the National Astronomical Observatories under the Chinese Academy of Sciences in Xinglong, north China's Hebei Province. (Xinhua/Wang Xiao)
+Chinese astronomers have used data from the Large Sky Area Multi-Object Fiber Spectroscopic Telescope (LAMOST) and the European Space Agency's Gaia space telescope to build a high-precision 3D map of interstellar dust in the Milky Way.
+The map reveals 30 giant bubbles of gas and dust that have burst out of the Milky Way's disk in a region extending about 13,000 light-years from the Sun, and helps explain the origin of an enigmatic wave-like structure in the Galaxy.
+The study was conducted by researchers from Beijing Normal University (BNU), the National Astronomical Observatories of the Chinese Academy of Sciences (NAOC) and other institutions, and was published in the journal Nature.
+Interstellar dust does not shine on its own, which makes mapping it difficult. When starlight passes through dust, it dims and reddens, much like sunlight passing through Earth's atmosphere at sunset. By measuring this dimming and reddening in the light of hundreds of millions of stars, the research team carried out a high-precision 3D "CT scan" of the space around the Sun.
+The map reveals a striking picture: the Milky Way's dust forms a complex, undulating network of cavities and dense shells, blown by the winds and supernova explosions of massive stars. New stars then form on the dense edges of these bubbles -- and the cycle continues.
+The study shows that this vast wave-like structure, which stretches nearly 10,000 light-years, is not a single wave produced by the whole Milky Way. Instead, it only looks like a continuous wave because several giant bubbles of different shapes and orientations overlap and line up.
+"The discovery reshapes our understanding of the three-dimensional structure of the Milky Way's interstellar medium," said Yuan Haibo, a professor at BNU.
+It offers a new picture of the Galaxy's gas and dust, and provides important new clues for studying galaxy formation and evolution, and the cycle of matter between the Galactic disk and halo, Liu Jifeng, the director of NAOC, added.
+The LAMOST telescope, located in Xinglong County in north China's Hebei Province, is a national major scientific facility operated by NAOC.
+With an effective aperture of around four meters and 4,000 optical fibers, it has one of the highest spectral acquisition rates of astronomical telescopes in the world.

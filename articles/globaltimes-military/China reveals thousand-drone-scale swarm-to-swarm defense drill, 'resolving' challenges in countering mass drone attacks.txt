@@ -1,0 +1,26 @@
+TITLE:
+China reveals thousand-drone-scale swarm-to-swarm defense drill, 'resolving' challenges in countering mass drone attacks
+
+PUBLISHED:
+2026-12-11 19:21:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1376061.shtml
+
+ARTICLE TEXT:
+Photo: Screenshot 
+China showcased for the first time a thousand-drone-scale counter-unmanned aerial vehicle (UAV) offensive-defensive drill at Airshow China in Zhuhai, South China's Guangdong Province, pitting some 400 attacking drones against about 610 interceptors, the Global Times learned on Friday, as the country moves to counter the growing threat of mass drone attacks.
+The demonstration, shown in a video played at the booth of China Electronics Corporation (CEC), simulated an assault on a key site in Guilin, Southwest China's Guangxi Zhuang Autonomous Region. The drill laid out a far-to-near, multi-layered anti-drone protection system comprising three zones: reconnaissance and surveillance, electronic countermeasures, and close-range interception.
+Video footage shown on a large screen depicted an attacking force of some 400 multi-rotor drones launching a swarm raid. Defenders first deployed electronic jamming and deception, followed by direct fire, to progressively weaken the incoming ranks. More than 100 drones broke through the first two layers and approached the core defense perimeter.
+At that point, roughly 610 interceptor drones took off to form an aerial interception formation. They downed part of the swarm through direct collisions and airborne capture nets. As the two drone groups closed in, drones in a dual-layer interception formation destroyed all remaining "enemy aircraft" using directional blasts.
+As the innermost, terminal-clearance layer of the three-tier system, the swarm-to-swarm tactic is designed to mop up clusters of surviving targets that have penetrated electronic suppression and long-range interception. 
+Experts said future conflicts may see mass drone swarms launched in saturation attacks to overwhelm air defense systems, and the swarm-to-swarm approach is designed for such scenarios.
+Chinese military affairs expert Song Zhongping told the Global Times that the system tackles critical pain points in countering mass drone attacks. Conventional intercepts using missiles or precision-guided weapons against cheap, numerous drones are prohibitively expensive, a cost the defending side can scarcely sustain. Moreover, swarms generate massive signal clutter that saturates fire channels and overwhelms human identification, potentially paralyzing an entire defense.
+Song also noted key requirements of the approach: target recognition is difficult and risks friendly fire, demanding robust identification algorithms; the tactic relies heavily on communication links that, if jammed, could strip the interceptors of their effectiveness.
+To put the technology into use, Song said, robust algorithms are a prerequisite. AI-driven, highly precise algorithm allocation is needed to avoid the problems, he added, noting that the requirements on the control side are consequently quite demanding. The drill demonstrated that these issues have been solved, the expert said.

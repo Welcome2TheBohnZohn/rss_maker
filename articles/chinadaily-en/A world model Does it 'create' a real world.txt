@@ -1,0 +1,18 @@
+TITLE:
+A world model? Does it 'create' a real world?
+
+PUBLISHED:
+2026-12-11
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/11/WS6b1bd4c1e4b03ebf851a1b56.html
+
+ARTICLE TEXT:
+Can you imagine winning a toy from a virtual claw machine? With the help of a world model, an AI technology capable of simulating real-world scenarios to train embodied intelligence, this could very well become a reality. Beyond gaming, this technology could also have applications in fields like autonomous driving.
+A world model can simulate extreme conditions that pose challenges or even danger to humans and utilize them to train the self-driving system. Guo Li, vice-president of Kokoni, a company devoted to this technology, explained to China Daily reporter Yan An the mechanism behind embodied intelligence and its world model "brain".
