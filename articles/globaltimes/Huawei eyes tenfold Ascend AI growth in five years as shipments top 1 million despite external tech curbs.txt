@@ -1,0 +1,35 @@
+TITLE:
+Huawei eyes tenfold Ascend AI growth in five years as shipments top 1 million despite external tech curbs
+
+PUBLISHED:
+2026-12-12 13:38:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376100.shtml
+
+ARTICLE TEXT:
+Huawei's Ascend logo is displayed on a smartphone on November 8, 2026. Photo: VCG
+Huawei’s shipments of its Ascend AI computing products – one of China's leading and most widely deployed domestic AI computing platforms for large-model training and inference – have topped 1 million, and the product line is expected to achieve tenfold growth over the next five years, Huawei’s rotating chairperson Xu Zhijun said at the company's 2026 conference for its key global suppliers.
+The strong performance highlights the growing commercial momentum of China's homegrown AI chip sets despite years of restrictions and reckless crackdown by certain countries on access to advanced semiconductor technologies, analysts said.
+Xu noted that Huawei’s Ascend AI chips are expected to double their computing power with each new generation, with upgrades coming almost annually. He also expects the company’s annual revenue to exceed 1 trillion yuan ($149 billion) for the first time in 2026, showing that “Huawei has weathered its toughest challenges and maintained steady operations in 2026, with overall performance exceeding expectations,” according to a speech published on Huawei's official Xinsheng Community platform.
+The significance of Ascend's growth goes beyond shipment volumes. “Chinese AI chips can already match foreign alternatives in a range of real-world applications, giving domestic users greater control over their computing resources and reducing their vulnerability to external supply restrictions,” Liu Dingding, a veteran technology industry analyst, told the Global Times on Saturday.
+Huawei’s robust forecasts come as China's AI industry increasingly deploys homegrown computing hardware in demanding workloads, buoyed by faster progress in software adaptation and technological breakthroughs across the ecosystem.
+Chinese AI model company Kimi has partnered with Huawei's Ascend team to complete supernode training and inference adaptation, as well as co-optimization, for its K3.1 Pro model, according to information released at the 2026 Ascend Open-Source Software Conference.
+The effort covers Day-0 inference support and LoRA fine-tuning verification on a 128-card Ascend Atlas 950 SuperPOD, establishing an end-to-end workflow spanning training, inference, and system optimization on the Ascend platform.
+In early December, Chinese AI firm DeepSeek announced that it had open-sourced DeepInfer, its production-grade inference framework tailored for Huawei's Ascend chips. DeepSeek said the optimized framework had already handled large volumes of user traffic for its DeepSeek V4.1 Flash model in a production environment.
+Similarly, in a filing dated December 7, Chinese graphics processing unit (GPU) developer Moore Threads said it had completed the delivery of 20,000 MTT S5000 GPU cards for a single computing cluster, its largest delivery for such a project to date. The equipment has been installed and powered on, with the cluster intended primarily for large AI model training.
+Beyond chips, Huawei is also targeting the broader AI infrastructure market. As rising computing demand drives up power consumption, the company plans to build integrated AI data center solutions – drawing on its expertise in design, operations, power distribution and liquid cooling – while accelerating the rollout of 800-volt direct-current power supply systems, Xu said.
+The tech giant’s progress extends to its software ecosystem. As of December 2, 
+more than 103 million devices were running HarmonyOS 5, 6 and 7
+, versions of its self-developed operating system, the Global Times previously reported. That gives the company an established platform for wider AI adoption. Xu said the company plans to further integrate AI into its consumer devices to improve their competitiveness and user experience.
+“China's ability to develop its own AI computing ecosystem has its roots in industrial planning,” Liu said. Years of policy support, investment and talent cultivation, combined with a vast domestic market for AI applications, have helped China build an increasingly complete industrial chain linking technological innovation with commercial use, he added.
+Still, rapid expansion brings challenges. At Huawei's supplier conference, Xu identified supply shortages as the main constraint on growth in the coming years, noting that surging AI demand has strained global supplies of key materials, advanced manufacturing capacity and equipment, while geopolitical uncertainties and intensifying competition have compounded the pressure.
+Restrictions on advanced manufacturing processes, critical equipment and raw materials will leave China's semiconductor manufacturing technology trailing the industry frontier for a considerable time, Xu said. Yet joint innovation in architecture, materials and design offers China's semiconductor industry a way to achieve world-class capabilities, he added.
+Xu urged suppliers to prepare production capacity in advance, accelerate domestic alternatives for critical inputs and strengthen supply chain management. Huawei will also deepen cooperation with its global suppliers through early investment, joint research and development, risk sharing and closer coordination on quality management.
+China's AI industry could follow a distinct development path despite external restrictions, Xing Ziqiang, Morgan Stanley's chief China economist, said at the Caijing annual conference in Beijing on Friday. He expects more "DeepSeek moments" in China's upstream semiconductor hardware and equipment sector between 2027 and 2029, with innovations such as supernodes and 3D stacking helping overcome the limitations of individual chips.
