@@ -1,0 +1,53 @@
+TITLE:
+AI shoppers, smart merchants: algorithms take the wheel in China's retail
+
+PUBLISHED:
+2026-12-13
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1213/c90000-20528774.html
+
+ARTICLE TEXT:
+AI shoppers, smart merchants: algorithms take the wheel in China's retail
+A staff member communicates with customers online in Caoxian County of Heze City, east China's Shandong Province, Aug. 27, 2026. (Xinhua/Dai Mingxuan)
+BEIJING, Dec. 12 (Xinhua) -- Artificial intelligence (AI) is emerging as a new shopping companion during China's year-end online shopping festival on Saturday, helping consumers navigate an increasingly crowded marketplace while giving merchants tools to streamline operations and reach potential buyers.
+The annual shopping event is widely known as the "Double 12" festival, as it falls on the 12th day of the 12th month.
+Rather than scrolling through hundreds of product listings, Chen Zekai turned to an AI assistant for smartwatch recommendations. The chatbot did more than search. Based on Chen's budget and health needs, it compared compatibility and battery life across models, and eventually located a discounted offer in a livestream on Douyin, the Chinese version of TikTok, where the AI assistant helped him complete the purchase.
+"Previously, I had to open different product pages one by one to compare them. Now I can do it all in one place," said Chen, 25, who works in Wuhan, central China's Hubei Province.
+For 26-year-old He Zuoxiu, AI has become a valuable asset when making decisions. He recently used an AI tool to choose a birthday present for a female colleague whose preferences he barely knew. After a conversation in which he shared details about her age, his budget and even the decor style on her desk, the tool recommended a home-fragrance product priced at just over 300 yuan (45 U.S. dollars). His colleague loved it.
+"By providing more details through follow-up conversations, AI can combine interests, prices and reviews to generate a more precise list of options," said He, who works for a private company in Beijing.
+Their experiences point to a broader shift in China's consumer market. A survey by OC&C Strategy Consultants found that 63 percent of consumers in major Chinese cities have used AI for recommendations while shopping for fast-moving consumer goods, compared with just 22 percent in Western markets.
+The study, released in November, surveyed 20,588 consumers across five countries, namely China, the United States, the United Kingdom, Germany and France.
+PLATFORMS EMBRACE "SMART" RETAIL
+As consumers increasingly turn to AI, tech giants are racing to embed the technology in online retail. During this year's "Singles' Day" shopping festival on Nov. 11, Alibaba connected its AI application "Qwen" with its online retail platform Taobao.com, while JD.com introduced "Dongdong," an AI shopping assistant designed to help consumers find and compare products.
+The goal is to make the shopping journey, from discovery to purchase, seamless. But the transformation is not confined to consumers. AI is also changing how e-commerce platforms serve merchants and manage their operations.
+A drone photo shows staff members sorting packages at a delivery center of a logistics company in Baoying County, east China's Jiangsu Province, Nov. 11, 2026. (Photo by Shen Dongbing/Xinhua)
+JD.com's Jingmai AI Operations Center has brought together more than 60 AI tools spanning product selection, marketing, order fulfillment and customer service. The company said these tools have significantly improved operations for 80 percent of newly onboarded merchants.
+AI is also transforming how platforms connect products with potential buyers. Liu Bo, president of Alibaba's e-commerce platform Tmall, said AI can analyze multimodal data to uncover underlying interests and deliver targeted recommendations.
+He cited an example of a hiker asking an AI model about knee pain. The system might recommend relevant nutritional supplements, producing significantly higher conversion rates than generic advertising, he said.
+"AI is driving e-commerce from 'people searching for products' to 'products understanding people'," Liu said.
+As AI agents grow capable of executing tasks for consumers and businesses, a new commerce model is taking shape, one in which AI can match products with demand and even facilitate transactions.
+BUSINESS BEHIND THE CART
+For smaller businesses, AI is shedding its reputation as a job killer and emerging as a force multiplier, absorbing repetitive tasks so that employees can focus on strategy.
+At Qidian Industrial Park Management Co., Ltd. in Tianmen, central Hubei Province, an AI department established in March has transformed operations. AI-powered customer service has cut average response times from 20 seconds to between five and 10 seconds, said Liu Rui, the company's AI technology manager.
+The technology is also changing how staff select new products. Zhou Qidi, who previously screened clothing styles, said she could typically process only five to 10 new products a day. Now, AI handles the initial screening based on criteria developed from employees' experience, leaving staff to make the final decision.
+"I used to spend more time gathering information and doing repetitive tasks. Now I focus more on product selection and operational decisions," Zhou said.
+Similarly, at Yiwu Youtu E-commerce Co., Ltd., a luggage seller in Zhejiang Province, AI has condensed a two-hour data compilation process into a three-minute task, allowing the company to forecast seasonal demand and adjust inventory with a quicker read on product performance, according to company executive Zheng Zhengyuan.
+Staff members work at an AI-powered factory of Bosideng in Changshu, east China's Jiangsu Province, Oct. 31, 2026. (Photo by Zhang Guojun/Xinhua)
+"AI is not about replacing people," Zheng said. "It's about enabling the same team to handle more business."
+In addition, AI is creating new ways for businesses to reach consumers. As shoppers increasingly rely on AI-generated recommendations, merchants are now locked in a battle to ensure their products surface prominently in algorithmic answers, giving rise to a marketing practice known as generative engine optimization (GEO).
+NAVIGATING GROWING PAINS
+Despite the momentum, integrating AI into the retail ecosystem remains a work in progress, with challenges facing both consumers and businesses.
+Chen, the smartwatch shopper, discovered a lower price for his device on a rival platform just a day after his purchase, a reminder that cross-platform price comparison remains a hurdle for AI agents.
+Meanwhile, consumers like He Zuoxiu say they still turn to social media for "genuine" human reviews, wary of relying entirely on machine-generated suggestions.
+Businesses face technical barriers too. Liu Rui of Hubei Qidian noted that discrepancies in data access protocols and platform-specific requirements make it difficult to collect and integrate information from multiple e-commerce sites.
+Yet the regulatory wind is at the industry's back, with policy support helping accelerate the adoption of AI in consumption. In June, eight government departments, including the Ministry of Commerce, jointly issued guidelines to speed up the development of "AI Plus Consumption." The policy outlined 17 measures to promote deeper integration of AI with consumer markets by expanding smart product consumption, empowering services consumption and creating new consumption scenarios.
+For merchants with limited marketing resources, this shift offers a new lifeline. A report by Frost & Sullivan, compiled under the guidance of the China Advertising Association, found that nearly 30 percent of consumers have begun paying attention to lesser-known brands they previously ignored, thanks to AI recommendations.
+For He Zuoxiu, AI may not have the final say in what he buys, but it is almost certainly where his shopping journey begins. He has been hunting for "Double 12" bargains on autumn and winter clothing for the past week. "I asked AI where to find the latest deals and found one of my favorite brands was offering discounts of up to 60 percent. It was a good buy."
+Copyright © 2026 People's Daily Online. All Rights Reserved.

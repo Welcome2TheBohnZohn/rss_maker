@@ -1,0 +1,31 @@
+TITLE:
+China showcases new-concept rotorcraft including tiltrotor, compound helicopters at Zhuhai airshow, highlighting aviation advances
+
+PUBLISHED:
+2026-12-13 20:38:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1376144.shtml
+
+ARTICLE TEXT:
+A civil tiltrotor is on display at the 16th China International Aviation and Aerospace Exhibition in Zhuhai, Guangdong Province. Photo: Liang Rui/Global Times
+A series of new high-speed rotorcraft, including tiltrotor aircraft and a compound helicopter, emerged as another highlight at the 16th China International Aviation and Aerospace Exhibition alongside the various missiles, drones and military fighter jets on display, offering a glimpse into China's efforts to expand the capabilities of rotorcraft in terms of speed, range and operational flexibility.
+Among the highlights was China's first 8-ton-class civil tiltrotor, which made its public debut in genuine aircraft form at the airshow. Featuring a blue-gray fuselage and horizontally extended nacelles on either side, the aircraft, developed by the Aviation Industry Corporation of China (AVIC), was among the most closely watched helicopters at the event, state media CCTV reported.
+During takeoff, its rotors point upward, allowing it to take off and land vertically like a conventional helicopter without relying on a runway. For cruise flight, the rotors tilt forward and its wings generate lift, enabling it to fly at higher speeds like a fixed-wing aircraft. The aircraft has a maximum takeoff weight of 7.5 tons, a cruising speed of up to 500 kilometers per hour, a range of 1,200 kilometers and a service ceiling of 7,500 meters, CCTV said. 
+Unlike conventional tiltrotor designs in which the engine and rotor tilt together, the aircraft adopts a configuration in which the engine nacelles remain fixed while only the rotors tilt. This helps reduce the complexity of the tilting mechanism and the operational burden on the engines when operating at different flight angles, according to its developer.
+It is a multipurpose civil high-speed rotorcraft, with advantages in mission efficiency, operational range and adaptability. It can be used in a wide range of general aviation applications, including passenger transportation, medical evacuation, search and rescue, offshore oil operations and business aviation.
+Chinese military affairs expert Fu Qianshao told the Global Times that the US military's V-22 Osprey, an early pioneer of tiltrotor technology, was once regarded as a key platform for future assault operations. However, the US aircraft exposed a number of shortcomings after having entered service, with its fundamental design challenge stemming from its configuration in which the engines and rotors tilt together. Several tiltrotor aircraft unveiled at this year's Airshow China have addressed some of these design challenges.
+In addition to AVIC's civil tiltrotor, the Rainbow YH-500V, an unmanned transport tiltrotor developed by the Rainbow UAV division of the China Academy of Aerospace Aerodynamics, made its debut at the airshow. The aircraft adopts a six-rotor tiltrotor configuration and features a distinctive three-surface aerodynamic layout combining a canard, a high-aspect-ratio upper wing and a V-shaped tail, along with tilting nacelles. The design helps reduce system complexity while providing redundancy in the event of component failures.
+Beyond tiltrotors, compound helicopters were another category of emerging aircraft on display at the airshow.
+Fu explained that the speed limitations of conventional helicopters are fundamentally related to the aerodynamics of their main rotors. At high rotational speeds, the advancing rotor blade can generate shock waves, resulting in a sharp increase in drag, while the retreating blade may experience aerodynamic stalls and even generate negative lift. These conflicting aerodynamic effects can trigger a series of problems, ultimately compromising flight control and stability at high speeds.
+One of the mainstream approaches to overcoming these limitations is the compound helicopter design, which builds on the conventional helicopter configuration by adding wings and an independent propulsion system.
+AVIC displayed a high-speed compound helicopter which appeared to be developed based on the Z-20 platform. It features a detachable, modular compound-wing propulsion system, allowing it to switch between a high-speed configuration and a conventional helicopter configuration.
+A high-speed compound helicopter is on display at the 16th China International Aviation and Aerospace Exhibition. Photo: Liang Rui/Global Times
+With the additional propulsion system installed, the helicopter's level-flight speed can reach at least 350 kilometers per hour and can be used for missions such as long-range rapid transportation and search and rescue. With the system removed, the aircraft can instead be configured for heavy-payload transport, according to its developer.
+AVIC also displayed the futuristic-looking UX2 unmanned helicopter, which is designed to overcome the speed limitations of conventional helicopter configurations. It has a bullet-shaped fuselage, a pair of coaxial rotors and a rear-mounted thrust propeller, giving it a maximum airspeed of nearly 400 kilometers per hour.

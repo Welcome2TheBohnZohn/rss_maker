@@ -1,0 +1,30 @@
+TITLE:
+NW China's Qingyang leverages green power to fuel computing boom
+
+PUBLISHED:
+2026-12-13 23:31:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376171.shtml
+
+ARTICLE TEXT:
+Qingyang East Data West Computing Industrial Park in Northwest China's Gansu Province File photo: VCG
+In an "East Data, West Computing" industrial park in Qingyang, Northwest China's Gansu Province, more than 110,000 servers are running at high speed across a 17,000-square-meter complex, powering workloads from model training to industrial applications. Once seen mainly as a place to host data, Qingyang is rapidly transforming into a full-fledged computing power hub.
+According to local authorities, Qingyang's computing power has reached 405,500 PFLOPS, placing it among the top tier of the country's eight major computing hubs. It is now the largest in terms of incremental growth, the fastest-growing, and the one with the highest share of intelligent computing capacity, the Guangming Daily reported on Sunday.
+PFLOPS, or petaflops, is a unit that measures computing speed, commonly used for artificial intelligence (AI) and data-intensive tasks. One PFLOP equals 1 quadrillion floating-point operations per second.
+Starting from just 5,000 PFLOPS in 2023, Qingyang surpassed the 400,000-PFLOPS threshold in only a few years, underscoring the speed at which China is scaling up its strategic digital infrastructure amid the AI boom. 
+In the first half of this year, the revenue of the information transmission, software, and information technology services enterprises above the designated size in Qingyang grew by 39.29 percent year-on-year to 5.374 billion yuan ($804.32 million), with demand for computing power outstripping supply, according to the Guangming Daily.
+At the foundation of this expansion is a strong energy base. Qingyang has an estimated 22.2 million kilowatts of exploitable wind and solar resources, while its installed new-energy capacity has exceeded 8.3 million kilowatts. 
+By pooling and dispatching scattered wind and solar output into local industrial parks, Qingyang has built a green power supply model tailored to computing needs. Local data showed that clean-energy consumption in these industrial parks reached 85 percent this year, while the average electricity price fell to 0.398 yuan per kilowatt-hour, roughly 30 to 40 percent lower than industrial electricity prices in China's eastern coastal regions.
+Qingyang's case suggests that China's next wave of digital growth may increasingly come not just from coastal tech centers, but from inland regions where clean energy, land resources and policy support can be combined to form a new type of strategic infrastructure base, Wang Peng, an associate research fellow at the Beijing Academy of Social Sciences, told the Global Times on Sunday.
+Wang further noted that China's computing power development is increasingly moving from isolated projects toward integrated system building. 
+"In this model, computing centers are no longer just clusters of servers and machine rooms. Instead, they are becoming nodes connecting energy, equipment manufacturing, software platforms, model ecosystems and application scenarios," he said.
+These soft capabilities in coordinating computing power and electricity, as well as in sectors such as chips, storage and software scheduling are also key to long-term competitiveness, Wang said.
+Chinese authorities have announced multiple plans for information infrastructure construction, setting major targets such as cumulative investment of 3.8 trillion yuan by 2030 and boosting its intelligent computing power to 9,800 EFLOPS, and aiming to build a nationally integrated computing network and gradually deploy intelligent computing clusters with each holding 10,000 cards or more.
+As of the end of September, the country's intelligent computing capacity stood at 2,592 EFLOPS, up 146 percent year-on-year, with 52 intelligent computing facilities each with more than 10,000 AI chips. A framework of eight national computing hubs, 10 national data center clusters and three regions for coordinated development of computing and energy has taken shape, the Xinhua News Agency reported.

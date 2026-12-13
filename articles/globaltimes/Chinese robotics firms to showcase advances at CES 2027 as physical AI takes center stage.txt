@@ -1,0 +1,32 @@
+TITLE:
+Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage
+
+PUBLISHED:
+2026-12-13 22:42:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376164.shtml
+
+ARTICLE TEXT:
+Global buyers watch and film a China-made robot playing badminton at the 140th Canton Fair in Guangzhou, South China's Guangdong Province, on October 15, 2026. Photo: VCG
+Physical artificial intelligence (AI) is set to take center stage at CES 2027 in Las Vegas, with an expanded robotics exhibition and Chinese robotics companies including Unitree Robotics, AgiBot, Galbot and Simplexity Robotics showcasing their latest technological and commercial advances, according to statements sent to the Global Times by the companies.
+Among the Chinese exhibits will be the Tiangong humanoid robot lineup, which won multiple gold medals at the World Humanoid Robot Games. Its appearance at the CES will highlight how technological capabilities tested in competitive environments can be translated into practical applications for industries and consumers worldwide, according to materials sent to the Global Times by its developer.
+Chinese robotics innovations are gaining international recognition. On November 9, the CES unveiled its 2027 Innovation Awards honorees, with Chinese robotics developer Galbot's ET1 receiving the Best of Innovation award in the robotics category, becoming the first bipedal humanoid robot in CES history to receive the distinction, the company told the Global Times on Sunday.
+One of the robot's distinctive features is its ability to learn new movements through real-time visual observation. Without requiring prerecorded videos or motion-capture data, Galbot ET1 can observe human movements, identify and extract motion trajectories, and reproduce them on the spot, the company told the Global Times.
+Another Chinese embodied AI developer, Simplexity Robotics, will make its CES debut with the global launch of a next-generation embodied AI foundation model and new robotic hardware. The company will demonstrate its latest advances in dexterous manipulation, whole-body coordination and complex task execution in real production environments, according to a statement sent to the Global Times.
+Since its establishment in July 2025, Simplexity Robotics has pursued in-house development across AI models, data, computing infrastructure, software platforms and hardware. Having delivered about 100 robots and deployed its products in industrial manufacturing, warehousing and logistics, the company is seeking to turn embodied AI into a practical source of industrial productivity.
+Marking its 60th anniversary, the CES will run from January 6 to 9, 2027. Traditionally dominated by consumer electronics and home appliances, the exhibition will place greater emphasis on physical AI and real-world applications of humanoid robots, reflecting a broader shift in the global technology industry toward commercial deployment.
+The exhibition area will expand by 10.4 percent to 267,000 square meters, with at least 4,100 companies worldwide expected to participate. A new exhibition area in the South Hall of the Las Vegas Convention Center will focus on AI infrastructure and advanced manufacturing, featuring robotic components including servo systems, dexterous hands and sensors, the Science and Technology Innovation Board Daily reported on Sunday.
+The Consumer Technology Association, the organizer of the CES, has also established a robotics working group comprising major industry players including Agility Robotics, Boston Dynamics, LG Electronics, Nvidia, Siemens and Sony Electronics, highlighting the growing importance of extending AI capabilities into the physical world.
+Global technology companies are pursuing different commercialization strategies. Samsung Electronics reportedly plans to introduce two bipedal humanoid robots targeting factory operations, while LG Electronics will showcase a bipedal version of its CLOiD humanoid robot designed for household services.
+The growing presence of Chinese robotics companies at the CES comes as the country's robotics industry expands rapidly. Global humanoid robot shipments surged nearly 300 percent year-on-year in the first half of 2026, with AgiBot shipping about 9,700 units to secure a global market share of more than 43 percent. Galbot shipped more than 1,100 units during the same period, according to market research firm Counterpoint Research.
+China's broader robotics industry is also expanding. According to the International Federation of Robotics, companies in China installed 354,000 industrial robots in 2025, up 20 percent year-on-year and accounting for 59 percent of global installations. Chinese manufacturers supplied 55 percent of the domestic market.
+Wang Peng, a researcher at the Beijing Academy of Social Sciences, told the Global Times that the expanded robotics exhibition at the CES reflects a shift in global AI development. The industry is moving beyond improving algorithms and processing digital information toward enabling intelligent machines to perceive their surroundings, make autonomous decisions and perform productive tasks in physical environments.
+China's competitiveness in embodied AI stems from the integration of its advanced manufacturing capabilities, increasingly mature AI models, extensive component supply chains and diverse application scenarios. These advantages enable Chinese companies to accelerate product development, reduce deployment costs and refine their technologies through feedback from actual operations, Wang said.
+Wang noted that the next stage of global robotics competition will increasingly hinge on operational reliability, cost-effectiveness and the ability to deploy products at scale. The growing presence of Chinese companies at international exhibitions will also facilitate cooperation with overseas customers and industrial partners, helping translate technological advances into commercial opportunities and accelerate the global adoption of embodied AI.

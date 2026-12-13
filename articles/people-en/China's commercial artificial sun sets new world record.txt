@@ -1,0 +1,26 @@
+TITLE:
+China's commercial "artificial sun" sets new world record
+
+PUBLISHED:
+2026-12-13
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1213/c90000-20528784.html
+
+ARTICLE TEXT:
+China's commercial "artificial sun" sets new world record
+SHANGHAI, Dec. 12 (Xinhua) -- A Chinese commercial fusion company announced it has set a new world record for stable plasma operation by running its self-developed device for 19,835 seconds, or roughly 5.5 hours.
+The achievement, recorded on Friday afternoon during the device's 10,699th experiment, broke a 23-year-old record held by Japan. It is also the first time the record has been set by a device developed and built by a commercial company, according to Energy Singularity, the Shanghai-based company behind the achievement.
+TRIAM-1M, a Japanese superconducting tokamak, set the previous record of 18,974 seconds -- about 5 hours 16 minutes -- in 2003.
+Fusion is often described as recreating a "miniature sun" on Earth. The challenge lies in not just starting the reaction, but keeping it stable. At such extreme temperatures, the fuel becomes plasma, which cannot be contained by conventional material walls. A tokamak uses powerful magnetic fields to hold the plasma in an invisible "magnetic cage." The hard part is keeping that cage stable for hours, as any fluctuation in temperature, density or magnetic field can disrupt the reaction.
+The record was achieved using Honghuang-70 (HH70), a tokamak developed and built by Energy Singularity that first achieved plasma discharge in June 2024.
+HH70 takes a different path from most earlier tokamaks, as it uses all-high-temperature superconducting magnets. These magnets can generate much stronger magnetic fields, which can confine the plasma more effectively and help make the device smaller and faster to build, the company said.
+Since the start of this year, HH70's plasma operation duration has successively surpassed 120 seconds, 335 seconds, 1,337 seconds and 11,339 seconds, according to the company.
+The latest experiment has laid the experimental groundwork for subsequent higher-parameter, longer-duration operation and the development of the next-generation device Honghuang-170 (HH170), said Yang Zhao, CEO of Energy Singularity.
+Copyright © 2026 People's Daily Online. All Rights Reserved.

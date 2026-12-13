@@ -7,151 +7,188 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:58:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:59:30 +0000</lastBuildDate>
     <item>
-      <title>China attaches great importance to developing China-Europe relations: foreign ministry</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528755.html</link>
-      <description>Published: 2026-12-12
+      <title>AI shoppers, smart merchants: algorithms take the wheel in China's retail</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528774.html</link>
+      <description>Published: 2026-12-13
 
-China attaches great importance to developing China-Europe relations: foreign ministry
-BEIJING, Dec. 11 (Xinhua) -- China's policy towards Europe remains stable, and China has always attached great importance to developing China-Europe relations and regards Europe as a partner, a Chinese foreign ministry spokesperson said Friday.
-Spokesperson Mao Ning made the remarks at a daily media briefing when asked to comment on recent visits to China by leaders and senior officials from European countries.
-Noting that the mainstream of China-Europe relations is cooperation, Mao said the two sides share common interests in the economy and trade, science and technology, green development and other fields, and have broad consensus on upholding multilateralism and defending free trade.
-China is willing to enhance communication, increase mutual trust, expand cooperation and properly handle differences with the European side, maintain the healthy and stable development of China-Europe relations and promote world peace, stability and prosperity, Mao added.
+AI shoppers, smart merchants: algorithms take the wheel in China's retail
+A staff member communicates with customers online in Caoxian County of Heze City, east China's Shandong Province, Aug. 27, 2026. (Xinhua/Dai Mingxuan)
+BEIJING, Dec. 12 (Xinhua) -- Artificial intelligence (AI) is emerging as a new shopping companion during China's year-end online shopping festival on Saturday, helping consumers navigate an increasingly crowded marketplace while giving merchants tools to streamline operations and reach potential buyers.
+The annual shopping event is widely known as the "Double 12" festival, as it falls on the 12th day of the 12th month.
+Rather than scrolling through hundreds of product listings, Chen Zekai turned to an AI assistant for smartwatch recommendations. The chatbot did more than search. Based on Chen's budget and health needs, it compared compatibility and battery life across models, and eventually located a discounted offer in a livestream on Douyin, the Chinese version of TikTok, where the AI assistant helped him complete the purchase.
+"Previously, I had to open different product pages one by one to compare them. Now I can do it all in one place," said Chen, 25, who works in Wuhan, central China's Hubei Province.
+For 26-year-old He Zuoxiu, AI has become a valuable asset when making decisions. He recently used an AI tool to choose a birthday present for a female colleague whose preferences he barely knew. After a conversation in which he shared details about her age, his budget and even the decor style on her desk, the tool recommended a home-fragrance product priced at just over 300 yuan (45 U.S. dollars). His colleague loved it.
+"By providing more details through follow-up conversations, AI can combine interests, prices and reviews to generate a more precise list of options," said He, who works for a private company in Beijing.
+Their experiences point to a broader shift in China's consumer market. A survey by OC&amp;C Strategy Consultants found that 63 percent of consumers in major Chinese cities have used AI for recommendations while shopping for fast-moving consumer goods, compared with just 22 percent in Western markets.
+The study, released in November, surveyed 20,588 consumers across five countries, namely China, the United States, the United Kingdom, Germany and France.
+PLATFORMS EMBRACE "SMART" RETAIL
+As consumers increasingly turn to AI, tech giants are racing to embed the technology in online retail. During this year's "Singles' Day" shopping festival on Nov. 11, Alibaba connected its AI application "Qwen" with its online retail platform Taobao.com, while JD.com introduced "Dongdong," an AI shopping assistant designed to help consumers find and compare products.
+The goal is to make the shopping journey, from discovery to purchase, seamless. But the transformation is not confined to consumers. AI is also changing how e-commerce platforms serve merchants and manage their operations.
+A drone photo shows staff members sorting packages at a delivery center of a logistics company in Baoying County, east China's Jiangsu Province, Nov. 11, 2026. (Photo by Shen Dongbing/Xinhua)
+JD.com's Jingmai AI Operations Center has brought together more than 60 AI tools spanning product selection, marketing, order fulfillment and customer service. The company said these tools have significantly improved operations for 80 percent of newly onboarded merchants.
+AI is also transforming how platforms connect products with potential buyers. Liu Bo, president of Alibaba's e-commerce platform Tmall, said AI can analyze multimodal data to uncover underlying interests and deliver targeted recommendations.
+He cited an example of a hiker asking an AI model about knee pain. The system might recommend relevant nutritional supplements, producing significantly higher conversion rates than generic advertising, he said.
+"AI is driving e-commerce from 'people searching for products' to 'products understanding people'," Liu said.
+As AI agents grow capable of executing tasks for consumers and businesses, a new commerce model is taking shape, one in which AI can match products with demand and even facilitate transactions.
+BUSINESS BEHIND THE CART
+For smaller businesses, AI is shedding its reputation as a job killer and emerging as a force multiplier, absorbing repetitive tasks so that employees can focus on strategy.
+At Qidian Industrial Park Management Co., Ltd. in Tianmen, central Hubei Province, an AI department established in March has transformed operations. AI-powered customer service has cut average response times from 20 seconds to between five and 10 seconds, said Liu Rui, the company's AI technology manager.
+The technology is also changing how staff select new products. Zhou Qidi, who previously screened clothing styles, said she could typically process only five to 10 new products a day. Now, AI handles the initial screening based on criteria developed from employees' experience, leaving staff to make the final decision.
+"I used to spend more time gathering information and doing repetitive tasks. Now I focus more on product selection and operational decisions," Zhou said.
+Similarly, at Yiwu Youtu E-commerce Co., Ltd., a luggage seller in Zhejiang Province, AI has condensed a two-hour data compilation process into a three-minute task, allowing the company to forecast seasonal demand and adjust inventory with a quicker read on product performance, according to company executive Zheng Zhengyuan.
+Staff members work at an AI-powered factory of Bosideng in Changshu, east China's Jiangsu Province, Oct. 31, 2026. (Photo by Zhang Guojun/Xinhua)
+"AI is not about replacing people," Zheng said. "It's about enabling the same team to handle more business."
+In addition, AI is creating new ways for businesses to reach consumers. As shoppers increasingly rely on AI-generated recommendations, merchants are now locked in a battle to ensure their products surface prominently in algorithmic answers, giving rise to a marketing practice known as generative engine optimization (GEO).
+NAVIGATING GROWING PAINS
+Despite the momentum, integrating AI into the retail ecosystem remains a work in progress, with challenges facing both consumers and businesses.
+Chen, the smartwatch shopper, discovered a lower price for his device on a rival platform just a day after his purchase, a reminder that cross-platform price comparison remains a hurdle for AI agents.
+Meanwhile, consumers like He Zuoxiu say they still turn to social media for "genuine" human reviews, wary of relying entirely on machine-generated suggestions.
+Businesses face technical barriers too. Liu Rui of Hubei Qidian noted that discrepancies in data access protocols and platform-specific requirements make it difficult to collect and integrate information from multiple e-commerce sites.
+Yet the regulatory wind is at the industry's back, with policy support helping accelerate the adoption of AI in consumption. In June, eight government departments, including the Ministry of Commerce, jointly issued guidelines to speed up the development of "AI Plus Consumption." The policy outlined 17 measures to promote deeper integration of AI with consumer markets by expanding smart product consumption, empowering services consumption and creating new consumption scenarios.
+For merchants with limited marketing resources, this shift offers a new lifeline. A report by Frost &amp; Sullivan, compiled under the guidance of the China Advertising Association, found that nearly 30 percent of consumers have begun paying attention to lesser-known brands they previously ignored, thanks to AI recommendations.
+For He Zuoxiu, AI may not have the final say in what he buys, but it is almost certainly where his shopping journey begins. He has been hunting for "Double 12" bargains on autumn and winter clothing for the past week. "I asked AI where to find the latest deals and found one of my favorite brands was offering discounts of up to 60 percent. It was a good buy."
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528755.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528774.html</guid>
     </item>
     <item>
-      <title>Chinese top diplomat meets British prime minister's national security adviser</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528762.html</link>
-      <description>Published: 2026-12-12
+      <title>China's commercial "artificial sun" sets new world record</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528784.html</link>
+      <description>Published: 2026-12-13
 
-Chinese top diplomat meets British prime minister's national security adviser
-BEIJING, Dec. 11 (Xinhua) -- China is ready to work with the United Kingdom to promote the steady and sustained development of bilateral relations and take them to a higher level, said Wang Yi, director of the Office of the Central Commission for Foreign Affairs, on Friday.
-Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks when meeting with Jonathan Powell, the British prime minister's national security adviser, in Beijing.
-Under the strategic guidance of the two countries' leaders, China-UK relations have made steady progress this year, Wang said.
-Next year marks the 55th anniversary of the establishment of ambassador-level diplomatic relations between China and the UK. Wang said China is ready to maintain high-level exchanges with the UK, enhance political mutual trust, deepen practical cooperation, and strengthen people-to-people exchanges to enrich the connotation of the long-term, stable comprehensive strategic partnership.
-As permanent members of the United Nations Security Council, China and the UK need to shoulder the shared responsibility of safeguarding world peace and stability, take the lead in observing the UN Charter, practicing multilateralism, seeking peaceful settlement of disputes and advancing a multipolar world, Wang said, adding that this serves the common interests of the two countries and meets the expectations of the international community.
-Powell said the UK Labour government is committed to improving relations with China and developing a long-term, stable comprehensive strategic partnership between the two countries.
-The UK is ready to maintain close high-level exchanges with China and strengthen cooperation in areas including trade in services, artificial intelligence, finance and climate change, Powell said.
-The UK attaches importance to China's important role in international and regional affairs and looks forward to maintaining close strategic communication with China, he added.
-Related Stories
-- China expresses grave concern over speculative accusation brought by UK: spokesperson
-- China to do what is necessary to protect its rights after UK nationalizes British Steel: spokesperson
-- Chinese Embassy in UK urges Chinese nationals to exercise caution over British border checks
-- China strongly deplores, gravely concerned about UK police's arbitrary, excessive law enforcement actions: foreign ministry
-- Chinese vice premier holds video call with British chancellor of the exchequer on economic, financial cooperation
+China's commercial "artificial sun" sets new world record
+SHANGHAI, Dec. 12 (Xinhua) -- A Chinese commercial fusion company announced it has set a new world record for stable plasma operation by running its self-developed device for 19,835 seconds, or roughly 5.5 hours.
+The achievement, recorded on Friday afternoon during the device's 10,699th experiment, broke a 23-year-old record held by Japan. It is also the first time the record has been set by a device developed and built by a commercial company, according to Energy Singularity, the Shanghai-based company behind the achievement.
+TRIAM-1M, a Japanese superconducting tokamak, set the previous record of 18,974 seconds -- about 5 hours 16 minutes -- in 2003.
+Fusion is often described as recreating a "miniature sun" on Earth. The challenge lies in not just starting the reaction, but keeping it stable. At such extreme temperatures, the fuel becomes plasma, which cannot be contained by conventional material walls. A tokamak uses powerful magnetic fields to hold the plasma in an invisible "magnetic cage." The hard part is keeping that cage stable for hours, as any fluctuation in temperature, density or magnetic field can disrupt the reaction.
+The record was achieved using Honghuang-70 (HH70), a tokamak developed and built by Energy Singularity that first achieved plasma discharge in June 2024.
+HH70 takes a different path from most earlier tokamaks, as it uses all-high-temperature superconducting magnets. These magnets can generate much stronger magnetic fields, which can confine the plasma more effectively and help make the device smaller and faster to build, the company said.
+Since the start of this year, HH70's plasma operation duration has successively surpassed 120 seconds, 335 seconds, 1,337 seconds and 11,339 seconds, according to the company.
+The latest experiment has laid the experimental groundwork for subsequent higher-parameter, longer-duration operation and the development of the next-generation device Honghuang-170 (HH170), said Yang Zhao, CEO of Energy Singularity.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528762.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528784.html</guid>
     </item>
     <item>
-      <title>China to strengthen financial support for high-quality development, curb risks in 2027</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528749.html</link>
-      <description>Published: 2026-12-12
+      <title>China maps out family education development for next five years</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528776.html</link>
+      <description>Published: 2026-12-13
 
-China to strengthen financial support for high-quality development, curb risks in 2027
-BEIJING, Dec. 11 (Xinhua) -- China's financial system should step up efforts to prevent and defuse financial risks, strengthen regulation and enhance financial support for high-quality economic development in 2027, a senior Chinese official said on Friday.
-He Lifeng, a member of the Political Bureau of the Communist Party of China Central Committee and director of the office of the Central Financial Commission, made the remarks at a national work conference on the financial system in Beijing.
-He urged efforts to strictly curb the accumulation of new financial risks, properly resolve existing ones and firmly guard against major risk events. He also called for improving and making effective use of mechanisms to stabilize the capital market and promote its stable operation.
-He stressed the need to maintain strict financial regulation, continue strengthening full life-cycle oversight from market entry to exit, enhance the soundness of financial institutions, and strengthen accountability for financial risks.
-The financial system should effectively implement an appropriately accommodative monetary policy, enhance financial support for key areas and continue to deepen financial reform and opening up, He said.
-He also called on the financial system to persevere with full and rigorous Party self-governance.
-Related Stories
-- Stories of High-Quality Development | Openness, innovation, cooperation: A new chapter for the Asia-Pacific community
-- Stories of High-Quality Development | Institutional openness facilitates cross-border local currency settlements
-- Qian'an upgrades steel industry to drive high-quality development in N China's Hebei
-- Stories of High-Quality Development | Cooperation on standards takes a traditional Chinese medicine formula across borders
-- Stories of High-Quality Development | Collaborative innovation connects the world through a smartphone
+China maps out family education development for next five years
+BEIJING, Dec. 12 (Xinhua) -- China aims to improve its family education guidance services in both urban and rural areas, expand its professional guidance workforce, and strengthen coordination among schools, families and society by 2030, according to a new plan covering the 2026-2030 period.
+The five-year plan on family education development was jointly issued recently by 18 departments and organizations, including the All-China Women's Federation, the federation said Saturday.
+To strengthen moral education, the plan emphasizes the importance of fostering sound family values and helping parents adopt appropriate approaches to educating their children. It also calls for programs to promote public awareness of family education and encourage parent-child reading.
+The plan proposes the creation of diverse settings for family education, and encourages the prudent use of artificial intelligence in the field. Other measures include programs to deliver quality resources to communities and improve the digitalization of family education services.
+To strengthen the professional workforce, it calls for expanding pathways for training specialists and improving guidance for parents. Two programs will focus on training family education instructors and fostering social organizations in the sector.
+In addition, the plan seeks to improve the quality and effectiveness of guidance services by diversifying service provision, giving greater attention to key groups and offering more targeted guidance. It includes programs to strengthen family support for early childhood development and provide differentiated guidance and intervention services.
+China has made sustained efforts to promote family education. Before the latest plan, relevant departments had issued six five-year plans.
+The country has also strengthened the legal framework for family education. The Family Education Promotion Law, which took effect on Jan. 1, 2022, introduced a series of measures to upgrade the traditional model of family education into a new model guided and driven by the rule of law, elevating family education from a traditional family matter to an important national undertaking.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528749.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528776.html</guid>
     </item>
     <item>
-      <title>Senior CPC official urges efforts to build China into leading country in culture</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528761.html</link>
-      <description>Published: 2026-12-12
+      <title>China urges U.S. automakers to safeguard stable global supply chains</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528772.html</link>
+      <description>Published: 2026-12-13
 
-Senior CPC official urges efforts to build China into leading country in culture
-BEIJING, Dec. 11 (Xinhua) -- Senior Communist Party of China (CPC) official Cai Qi on Friday called on the country's literary and art circles to write a splendid chapter in building China into a leading country in culture, with strong cultural confidence, a great sense of mission, and abundant artistic creation.
-Cai, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and a member of the Secretariat of the CPC Central Committee, made the remarks while addressing a plenary session of the 12th National Committee of the China Federation of Literary and Art Circles (CFLAC) and the 11th National Committee of the China Writers Association (CWA) in Beijing.
-Cai stressed the need to uphold the correct political stance, practice core socialist values, adhere to the people-centered approach to artistic creation, and bring quality literary and artistic resources to the grassroots level.
-He called for deepening reform and innovation in the literary and artistic fields, prioritizing social benefits while delivering economic benefits.
-He said efforts should also be made to enhance the overseas impact of Chinese literature and art continuously, and to deepen cultural exchanges, creative cooperation and academic dialogue between Chinese and foreign artists and writers.
-Cai urged the CFLAC and the CWA to thoroughly study and implement the guiding principles of the fifth plenary session of the 20th CPC Central Committee, and to discover and unite outstanding literary and artistic talent to the greatest extent.
-The CFLAC and the CWA both elected their new leadership at their respective first sessions held Thursday in Beijing.
-Tie Ning was re-elected chairwoman of the CFLAC, while Zhang Hongsen was re-elected chairman of the CWA.
+China urges U.S. automakers to safeguard stable global supply chains
+BEIJING, Dec. 12 (Xinhua) -- China's Ministry of Commerce said on Saturday that it had held talks with General Motors and other U.S. automakers, urging them to refrain from actions that could undermine the stability of China-U.S. economic and trade relations and to help maintain stable global automotive industrial and supply chains.
+China has long welcomed U.S. automakers to invest and operate in the country and has been committed to providing a stable, fair and predictable business environment where foreign companies and their products can compete fairly with their Chinese counterparts, a spokesperson for the ministry said in a statement.
+The United States, however, has increasingly resorted to protectionist measures in recent years, imposing steep tariffs on Chinese automobiles, restricting access to government procurement, introducing discriminatory subsidy policies and restricting the use of connected vehicles and related software and hardware in the United States, said the statement.
+The United States is now accelerating efforts to advance the Connected Vehicle Security Act of 2026, citing purported security risks, in a bid to restrict the import, production and sale of Chinese connected vehicles and related software and hardware in the U.S. market, the spokesperson said, expressing China's deep concern and firm opposition.
+"Some companies have benefited from China-U.S. automotive cooperation while making remarks detrimental to such cooperation," the spokesperson noted.
+China urges the United States to respect the principles of the market economy, stop overstretching the concept of national security, refrain from politicizing and weaponizing economic and trade issues, and create a favorable environment for bilateral economic and trade cooperation.
+China will closely monitor further developments and take necessary measures to resolutely safeguard the legitimate rights and interests of Chinese enterprises, the spokesperson said.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528761.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528772.html</guid>
     </item>
     <item>
-      <title>People attend parade to celebrate Dong New Year at Liping County, China's Guizhou</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528752.html</link>
-      <description>Published: 2026-12-12
+      <title>China to hold national commemoration for Nanjing Massacre victims</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528787.html</link>
+      <description>Published: 2026-12-13
 
-People attend parade to celebrate Dong New Year at Liping County, China's Guizhou
-People in traditional attire attend a parade in celebration of the Dong New Year at Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, southwest China's Guizhou Province, Dec. 11, 2026. Dong New Year, a traditional festival for harvest and gathering, was enlisted as one of China's national intangible cultural heritages in 2011. Various activities are held in Liping County from Dec. 9 to Dec. 12 to celebrate the Dong New Year. (Xinhua/Tao Liang)
-Children in traditional attire attend a parade in celebration of the Dong New Year at Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, southwest China's Guizhou Province, Dec. 11, 2026. Dong New Year, a traditional festival for harvest and gathering, was enlisted as one of China's national intangible cultural heritages in 2011. Various activities are held in Liping County from Dec. 9 to Dec. 12 to celebrate the Dong New Year. (Xinhua/Tao Liang)
-People in traditional attire attend a parade in celebration of the Dong New Year at Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, southwest China's Guizhou Province, Dec. 11, 2026. Dong New Year, a traditional festival for harvest and gathering, was enlisted as one of China's national intangible cultural heritages in 2011. Various activities are held in Liping County from Dec. 9 to Dec. 12 to celebrate the Dong New Year. (Xinhua/Tao Liang)
+China to hold national commemoration for Nanjing Massacre victims
+A flag-raising ceremony and a ceremony to lower the China's national flag at half mast are held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province, Dec. 13, 2026. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)
+This photo taken on Dec. 13, 2026 shows the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528752.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528787.html</guid>
     </item>
     <item>
-      <title>China's homegrown C919 aircraft tops 10 million passenger trips</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528747.html</link>
-      <description>Published: 2026-12-12
+      <title>Twin giant pandas Huan Lili, Yuan Dudu to leave for China from France</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528773.html</link>
+      <description>Published: 2026-12-13
 
-China's homegrown C919 aircraft tops 10 million passenger trips
-A C919 aircraft developed by Commercial Aircraft Corporation of China (COMAC) lands after its performance in Zhuhai, south China's Guangdong Province, Dec. 7, 2026. (Xinhua/Liang Xu)
-SHANGHAI, Dec. 11 (Xinhua) -- China's homegrown C919 large passenger aircraft has safely completed more than 10 million passenger trips as of Thursday, said the Commercial Aircraft Corporation of China (COMAC) on Friday.
-Since its maiden commercial flight on May 28, 2023, China Eastern Airlines and other airlines have operated the C919 on more than 70 routes connecting 27 destinations, including one overseas destination.
-Orders for more than 200 aircraft have been secured at the ongoing China International Aviation and Aerospace Exhibition, widely known as Airshow China. This year's Airshow China, running through Dec. 13, opened on Monday in Zhuhai, south China's Guangdong Province.
-The C919 is China's first trunk jetliner developed independently, in line with international airworthiness standards and with independent intellectual property rights.
-The baseline model is designed for 158 to 192 passengers and a range of 4,075 to 5,555 kilometers.
-After successful operations on multiple domestic routes, the aircraft completed its first scheduled international commercial passenger flight in August this year.
-According to COMAC's 2026-2045 market forecast report, China's passenger aircraft fleet is expected to reach 10,306 aircraft over the next 20 years, accounting for 19.9 percent of the global total.
-China's civil aviation market continued to expand in 2025, completing 770 million passenger trips, up 5.5 percent year on year, according to the Civil Aviation Administration of China.
-The country's five-year plan for civil aviation development for 2026-2030 calls for improving transport infrastructure, efficiency, and services, as well as fostering independent innovation and industrial integration. It sets a 2030 goal of reaching world-class standards in aviation safety, service capacity and infrastructure.
+Twin giant pandas Huan Lili, Yuan Dudu to leave for China from France
+This photo taken on Dec. 12, 2026 shows giant panda Huan Lili at Beauval Zoo in Saint-Aignan, France. Born at the zoo on Aug. 2, 2021, the twin giant pandas Huan Lili and Yuan Dudu are scheduled to leave for China on Dec. 17, 2026. (Xinhua/Wu Huiwo)
+This photo taken on Dec. 12, 2026 shows a handmade cardboard model of a truck bearing the names of giant pandas Huan Lili and Yuan Dudu at Beauval Zoo in Saint-Aignan, France. Born at the zoo on Aug. 2, 2021, the twin giant pandas Huan Lili and Yuan Dudu are scheduled to leave for China on Dec. 17, 2026. (Xinhua/Wu Huiwo)
+This photo taken on Dec. 12, 2026 shows giant panda Yuan Dudu at Beauval Zoo in Saint-Aignan, France. Born at the zoo on Aug. 2, 2021, the twin giant pandas Huan Lili and Yuan Dudu are scheduled to leave for China on Dec. 17, 2026. (Xinhua/Wu Huiwo)
+This photo taken on Dec. 12, 2026 shows giant panda Huan Lili at Beauval Zoo in Saint-Aignan, France. Born at the zoo on Aug. 2, 2021, the twin giant pandas Huan Lili and Yuan Dudu are scheduled to leave for China on Dec. 17, 2026. (Xinhua/Wu Huiwo)
+This photo taken on Dec. 12, 2026 shows giant panda Yuan Dudu at Beauval Zoo in Saint-Aignan, France. Born at the zoo on Aug. 2, 2021, the twin giant pandas Huan Lili and Yuan Dudu are scheduled to leave for China on Dec. 17, 2026. (Xinhua/Wu Huiwo)
+This photo taken on Dec. 12, 2026 shows giant panda Huan Lili at Beauval Zoo in Saint-Aignan, France. Born at the zoo on Aug. 2, 2021, the twin giant pandas Huan Lili and Yuan Dudu are scheduled to leave for China on Dec. 17, 2026. (Xinhua/Wu Huiwo)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528747.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528773.html</guid>
     </item>
     <item>
-      <title>China launches new Gaofen satellite</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528746.html</link>
-      <description>Published: 2026-12-12
+      <title>China International Travel Mart 2026 kicks off in Hainan</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528775.html</link>
+      <description>Published: 2026-12-13
 
-China launches new Gaofen satellite
-A Long March-4B carrier rocket carrying the Gaofen-7 02 satellite blasts off from the Taiyuan Satellite Launch Center in north China's Shanxi Province, Dec. 11, 2026. (Photo by Dong Meng/Xinhua)
-TAIYUAN, Dec. 11 (Xinhua) -- China on Friday sent a new satellite into space from the Taiyuan Satellite Launch Center in north China's Shanxi Province.
-The Gaofen-7 02 satellite was launched at 11:11 a.m. (Beijing Time) aboard a Long March-4B carrier rocket and entered the planned orbit successfully.
-Gaofen means "high resolution" in Chinese. Developed by China Academy of Space Technology, Gaofen-7 02 is a stereo mapping satellite. It will join the already-orbiting Gaofen-7 01 satellite and Ziyuan III mapping satellites to form a satellite constellation.
-Dubbed a "space 3D camera" by its developer, Gaofen-7 02 outperforms Gaofen-7 01, which was launched seven years ago. According to the academy, the new satellite can provide more information for mapping and make measurements more accurate, playing a bigger role in fields such as lake water level measurement and glacier monitoring.
-In addition, the Gaofen-7 satellite series can support 3D city model construction, help measure mountain heights, pave the way for polar research and major engineering projects, and transmit images in a timely manner to support natural disaster rescue decisions, post-disaster assessment and reconstruction.
-Long March-4B is a three-stage liquid rocket that uses room-temperature propellants. It is capable of launching satellites of various types into different orbits. The rocket has a payload capacity of up to 3.3 tonnes to a 500 km sun-synchronous orbit, according to Shanghai Academy of Spaceflight Technology, the rocket maker.
-This long exposure photo taken on Dec. 10, 2026 shows a Long March-4B carrier rocket carrying a remote sensing satellite group blasting off from the Jiuquan Satellite Launch Center in northwest China. (Photo by Fang Gaosen/Xinhua)
-Its previous mission was carried out on Thursday, when a Long March-4B launched a remote sensing satellite group from the Jiuquan Satellite Launch Center in northwest China.
-Friday's launch marked the 685th flight mission of the Long March carrier rocket series, the Taiyuan launch center said.
+China International Travel Mart 2026 kicks off in Hainan
+This photo taken on Dec. 12, 2026 shows the Macao Pavilion during the China International Travel Mart 2026 (CITM 2026) at Hainan International Convention and Exhibition Center in Haikou, south China's Hainan Province.
+Organized by the Ministry of Culture and Tourism, the three-day fair kicked off here on Saturday, bringing together more than 700 exhibitors from over 60 countries and regions.
+Themed "Nihao! China," the exhibition covers an area of approximately 65,000 square meters, showcasing the latest achievements in inbound tourism facilitation, distinctive cultural tourism creative products, as well as world-class tourism destinations. (Xinhua/Pu Xiaoxu)
+People visit the China International Travel Mart 2026 (CITM 2026) at Hainan International Convention and Exhibition Center in Haikou, south China's Hainan Province, Dec. 12, 2026.
+Organized by the Ministry of Culture and Tourism, the three-day fair kicked off here on Saturday, bringing together more than 700 exhibitors from over 60 countries and regions.
+Themed "Nihao! China," the exhibition covers an area of approximately 65,000 square meters, showcasing the latest achievements in inbound tourism facilitation, distinctive cultural tourism creative products, as well as world-class tourism destinations. (Xinhua/Pu Xiaoxu)
+Visitors watch a graffiti show at the Korea Pavilion during the China International Travel Mart 2026 (CITM 2026) at Hainan International Convention and Exhibition Center in Haikou, south China's Hainan Province, Dec. 12, 2026.
+Organized by the Ministry of Culture and Tourism, the three-day fair kicked off here on Saturday, bringing together more than 700 exhibitors from over 60 countries and regions.
+Themed "Nihao! China," the exhibition covers an area of approximately 65,000 square meters, showcasing the latest achievements in inbound tourism facilitation, distinctive cultural tourism creative products, as well as world-class tourism destinations. (Xinhua/Pu Xiaoxu)
+This photo taken on Dec. 12, 2026 shows the Jordan Pavilion during the China International Travel Mart 2026 (CITM 2026) at Hainan International Convention and Exhibition Center in Haikou, south China's Hainan Province.
+Organized by the Ministry of Culture and Tourism, the three-day fair kicked off here on Saturday, bringing together more than 700 exhibitors from over 60 countries and regions.
+Themed "Nihao! China," the exhibition covers an area of approximately 65,000 square meters, showcasing the latest achievements in inbound tourism facilitation, distinctive cultural tourism creative products, as well as world-class tourism destinations. (Xinhua/Pu Xiaoxu)
+A foreign visitor tries chime bells during the China International Travel Mart 2026 (CITM 2026) at Hainan International Convention and Exhibition Center in Haikou, south China's Hainan Province, Dec. 12, 2026.
+Organized by the Ministry of Culture and Tourism, the three-day fair kicked off here on Saturday, bringing together more than 700 exhibitors from over 60 countries and regions.
+Themed "Nihao! China," the exhibition covers an area of approximately 65,000 square meters, showcasing the latest achievements in inbound tourism facilitation, distinctive cultural tourism creative products, as well as world-class tourism destinations. (Xinhua/Pu Xiaoxu)
+This photo taken on Dec. 12, 2026 shows souvenirs inspired by Hainan gibbons on display during the China International Travel Mart 2026 (CITM 2026) at Hainan International Convention and Exhibition Center in Haikou, south China's Hainan Province.
+Organized by the Ministry of Culture and Tourism, the three-day fair kicked off here on Saturday, bringing together more than 700 exhibitors from over 60 countries and regions.
+Themed "Nihao! China," the exhibition covers an area of approximately 65,000 square meters, showcasing the latest achievements in inbound tourism facilitation, distinctive cultural tourism creative products, as well as world-class tourism destinations. (Xinhua/Pu Xiaoxu)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528746.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528775.html</guid>
     </item>
     <item>
-      <title>16th Airshow China ushers in its 1st public open day</title>
-      <link>https://en.people.cn/n3/2026/1212/c90000-20528745.html</link>
-      <description>Published: 2026-12-12
+      <title>In pics: 2nd public day at Airshow China in Zhuhai</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528777.html</link>
+      <description>Published: 2026-12-13
 
-16th Airshow China ushers in its 1st public open day
-The Bayi Aerobatic Team of the Chinese People's Liberation Army (PLA) Air Force performs during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Photo by Han Qiyang/Xinhua)
-ZHUHAI, Dec. 11 (Xinhua) -- The 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, opened to the general public on Friday.
-People watch an aircraft on static display during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
-The Bayi Aerobatic Team of the Chinese People's Liberation Army (PLA) Air Force performs during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Photo by Han Qiyang/Xinhua)
-People visit the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
-The Bayi Aerobatic Team of the Chinese People's Liberation Army (PLA) Air Force performs during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
-People watch aircraft on static display during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
-People watch an aircraft on static display during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Photo by Han Qiyang/Xinhua)
-People watch a demonstration at the indoor exhibition area during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
-People watch an aerial performance during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
-People watch an aerial performance during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Photo by Han Qiyang/Xinhua)
-People visit the weaponry hall during the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 11, 2026. (Xinhua/Wu Lu)
+In pics: 2nd public day at Airshow China in Zhuhai
+The Bayi Aerobatic Team of the Chinese People's Liberation Army (PLA) Air Force performs on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+A J-35A stealth fighter of the Chinese People's Liberation Army (PLA) Air Force performs on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+The Bayi Aerobatic Team of the Chinese People's Liberation Army (PLA) Air Force performs on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+Visitors are seen on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+J-20A fighter jets of the Chinese People's Liberation Army (PLA) Air Force perform on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+The United Arab Emirates (UAE) aerobatic team "Fursan Al Emarat" performs on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+The Russian Knights aerobatic team performs on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+The Bayi Aerobatic Team of the Chinese People's Liberation Army (PLA) Air Force performs on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
+Visitors pose for photos on the 2nd public day at the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, in Zhuhai, south China's Guangdong Province, Dec. 12, 2026. (Xinhua/Wu Lu)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1212/c90000-20528745.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528777.html</guid>
+    </item>
+    <item>
+      <title>Xi leaves for G20 summit in U.S.</title>
+      <link>https://en.people.cn/n3/2026/1213/c90000-20528802.html</link>
+      <description>Published: 2026-12-13
+
+Home&gt;&gt;
+		
+Xi leaves for G20 summit in U.S.
+ (Xinhua) 10:51, December 13, 2026
+BEIJING, Dec. 13 (Xinhua) -- Chinese President Xi Jinping left Beijing on Sunday for the 21st G20 Summit in Miami at the invitation of President of the United States of America Donald Trump.
+Xi's entourage includes Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and director of the General Office of the CPC Central Committee, Wang Yi, a member of the Political Bureau of the CPC Central Committee and foreign minister, and He Lifeng, a member of the Political Bureau of the CPC Central Committee and vice premier.
+(Web editor: Dai Xiaoyu, Shi Jing)
+		About People's Daily Online |  Join Us | Contact Us
+		
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1213/c90000-20528802.html</guid>
     </item>
     <item>
       <title>Xi Focus: Learning to swim in the ocean of the global market</title>
@@ -209,20 +246,6 @@ His message echoed what he had said in Davos in 2017:
 "Whether you like it or not, the global economy is the big ocean that you cannot escape from."
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1211/c90000-20528654.html</guid>
-    </item>
-    <item>
-      <title>Xi to attend G20 summit in U.S.</title>
-      <link>https://en.people.cn/n3/2026/1211/c90000-20528644.html</link>
-      <description>Published: 2026-12-11
-
-Xi to attend G20 summit in U.S.
-BEIJING, Dec. 11 (Xinhua) -- Chinese President Xi Jinping will attend the 21st G20 Summit in Miami from Dec. 13 to 16 at the invitation of U.S. President Donald Trump, a Chinese foreign ministry spokesperson announced Friday.
-Xi will attend the summit and deliver an important speech, elaborating on China's position and propositions on driving economic growth and prosperity, spokesperson Mao Ning said at a regular press briefing.
-China stands ready to work with all parties to jointly address challenges, advance discussions on global governance and development, and strive for positive outcomes at the Miami summit, she said.
-The spokesperson noted that the world is undergoing accelerated changes unseen in a century, with the international landscape fraught with changes and turmoil, and global growth remaining sluggish.
-The international community widely expects the G20 to play its role as the premier forum for international economic cooperation, inject impetus into global growth, and contribute to improving global economic governance, Mao said.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1211/c90000-20528644.html</guid>
     </item>
   </channel>
 </rss>
