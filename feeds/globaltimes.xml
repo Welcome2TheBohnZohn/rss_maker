@@ -7,60 +7,102 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:48:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:58:35 +0000</lastBuildDate>
     <item>
-      <title>Huawei eyes tenfold Ascend AI growth in five years as shipments top 1 million despite external tech curbs</title>
-      <link>https://www.globaltimes.cn/page/202612/1376100.shtml</link>
-      <description>Published: 2026-12-12 13:38:00
+      <title>AI shoppers, smart merchants: algorithms take the wheel in China's retail</title>
+      <link>https://www.globaltimes.cn/page/202612/1376135.shtml</link>
+      <description>Published: 2026-12-13 09:42:00
 
-Huawei's Ascend logo is displayed on a smartphone on November 8, 2026. Photo: VCG
-Huawei’s shipments of its Ascend AI computing products – one of China's leading and most widely deployed domestic AI computing platforms for large-model training and inference – have topped 1 million, and the product line is expected to achieve tenfold growth over the next five years, Huawei’s rotating chairperson Xu Zhijun said at the company's 2026 conference for its key global suppliers.
-The strong performance highlights the growing commercial momentum of China's homegrown AI chip sets despite years of restrictions and reckless crackdown by certain countries on access to advanced semiconductor technologies, analysts said.
-Xu noted that Huawei’s Ascend AI chips are expected to double their computing power with each new generation, with upgrades coming almost annually. He also expects the company’s annual revenue to exceed 1 trillion yuan ($149 billion) for the first time in 2026, showing that “Huawei has weathered its toughest challenges and maintained steady operations in 2026, with overall performance exceeding expectations,” according to a speech published on Huawei's official Xinsheng Community platform.
-The significance of Ascend's growth goes beyond shipment volumes. “Chinese AI chips can already match foreign alternatives in a range of real-world applications, giving domestic users greater control over their computing resources and reducing their vulnerability to external supply restrictions,” Liu Dingding, a veteran technology industry analyst, told the Global Times on Saturday.
-Huawei’s robust forecasts come as China's AI industry increasingly deploys homegrown computing hardware in demanding workloads, buoyed by faster progress in software adaptation and technological breakthroughs across the ecosystem.
-Chinese AI model company Kimi has partnered with Huawei's Ascend team to complete supernode training and inference adaptation, as well as co-optimization, for its K3.1 Pro model, according to information released at the 2026 Ascend Open-Source Software Conference.
-The effort covers Day-0 inference support and LoRA fine-tuning verification on a 128-card Ascend Atlas 950 SuperPOD, establishing an end-to-end workflow spanning training, inference, and system optimization on the Ascend platform.
-In early December, Chinese AI firm DeepSeek announced that it had open-sourced DeepInfer, its production-grade inference framework tailored for Huawei's Ascend chips. DeepSeek said the optimized framework had already handled large volumes of user traffic for its DeepSeek V4.1 Flash model in a production environment.
-Similarly, in a filing dated December 7, Chinese graphics processing unit (GPU) developer Moore Threads said it had completed the delivery of 20,000 MTT S5000 GPU cards for a single computing cluster, its largest delivery for such a project to date. The equipment has been installed and powered on, with the cluster intended primarily for large AI model training.
-Beyond chips, Huawei is also targeting the broader AI infrastructure market. As rising computing demand drives up power consumption, the company plans to build integrated AI data center solutions – drawing on its expertise in design, operations, power distribution and liquid cooling – while accelerating the rollout of 800-volt direct-current power supply systems, Xu said.
-The tech giant’s progress extends to its software ecosystem. As of December 2, 
-more than 103 million devices were running HarmonyOS 5, 6 and 7
-, versions of its self-developed operating system, the Global Times previously reported. That gives the company an established platform for wider AI adoption. Xu said the company plans to further integrate AI into its consumer devices to improve their competitiveness and user experience.
-“China's ability to develop its own AI computing ecosystem has its roots in industrial planning,” Liu said. Years of policy support, investment and talent cultivation, combined with a vast domestic market for AI applications, have helped China build an increasingly complete industrial chain linking technological innovation with commercial use, he added.
-Still, rapid expansion brings challenges. At Huawei's supplier conference, Xu identified supply shortages as the main constraint on growth in the coming years, noting that surging AI demand has strained global supplies of key materials, advanced manufacturing capacity and equipment, while geopolitical uncertainties and intensifying competition have compounded the pressure.
-Restrictions on advanced manufacturing processes, critical equipment and raw materials will leave China's semiconductor manufacturing technology trailing the industry frontier for a considerable time, Xu said. Yet joint innovation in architecture, materials and design offers China's semiconductor industry a way to achieve world-class capabilities, he added.
-Xu urged suppliers to prepare production capacity in advance, accelerate domestic alternatives for critical inputs and strengthen supply chain management. Huawei will also deepen cooperation with its global suppliers through early investment, joint research and development, risk sharing and closer coordination on quality management.
-China's AI industry could follow a distinct development path despite external restrictions, Xing Ziqiang, Morgan Stanley's chief China economist, said at the Caijing annual conference in Beijing on Friday. He expects more "DeepSeek moments" in China's upstream semiconductor hardware and equipment sector between 2027 and 2029, with innovations such as supernodes and 3D stacking helping overcome the limitations of individual chips.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376100.shtml</guid>
+A staff member communicates with customers online in Caoxian County of Heze City, east China's Shandong Province, Aug. 27, 2026. (Xinhua/Dai Mingxuan)
+Artificial intelligence (AI) is emerging as a new shopping companion during China's year-end online shopping festival on Saturday, helping consumers navigate an increasingly crowded marketplace while giving merchants tools to streamline operations and reach potential buyers.
+The annual shopping event is widely known as the "Double 12" festival, as it falls on the 12th day of the 12th month.
+Rather than scrolling through hundreds of product listings, Chen Zekai turned to an AI assistant for smartwatch recommendations. The chatbot did more than search. Based on Chen's budget and health needs, it compared compatibility and battery life across models, and eventually located a discounted offer in a livestream on Douyin, the Chinese version of TikTok, where the AI assistant helped him complete the purchase.
+"Previously, I had to open different product pages one by one to compare them. Now I can do it all in one place," said Chen, 25, who works in Wuhan, central China's Hubei Province.
+For 26-year-old He Zuoxiu, AI has become a valuable asset when making decisions. He recently used an AI tool to choose a birthday present for a female colleague whose preferences he barely knew. After a conversation in which he shared details about her age, his budget and even the decor style on her desk, the tool recommended a home-fragrance product priced at just over 300 yuan (45 U.S. dollars). His colleague loved it.
+"By providing more details through follow-up conversations, AI can combine interests, prices and reviews to generate a more precise list of options," said He, who works for a private company in Beijing.
+Their experiences point to a broader shift in China's consumer market. A survey by OC&amp;C Strategy Consultants found that 63 percent of consumers in major Chinese cities have used AI for recommendations while shopping for fast-moving consumer goods, compared with just 22 percent in Western markets.
+The study, released in November, surveyed 20,588 consumers across five countries, namely China, the United States, the United Kingdom, Germany and France.
+PLATFORMS EMBRACE "SMART" RETAIL
+As consumers increasingly turn to AI, tech giants are racing to embed the technology in online retail. During this year's "Singles' Day" shopping festival on Nov. 11, Alibaba connected its AI application "Qwen" with its online retail platform Taobao.com, while JD.com introduced "Dongdong," an AI shopping assistant designed to help consumers find and compare products.
+The goal is to make the shopping journey, from discovery to purchase, seamless. But the transformation is not confined to consumers. AI is also changing how e-commerce platforms serve merchants and manage their operations.
+JD.com's Jingmai AI Operations Center has brought together more than 60 AI tools spanning product selection, marketing, order fulfillment and customer service. The company said these tools have significantly improved operations for 80 percent of newly onboarded merchants.
+AI is also transforming how platforms connect products with potential buyers. Liu Bo, president of Alibaba's e-commerce platform Tmall, said AI can analyze multimodal data to uncover underlying interests and deliver targeted recommendations.
+He cited an example of a hiker asking an AI model about knee pain. The system might recommend relevant nutritional supplements, producing significantly higher conversion rates than generic advertising, he said.
+"AI is driving e-commerce from 'people searching for products' to 'products understanding people'," Liu said.
+As AI agents grow capable of executing tasks for consumers and businesses, a new commerce model is taking shape, one in which AI can match products with demand and even facilitate transactions.
+BUSINESS BEHIND THE CART
+For smaller businesses, AI is shedding its reputation as a job killer and emerging as a force multiplier, absorbing repetitive tasks so that employees can focus on strategy.
+At Qidian Industrial Park Management Co., Ltd. in Tianmen, central Hubei Province, an AI department established in March has transformed operations. AI-powered customer service has cut average response times from 20 seconds to between five and 10 seconds, said Liu Rui, the company's AI technology manager.
+The technology is also changing how staff select new products. Zhou Qidi, who previously screened clothing styles, said she could typically process only five to 10 new products a day. Now, AI handles the initial screening based on criteria developed from employees' experience, leaving staff to make the final decision.
+"I used to spend more time gathering information and doing repetitive tasks. Now I focus more on product selection and operational decisions," Zhou said.
+Similarly, at Yiwu Youtu E-commerce Co., Ltd., a luggage seller in Zhejiang Province, AI has condensed a two-hour data compilation process into a three-minute task, allowing the company to forecast seasonal demand and adjust inventory with a quicker read on product performance, according to company executive Zheng Zhengyuan.
+"AI is not about replacing people," Zheng said. "It's about enabling the same team to handle more business."
+In addition, AI is creating new ways for businesses to reach consumers. As shoppers increasingly rely on AI-generated recommendations, merchants are now locked in a battle to ensure their products surface prominently in algorithmic answers, giving rise to a marketing practice known as generative engine optimization (GEO).
+NAVIGATING GROWING PAINS
+Despite the momentum, integrating AI into the retail ecosystem remains a work in progress, with challenges facing both consumers and businesses.
+Chen, the smartwatch shopper, discovered a lower price for his device on a rival platform just a day after his purchase, a reminder that cross-platform price comparison remains a hurdle for AI agents.
+Meanwhile, consumers like He Zuoxiu say they still turn to social media for "genuine" human reviews, wary of relying entirely on machine-generated suggestions.
+Businesses face technical barriers too. Liu Rui of Hubei Qidian noted that discrepancies in data access protocols and platform-specific requirements make it difficult to collect and integrate information from multiple e-commerce sites.
+Yet the regulatory wind is at the industry's back, with policy support helping accelerate the adoption of AI in consumption. In June, eight government departments, including the Ministry of Commerce, jointly issued guidelines to speed up the development of "AI Plus Consumption." The policy outlined 17 measures to promote deeper integration of AI with consumer markets by expanding smart product consumption, empowering services consumption and creating new consumption scenarios.
+For merchants with limited marketing resources, this shift offers a new lifeline. A report by Frost &amp; Sullivan, compiled under the guidance of the China Advertising Association, found that nearly 30 percent of consumers have begun paying attention to lesser-known brands they previously ignored, thanks to AI recommendations.
+For He Zuoxiu, AI may not have the final say in what he buys, but it is almost certainly where his shopping journey begins. He has been hunting for "Double 12" bargains on autumn and winter clothing for the past week. "I asked AI where to find the latest deals and found one of my favorite brands was offering discounts of up to 60 percent. It was a good buy."</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376135.shtml</guid>
     </item>
     <item>
-      <title>China's Ministry of Public Security releases details of 4 cases involving sensitive chemicals amid crackdown on illegal overseas sales</title>
-      <link>https://www.globaltimes.cn/page/202612/1376096.shtml</link>
-      <description>Published: 2026-12-12 10:11:00
+      <title>China's commercial 'artificial sun' sets new world record</title>
+      <link>https://www.globaltimes.cn/page/202612/1376134.shtml</link>
+      <description>Published: 2026-12-13 09:40:00
 
-drugs Photo: VCG
-China's Ministry of Public Security (MPS) on Saturday released details of four cases involving sensitive chemicals worth a combined 4.5 million yuan ($673,515), as part of a crackdown on illegal business operations and sales of such chemicals in violation of regulations.
-The cases, investigated by police in North China's Hebei Province and Central China's Hubei Province under the direction of the MPS, were made public to raise awareness and serve as a warning, the ministry said. The cases led to the arrest of 26 suspects.
-In recent years, the Office of the China National Narcotics Control Commission has issued multiple notices urging relevant businesses and individuals to strictly abide by Chinese laws and regulations and guard against legal risks overseas, according to the MPS.
-However, there are still a small number of lawbreakers who, in pursuit of high profits, traffic stimulant-type substances and other sensitive chemicals to overseas destinations, creating significant drug-related risks. The MPS attaches great importance to this and has carried out multiple rounds of special campaigns on combating such activities.
-In one case, police in Wuhan, Hubei, investigated a company that illegally sold controlled substances under the guise of chemical trading and detained a suspect surnamed Sun.
-Sun registered the company in 2021 to engage in the international trade of chemicals, offering over 100 types of sensitive chemicals for sale, including new psychoactive substances that had yet to be placed under control and doping substances. Some of the products contained doping substances subject to state controls, according to the ministry.
-Despite difficulties in obtaining evidence from overseas websites and identifying buyers, police established that Sun had sold sensitive chemicals, including doping substances, to overseas customers without the required qualifications between April 2023 and April 2026. The transactions totaled about 1.7 million yuan.
-In August 2026, Sun was arrested on suspicion of illegal business operations, and the case was referred to prosecutors for review and prosecution.
-In another case in Wuhan, police detained 11 suspects in connection with an operation that organized the illegal sale of doping substances.
-During routine online monitoring in December 2025, police discovered that two companies registered under the names of two individuals surnamed Wei and Mao had advertised a range of sensitive chemicals, including fentanyl precursors, on online chemical trading platforms, raising suspicions of illegal sales.
-Following further investigation, police carried out raids on the two companies in March and June 2026. Investigators found that the two companies had illegally sold sensitive chemicals, including doping substances, to overseas buyers in 123 transactions worth more than 2.2 million yuan.
-In July, authorities approved the formal arrest of seven suspects, including Wei and Mao, on suspicion of illegal business operations. Their cases were referred to prosecutors for review and prosecution.
-In Shijiazhuang, Hebei, police acting on a tip-off from customs authorities in July uncovered a case involving the illegal sale of doping products overseas. Two suspects surnamed Wu and Li were detained, and more than 2,400 boxes of such products were seized. The case involved more than 600,000 yuan, according to the MPS.
-Investigators found that Wu and Li had hired salespeople to advertise doping products subject to controls in China on online platforms and sell them to overseas customers. They communicated with buyers through overseas messaging apps and received payments in cryptocurrency.
-On July 29, police placed both suspects under criminal compulsory measures on suspicion of illegal business operations.
-Another case disclosed by the ministry involved an alleged fraud scheme in which suspects purported to sell illicit drugs to overseas buyers.
-In May 2026, police in Shijiazhuang detained 12 suspects, including an individual surnamed Wang, who allegedly hired salespeople to advertise chemicals on online trading platforms and directed prospective buyers to overseas messaging apps to evade platform oversight.
-The suspects allegedly offered to sell prohibited substances, including synthetic cannabinoids and methamphetamine. After collecting deposits or payments, they either delayed or refused shipment under various pretexts, or sent ordinary goods such as flour and potassium carbonate granules in place of the promised drugs, the ministry said.
-Authorities have approved the formal arrest of five suspects, including Wang, on suspicion of fraud.
-Global Times</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376096.shtml</guid>
+CHINA / SOCIETY
+China's commercial 'artificial sun' sets new world record
+                            By Xinhua Published: Dec 13, 2026 09:40 AM 
+                    
+                    
+                         A Chinese commercial fusion company announced it has set a new world record for stable plasma operation by running its self-developed device for 19,835 seconds, or roughly 5.5 hours.
+The achievement, recorded on Friday afternoon during the device's 10,699th experiment, broke a 23-year-old record held by Japan. It is also the first time the record has been set by a device developed and built by a commercial company, according to Energy Singularity, the Shanghai-based company behind the achievement.
+TRIAM-1M, a Japanese superconducting tokamak, set the previous record of 18,974 seconds -- about 5 hours 16 minutes -- in 2003.
+Fusion is often described as recreating a "miniature sun" on Earth. The challenge lies in not just starting the reaction, but keeping it stable. At such extreme temperatures, the fuel becomes plasma, which cannot be contained by conventional material walls. A tokamak uses powerful magnetic fields to hold the plasma in an invisible "magnetic cage." The hard part is keeping that cage stable for hours, as any fluctuation in temperature, density or magnetic field can disrupt the reaction.
+The record was achieved using Honghuang-70 (HH70), a tokamak developed and built by Energy Singularity that first achieved plasma discharge in June 2024.
+HH70 takes a different path from most earlier tokamaks, as it uses all-high-temperature superconducting magnets. These magnets can generate much stronger magnetic fields, which can confine the plasma more effectively and help make the device smaller and faster to build, the company said.
+Since the start of this year, HH70's plasma operation duration has successively surpassed 120 seconds, 335 seconds, 1,337 seconds and 11,339 seconds, according to the company.
+The latest experiment has laid the experimental groundwork for subsequent higher-parameter, longer-duration operation and the development of the next-generation device Honghuang-170 (HH170), said Yang Zhao, CEO of Energy Singularity.</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376134.shtml</guid>
+    </item>
+    <item>
+      <title>FIA chief vows closer ties with China for sustainable, accessible racing</title>
+      <link>https://www.globaltimes.cn/page/202612/1376133.shtml</link>
+      <description>Published: 2026-12-13 09:37:00
+
+BUSINESS / ECONOMY
+FIA chief vows closer ties with China for sustainable, accessible racing
+                            By Xinhua Published: Dec 13, 2026 09:37 AM 
+                    
+                    
+                         China's contribution to global motorsport goes well beyond electric vehicles, Federation Internationale de l'Automobile (FIA) President Mohammed Ben Sulayem said during the governing body's annual gathering in Shanghai.
+Hosting its Annual General Assembly and Awards in China for the first time, the FIA sees broad room for cooperation with the country - from building an affordable grassroot karting pathway to welcoming a future Chinese Formula One team, Ben Sulayem said in an interview.
+The FIA chief noted that attendance at this year's General Assembly rose by 17 percent compared with last year, while ticket demand for the 2027 Chinese Grand Prix remains strong.
+"There is no other good place than just to come here to Shanghai and be in Shanghai for the Formula One. China in general, when it comes to the automobile industry, it has a lot of leverage. And for us, we have the two pillars of mobility and sport, it's only correct to come here," he said.
+On the prospect of a Chinese F1 team, Ben Sulayem referred to the expression of interest process the FIA opened three years ago to bolster fairness and long-term sustainability.
+"There are two big, huge countries with that would be industry. There is the United States and there is China," he said. "We have now an American [team] from the United States. That's not enough to make it - to make sure that this is completed and sustaining the business in our sport is only correct to open for a Chinese team."
+"There is interest, there is negotiation, there are talks," he added, stressing that the FIA is looking not just for any entrant, but for "the right team."
+To expand grassroots participation, Ben Sulayem highlighted the FIA's launch of an affordable karting chassis blueprint - a first in its 122-year history - which aims to cut costs from the typical 8,000-10,000 euros to 3,000-4,000 euros, with a 4,000-euro cap. The FIA is in talks with Chinese and Asia-Pacific manufacturers and engine suppliers to produce the karts locally and export them globally.
+"What we need to do with this car is not for the family and the young Chinese or anyone in the world to be behind the fence watching the track. We want these children to be inside the track," he said.
+Addressing green transition and technical innovation, Ben Sulayem praised China's leadership in new energy vehicles while emphasizing its broader engineering strengths. "We are not part of the problem. We are part of the solution," he said. "Having the technology from China, learning from China is so important for us."
+Looking ahead to F1's regulatory evolution - including lighter cars, stricter cost caps to curb soaring research spending by around 45 percent, and a planned return to V8 engines in 2030 - he welcomed deeper Chinese involvement across the supply chain, from FIA-approved fuel tanks and cages to seat belts, head devices and seats.
+"China is not only good in electrification now. When we talk about innovation, it goes hand in hand with efficiency," Ben Sulayem said. "Today, Formula One has the most efficient combustion engine in the world, using the same fuel-this aligns with our goals. And we are open to the Chinese market."</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376133.shtml</guid>
+    </item>
+    <item>
+      <title>China to hold national commemoration for Nanjing Massacre victims</title>
+      <link>https://www.globaltimes.cn/page/202612/1376132.shtml</link>
+      <description>Published: 2026-12-13 09:35:00
+
+A flag-raising ceremony and a ceremony to lower the China's national flag at half mast are held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province, Dec. 13, 2026. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)
+A flag-raising ceremony and a ceremony to lower the China's national flag at half mast are held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province, Dec. 13, 2026. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)
+A flag-raising ceremony and a ceremony to lower the China's national flag at half mast are held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province, Dec. 13, 2026. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)
+A flag-raising ceremony and a ceremony to lower the China's national flag at half mast are held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province, Dec. 13, 2026. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)
+This photo taken on Dec. 13, 2026 shows the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing, east China's Jiangsu Province. Sunday marks the 13th national memorial ceremony for the Nanjing Massacre victims. (Xinhua/Li Bo)</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376132.shtml</guid>
     </item>
     <item>
       <title>China's homegrown C919 aircraft tops 10 million passenger trips</title>
@@ -78,26 +120,6 @@ According to COMAC's 2026-2045 market forecast report, China's passenger aircraf
 China's civil aviation market continued to expand in 2025, completing 770 million passenger trips, up 5.5 percent year on year, according to the Civil Aviation Administration of China.
 The country's five-year plan for civil aviation development for 2026-2030 calls for improving transport infrastructure, efficiency, and services, as well as fostering independent innovation and industrial integration. It sets a 2030 goal of reaching world-class standards in aviation safety, service capacity and infrastructure.</description>
       <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376094.shtml</guid>
-    </item>
-    <item>
-      <title>Chinese top diplomat meets British prime minister's national security adviser</title>
-      <link>https://www.globaltimes.cn/page/202612/1376092.shtml</link>
-      <description>Published: 2026-12-12 08:58:00
-
-CHINA / DIPLOMACY
-Chinese top diplomat meets British prime minister's national security adviser
-                            By Xinhua Published: Dec 12, 2026 08:58 AM 
-                    
-                    
-                         China is ready to work with the United Kingdom to promote the steady and sustained development of bilateral relations and take them to a higher level, said Wang Yi, director of the Office of the Central Commission for Foreign Affairs, on Friday.
-Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks when meeting with Jonathan Powell, the British prime minister's national security adviser, in Beijing.
-Under the strategic guidance of the two countries' leaders, China-UK relations have made steady progress this year, Wang said.
-Next year marks the 55th anniversary of the establishment of ambassador-level diplomatic relations between China and the UK. Wang said China is ready to maintain high-level exchanges with the UK, enhance political mutual trust, deepen practical cooperation, and strengthen people-to-people exchanges to enrich the connotation of the long-term, stable comprehensive strategic partnership.
-As permanent members of the United Nations Security Council, China and the UK need to shoulder the shared responsibility of safeguarding world peace and stability, take the lead in observing the UN Charter, practicing multilateralism, seeking peaceful settlement of disputes and advancing a multipolar world, Wang said, adding that this serves the common interests of the two countries and meets the expectations of the international community.
-Powell said the UK Labour government is committed to improving relations with China and developing a long-term, stable comprehensive strategic partnership between the two countries.
-The UK is ready to maintain close high-level exchanges with China and strengthen cooperation in areas including trade in services, artificial intelligence, finance and climate change, Powell said.
-The UK attaches importance to China's important role in international and regional affairs and looks forward to maintaining close strategic communication with China, he added.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376092.shtml</guid>
     </item>
     <item>
       <title>From Shenzhen to Miami, China is an anchor of global expectations: Global Times editorial</title>
@@ -121,46 +143,6 @@ Although the challenges facing the G20 today are considerably different from tho
 The importance of a multilateral platform should be measured by whether it facilitates dialogue among countries on an equal footing and helps coordinate efforts to resolve problems. The Miami summit will focus on three major topics: "growth and deregulation," "energy abundance" and "innovation." In the coming days, the world will be watching whether the summit can, through dialogue and coordination, forge a consensus that accommodates the shared aspirations and legitimate concerns of its members.
 China has consistently upheld true multilateralism and worked to promote more inclusive, universally beneficial and resilient global development. This point will be reaffirmed in Miami. China will continue to hold high the banner of multilateralism, engage constructively in discussions on all agenda items, and work with all parties to build greater consensus on promoting global economic growth and improving global economic governance.</description>
       <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376091.shtml</guid>
-    </item>
-    <item>
-      <title>Xi to attend G20 summit in US; China to deliver greater certainty for global sustainable growth: expert</title>
-      <link>https://www.globaltimes.cn/page/202612/1376086.shtml</link>
-      <description>Published: 2026-12-11 22:57:00
-
-Top News
-Less than a month after the 33rd APEC Economic Leaders' Meeting in Shenzhen, South China, the G20 Summit is poised to take center stage as another key platform on global governance issues, at a time when the world is wrestling with mounting protectionism, deepening fragmentation and widening development gaps.
-The Chinese Foreign Ministry on Friday announced that President Xi Jinping will attend the 21st G20 Summit in Miami from December 13 to 16, at the invitation of US President Donald Trump.
-"The world today is undergoing accelerated transformation unseen in a century, the international landscape is fraught with changes and turbulence, and global economic growth remains sluggish. The international community expects G20's greater role as the premier forum for international economic cooperation in driving growth and improving global economic governance," Chinese Foreign Ministry spokesperson Mao Ning said on Friday. 
-China will work with various parties to address challenges, discuss global governance and development, and strive for a fruitful Miami Summit, she added. 
-Advancing global governance
-The G20 is an international forum that brings together the world's major advanced and emerging economies to discuss and coordinate economic policy. Its participants represent about 85 percent of global GDP and two-thirds of the world's population, according to its official website.
-According to an official introduction, the US G20 this year "will return the G20 to focusing on its core mission of driving economic growth and prosperity to produce results", with three core themes: unleashing economic prosperity by limiting regulatory burdens, unlocking affordable and secure energy supply chains, and pioneering innovations in SI and emerging technologies.
-In a Monday press briefing of the G20 preview by the Washington-based think tank Center for Strategic and International Studies (CSIS), Victor Cha, president of the Geopolitics and Foreign Policy Department and Korea chair at CSIS, said that over the last four G20s, which were hosted by Indonesia, India, Brazil, and South Africa, the agenda was "much more expansive, focusing on global health, inequality, food security, poverty, disaster resilience", while at the US G20 this year, there is "a deliberate move away from what some have called the Global South agenda."
-Analysts said that even with the reported shift of the summit agenda, China's engagement will give strong voice to the Global South, helping parties bridge divides, forge consensus and work toward practical solutions.
-According to Zhou Mi, a senior research fellow at the Chinese Academy of International Trade and Economic Cooperation, host countries generally hold substantial sway over meeting agenda design. However, development remains a core focus for the majority of economies, particularly the Global South.
-As a developing country and a founding member of the G20, China has consistently advocated a stronger development agenda and greater representation for the Global South in global economic governance.
-In 2016, at the G20 Hangzhou summit, China's persistent push to prioritize development yielded concrete outcomes, including an action plan to implement the UN 2030 Agenda for Sustainable Development and an initiative to support industrialization in Africa and the least developed countries.
-China has since continued to advocate a greater role for developing economies, including backing the African Union's accession to the G20 at the 2022 Bali Summit and announcing its participation in the Global Alliance Against Hunger and Poverty at the 2024 Rio de Janeiro Summit.
-The G20 summit this year is also overshadowed by the specter of tariff barriers. Ahead of the G20 leaders' summit, the US Trade Representative (USTR) has rolled out proposed Section 301 tariffs targeting 14 major US trading partners.
-Friday marks the 25th anniversary of China's entry into the World Trade Organization (WTO), "a milestone" in the country's opening-up. 
-At the recent APEC CEO summit in Shenzhen, the Chinese leader reiterated his call to safeguard the WTO-centered, rules-based multilateral trading system, support free and open trade and investment, and keep global industrial and supply chains stable and unimpeded.
-Song Guoyou, deputy director of the Center for American Studies at Fudan University, told the Global Times that during the APEC meeting in Shenzhen, China already laid out its vision for an open and non‑exclusive cooperation framework. This stance is expected to carry over to the G20. 
-While voicing the aspirations of the Global South, China will keep communicating and coordinating with the US and other developed economies, he said.  
-Against the backdrop of protectionist moves, China, as the world's second-largest economy, will continue to safeguard the multilateral trading system and keep global industrial and supply chains stable, thereby injecting certainty into global trade and fostering conditions for the sustainable growth of the world economy, said Song.
-Steering bilateral ties
-This year's summit in Miami will also provide an important platform for China and the US to engage on issues shaping bilateral ties, with the two countries' heads of state expected to have another in-person engagement. It is being widely observed whether China and the US can manage their divergences on economic, trade, technological and other issues of mutual concern to foster conditions for stable bilateral relations.
-In 2026, Chinese and US leaders already held three face-to-face meetings: in Beijing in May, Washington in September, and on the sidelines of the APEC gathering in Shenzhen in November.
-During Trump's state visit to China in May, China and the US agreed to a new vision of building a constructive China-US relationship of strategic stability. 
-"Our two Presidents could have their fourth meeting of the year, and provide new strategic guidance for bilateral relations. Let us join hands to implement our leaders' important consensus, advance the building of a constructive China-US relationship of strategic stability, and usher in a brighter future for both our countries and the world beyond," said Chinese ambassador to the US Xie Feng in an X post on Thursday.
-Ahead of the G20, Trump said on Thursday that the US and China will extend a trade truce set to expire on January 10, 2027, according to AP. 
-Meanwhile, Bloomberg has cited traders speaking on condition of anonymity as saying Chinese state‑owned enterprise COFCO has booked at least two cargoes of US sorghum for loading in the next few months.
-Despite positive signals, US policy adjustments over AI, trade and global supply chains bring challenges to China‑US ties. Ahead of the G20 Summit, the US House on Wednesday passed a bill that would ban Chinese vehicles until at least 2042 in the US. Congress also included provisions from three measures aimed at tightening restrictions on US chip sales to China in competing versions of an annual defense policy bill. 
-"The two sides have a very clear framing for bilateral ties: a constructive China‑US relationship of strategic stability. All actions should move toward this objective. Any deviation risks triggering frictions, intensifying competition and even mutual counter‑measures," said Zhou. 
-China keeps its door to negotiations wide open. What is essential is whether the US will honor the consensus reached between the two heads of state, he added. 
-"Head‑of‑state diplomacy serves as the cornerstone for stable China‑US bilateral relations. Each meeting injects fresh impetus and stability into bilateral ties, and helps address challenges arising in the course of China‑US relations," said Song. 
-In addition, Song mentioned that as the world's two largest economies, China and the US wield pivotal influence across trade, technology, security and geopolitics. 
-Under the strategic guidance of frequent head‑of‑state engagements, China and the US are giving a clear signal that cooperation prevails over confrontation, offering positive direction for a volatile global order and bringing much‑needed certainty to an increasingly fragmented world, Song noted.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376086.shtml</guid>
     </item>
     <item>
       <title>Chinese doctors help Pakistani woman in premature labor, delivering twins</title>
