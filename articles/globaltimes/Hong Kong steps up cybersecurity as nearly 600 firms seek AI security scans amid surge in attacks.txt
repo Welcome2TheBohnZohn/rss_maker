@@ -1,0 +1,25 @@
+TITLE:
+Hong Kong steps up cybersecurity as nearly 600 firms seek AI security scans amid surge in attacks
+
+PUBLISHED:
+2026-12-13 22:03:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376156.shtml
+
+ARTICLE TEXT:
+Cyber security Photo: IC
+The government of Hong Kong Special Administrative Region (HKSAR) had received nearly 600 applications as of Saturday for its AI-powered cybersecurity scanning program following a series of cybersecurity incidents, media reported. It has also instructed government departments to inventory their cryptographic assets in preparation for the future transition to post-quantum cryptography. 
+Sun Dong, secretary for Innovation, Technology and Industry of the HKSAR government, said on Sunday that the HKSAR government had responded swiftly by rolling out more than 10 measures to tackle the issue. According to Sun, the Hong Kong Internet Registration Corporation Limited (HKIRC), which manages Hong Kong's domain names, will launch an early-warning system within two weeks to alert companies when they are targeted by hackers, Hong Kong-based Bauhinia Magazine reported on Sunday. 
+Sun said government systems remained secure but warned that rapid advances in AI had made it easier for attackers to breach security defences in recent months, stressing that vigilance must not be relaxed. 
+Sun warned that quantum computers could eventually break encryption systems once considered uncrackable. Despite the technology being at the theoretical stage, it is essential to prepare in advance over the next one to two years, before the technology becomes fully developed. The government departments have been instructed to inventory their cryptographic assets and plan a phased transition to post-quantum cryptography, HKCNA reported. 
+Christopher Hui, secretary for Financial Services and the Treasury, said recently that the HKSAR government attached great importance to cybersecurity. Following data leakage incidents involving financial institutions and businesses, regulatory authorities had immediately instructed them to follow up on the cases and reminded them to ensure regular system maintenance, HKCNA reported. 
+A document submitted by the HKSAR government to the Legislative Council (LegCo) noted that global cybersecurity threats have risen sharply over the past two months, with hackers using agentic AI to scan systems around the clock in bulk and identify vulnerabilities, significantly shortening the time required to carry out cyber intrusions, HKCNA reported. 
+Hong Kong police processed 33.1 million items of global cyber threat intelligence from January to November this year, up 13.3 percent, with 1.67 million targeting the city, an increase of 17 percent. Phishing, vulnerability scanning and malware remained the main threats. A total of 30 cybersecurity incidents were recorded in October and November, HKCNA reported. 
+Global Times

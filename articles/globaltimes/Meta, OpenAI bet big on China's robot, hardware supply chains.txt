@@ -1,0 +1,35 @@
+TITLE:
+Meta, OpenAI bet big on China's robot, hardware supply chains
+
+PUBLISHED:
+2026-12-14 17:00:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376213.shtml
+
+ARTICLE TEXT:
+A robot is trialed for deployment at car factories in East China's Shanghai. File photo
+Meta executives have recently inspected Chinese manufacturer Lingyi iTech (Guangdong) Co (LY iTech)'s humanoid robot production lines in Dongguan, South China's Guangdong Province, while OpenAI registered a wholly-owned subsidiary in Shanghai. Chinese experts said that the recent moves by US artificial intelligence (AI) firms showed that AI's physical phase cannot scale without China's manufacturing base.
+The Meta delegation toured LY iTech's robot production line and its "super factory," examining core components, whole-machine original design manufacture (ODM) capabilities and production-line automation, according to a company disclosure reported by media on Monday.
+In follow-up talks, Meta representatives said they were "satisfied with overall project progress" and called factory digitalization - the deep integration of digital systems and AI - "the most impressive part of the visit," LY iTech said.
+Separatedly, OpenAI registered Aolian (Shanghai) Supply Chain Management Co Ltd in the Shanghai Free Trade (Pilot) Zone on October 12, wholly owned by OAI International, a subsidiary of OpenAI, according to public corporate information platforms. It was OpenAI's first corporate entity in the Chinese mainland.
+An OpenAI spokesperson said that the Shanghai entity will "support supply chain operations," Reuters reported on Friday. "OpenAI needed to source some specialized components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon," the spokesperson said.
+"The core logic is simple: AI must land in robots, glasses and terminals," Zhang Xiaorong, director of the Beijing-based Cutting-Edge Technology Research Institute, told the Global Times on Monday.
+"Software can iterate remotely; hardware cannot. Rapid prototyping, precision tooling, pilot runs, yield ramp and cost compression - China's Pearl River Delta and Yangtze River Delta clusters have the capability to respond at the speed AI companies now demand," said Zhang, noting that the US firms' motivations are structural.
+LY iTech's November investor disclosure described the company as a "core supplier to multiple North American leading AI model/robot giants," providing humanoid robot core hardware, modules, bodies and ODM services, and confirmed a new overseas whole-machine ODM pre-research project for 2026. The company reported 40.67 billion yuan ($6.1 billion) in revenue for the first three quarters of 2026, with AI hardware accounting for 81.37 percent of main business income.
+"Partners like LY iTech are not purely contractors; they are co-development nodes that absorb design-for-manufacturing risk before a product reaches consumers," said Zhang.
+An earlier example spoke for itself. Meta and Shanghai-based robotics company Fourier developed a humanoid robot prototype codenamed Max in roughly three months this year. It is built for internal research and home-assistance experiments rather than commercial sale, according to tech-focused publication The Information, which cited people familiar with the matter.
+"For AI hardware companies still in the development stage, a mature industrial chain offers not only manufacturing capacity but also the engineering capability to convert technical solutions into commercial products," said Zhang.
+OpenAI, meanwhile, has already enlisted Chinese electronics manufacturer Luxshare for pocket AI device assembly and approached Goertek, a supplier to Apple, for components, according to The Information, which cited people familiar with the matter.
+Apart from hardware, China has become an increasingly important research and development center for global tech firms, Chinese analysts noted.
+For example, Apple established a data-processing venture - Apple Technology Development (Shanghai) Co - in January 2025 to focus on software development, big data services, data processing and storage support, with a registered capital of $35 million.
+Shanghai's market regulator previously disclosed that this was Apple's first technology development-focused entity in the Chinese mainland.
+From Meta's visits to robotics factory in Dongguan to OpenAI setting up a supply-chain management company in Shanghai, and Apple strengthening its software technology presence in the city, the forms of investment by multinational tech firms in China are diversifying in line with the global AI industry's growth.
+However, the China-US tech cooperation outlook is bifurcated, Zhang said, warning that Washington's chip controls will not loosen - the US Bureau of Industry and Security's November 2026 remote-access rule on advanced AI chips and servers has further tightened restrictions on advanced semiconductor.
+"But whole-machine assembly, structural components and manufacturing services face a lower political threshold because they are less directly tied to computing power largely decided by chips," said Zhang.
