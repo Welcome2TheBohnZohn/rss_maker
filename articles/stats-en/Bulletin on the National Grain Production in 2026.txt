@@ -1,0 +1,85 @@
+TITLE:
+Bulletin on the National Grain Production in 2026
+
+PUBLISHED:
+2026-12-12 09:30:00
+
+SOURCE:
+National Bureau Statistics English
+
+CATEGORY:
+Economic
+
+URL:
+https://www.stats.gov.cn/english/PressRelease/202612/t20261214_1966065.html
+
+ARTICLE TEXT:
+Bulletin on the National Grain Production in 2026
+Based on the results of a nationwide survey conducted across all 31 provinces (autonomous regions and municipalities), the total grain sown area, yield per unit area, and total grain production in 2026 are reported as follows:
+I. China’s grain sown area was 119,592 thousand hectares (1,793.88 million mu), an increase of 183 thousand hectares (2.75 million mu) or 0.2% compared with 2025. Among them, the sown area of cereals [1] was 101,401 thousand hectares (1,521.02 million mu), an increase of 782 thousand hectares (11.74 million mu) or 0.8% compared with 2025.
+II. China’s grain yield per unit area was 6,040 kg/ha (403 kg/mu), an increase of 53.3 kg/ha (3.6 kg/mu) or 0.9% compared with 2025. Among them, the yield per unit area of cereals was 6,597 kg/ha (440 kg/mu), an increase of 35.7 kg/ha (2.4 kg/mu) or 0.5% compared with 2025.
+III. China’s total grain production was 722.35 million tons (1,444.7 billion jin), an increase of 7.47 million tons (14.9 billion jin) or 1.0% compared with 2025. Among them, cereal production was 668.96 million tons (1,337.9 billion jin), an increase of 8.76 million tons (17.5 billion jin) or 1.3% compared with 2025.
+National Bureau of Statistics
+December 11, 2026
+Note: [1] Cerealprimarily includes rice, wheat, maize, millet, sorghum, barley, oats, buckwheat, etc.
+Table 1 Total Grain Sown Area, Total Grain Production, and Yield per Unit Area in 2026
+|  | Sown Areas (1,000 hectares) | Total Production (10,000 tons) | Yield per Unit Area (kg/ha) | 
+| Annual Total Production of Grain | 119592.2 | 72234.6 | 6040.1 | 
+|  |  |  |  | 
+| I. By Season |  |  |  | 
+| 1. Summer Grains | 26532.4 | 15053.1 | 5673.5 | 
+| 2. Early Rice | 4744.3 | 2829.2 | 5963.4 | 
+| 3. Autumn Grains | 88315.5 | 54352.3 | 6154.3 | 
+|  |  |  |  | 
+| II. By Grain Variety |  |  |  | 
+| 1. Cereals | 101401.3 | 66896.3 | 6597.2 | 
+| Of which: Rice | 28957.8 | 20930.0 | 7227.8 | 
+| Wheat | 23403.9 | 14023.5 | 5992.0 | 
+| Maize | 46085.9 | 30990.7 | 6724.6 | 
+| 2. Beans | 11208.8 | 2254.2 | 2011.1 | 
+| 3. Tubers | 6982.1 | 3084.2 | 4417.2 | 
+| Note: 1. The data on national summer grains have been revised based on the actual wheat production of regions including Gansu, Ningxia, and Xinjiang. 2. Due to rounding, the sum of sub-items may slightly differ from the annual total. |  |  |  | 
+Table 2 Grain Production Nationwide and in Each Province (Autonomous Regions and Municipalities) in 2026
+|  | Sown Areas (1,000 hectares) | Total Production (10,000 tons) | Yield per Unit Area (kg/ha) | 
+| National Total | 119592.2 | 72234.6 | 6040.1 | 
+| Beijing | 98.0 | 62.6 | 6389.4 | 
+| Tianjin | 417.4 | 285.6 | 6841.9 | 
+| Hebei | 6474.8 | 3966.4 | 6125.9 | 
+| Shanxi | 3177.1 | 1503.5 | 4732.4 | 
+| Inner Mongolia | 7081.0 | 4289.8 | 6058.1 | 
+| Liaoning | 3589.8 | 2526.7 | 7038.4 | 
+| Jilin | 5879.4 | 4402.7 | 7488.4 | 
+| Heilongjiang | 14766.4 | 8460.7 | 5729.7 | 
+| Shanghai | 137.0 | 108.4 | 7911.3 | 
+| Jiangsu | 5495.6 | 3853.8 | 7012.5 | 
+| Zhejiang | 1064.8 | 661.9 | 6216.5 | 
+| Anhui | 7379.3 | 4226.6 | 5727.7 | 
+| Fujian | 842.0 | 515.4 | 6121.0 | 
+| Jiangxi | 3776.6 | 2242.5 | 5937.9 | 
+| Shandong | 8432.5 | 5741.6 | 6808.9 | 
+| Henan | 10780.7 | 6799.7 | 6307.3 | 
+| Hubei | 4705.9 | 2802.8 | 5956.0 | 
+| Hunan | 4767.4 | 3093.9 | 6489.7 | 
+| Guangdong | 2237.7 | 1326.9 | 5929.9 | 
+| Guangxi | 2849.6 | 1404.6 | 4928.9 | 
+| Hainan | 272.5 | 144.3 | 5293.9 | 
+| Chongqing | 2034.7 | 1124.2 | 5525.2 | 
+| Sichuan | 6421.5 | 3688.6 | 5744.1 | 
+| Guizhou | 2773.8 | 1187.7 | 4282.0 | 
+| Yunnan | 4213.6 | 2015.2 | 4782.6 | 
+| Xizang | 202.8 | 116.1 | 5726.1 | 
+| Shaanxi | 3036.9 | 1405.1 | 4626.9 | 
+| Gansu | 2719.5 | 1319.9 | 4853.3 | 
+| Qinghai | 305.3 | 118.4 | 3877.5 | 
+| Ningxia | 693.6 | 385.2 | 5554.1 | 
+| Xinjiang | 2964.9 | 2453.6 | 8275.4 | 
+| Note: Due to rounding, the sum of provincial figures may slightly differ from the national total. |  |  |  | 
+Explanation of the Survey System and Methods for Grain Production
+The national total grain production is the sum of the summer grain, early rice, and autumn grain production across 31 provinces (autonomous regions and municipalities).
+1. Survey Methods
+The statistical survey of grain production combines sample surveys of major varieties and typical surveys or comprehensive surveys of minor varieties. The major grain varieties used in sample surveys include rice, wheat, and maize. The surveys are conducted by selecting representative villages and plots, with each province as the sampling population, and consist of sample surveys of sown area and yield per unit area. The sown area survey uses remote sensing imagery and spatial sampling technology to select survey samples. At the time of the survey, all crops in the sample plots are checked to estimate the sown area of major grain crops. The survey of yield per unit area is conducted using the method of actual harvesting for measurement to estimate the yield per unit area for each major grain variety. The total production is calculated as the product of the sown area and the yield per unit area.
+2. Survey Sample
+At present, the sample survey of grain production with the province as the sampling population is carried out in nationally designated survey counties (cities). Nearly 10,000 sample villages are selected, and in each village, three sample plots, each with an area of about 60 mu, are drawn. At the time of the survey, the survey staff and assistants of primary-level survey teams of the National Bureau of Statistics of China (NBS of China) conduct the sample survey on the sown area within designated sample plots, as well as on all natural plots covered by these sample plots. Based on the primary-level survey data, the provincial survey teams estimate the provincial grain sown area.
+The sample survey of grain yield per unit area is carried out in plots selected for sown area survey in nationally designated survey counties (cities). Nearly 30,000 natural plots from more than 5,000 sample villages are selected. Within each natural plot, three to five small quadrats, each of ten square feet, are selected as required to estimate the average grain yield per unit area for each grain crop in the province, using the method of actual harvesting for measurement.
+3. Method for Yield Measurement
+The survey of yield per unit area of major grain varieties is conducted using the method of actual harvesting for measurement. In accordance with the Statistical Report System of Agriculture, Forestry, Animal Husbandry, and Fishery, prior to harvesting grain crops, the primary-level survey staff in the survey villages conduct field visits to estimate and rank the yield of corresponding crop-planting plots, based on the sown area survey samples. A certain number of sample plots are selected and marked for further measurement. During the harvest period, the county-level survey staff or assistants demarcate the selected sample plots, harvest the samples, and calculate the yield per unit area of the selected plot following subsequent procedures including threshing, drying, measuring moisture and impurities, weighing, and accounting for losses incurred during harvesting, transport, and threshing. Based on the yield per unit area of sample plots, the provincial survey teams of the NBS of China estimate the average yield per unit area of their respective provinces (autonomous regions and municipalities).
