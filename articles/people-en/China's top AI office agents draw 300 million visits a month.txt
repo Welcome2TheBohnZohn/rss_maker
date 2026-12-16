@@ -1,0 +1,34 @@
+TITLE:
+China's top AI office agents draw 300 million visits a month
+
+PUBLISHED:
+2026-12-16
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1216/c90000-20530104.html
+
+ARTICLE TEXT:
+China's top AI office agents draw 300 million visits a month
+An advertisement for AI-powered office tools is displayed on a digital screen at a subway station in Shanghai, east China. (People's Daily Overseas Edition/Liao Ruiling)
+As AI becomes more integrated into office work in China, providers of AI office tools are rolling out products that go beyond individual productivity apps and into enterprise workflows.
+A QuestMobile report released this week on China's AI office agents found that the sector's apps reached a combined 193 million monthly active users in October, up 84.4 percent from July.
+Office work is among the first areas where general-purpose AI agents get applied to real business tasks, the report noted — the volume of meetings, documents, messages and approvals creates steady demand.
+Ms. Li, an office worker in Shanghai, began experimenting with AI office tools this year and now uses them regularly to process data, update records, and prepare reports and presentations.
+"AI office tools have become my work partners. Providing clear instructions and refining them through repeated adjustments helps users get better results," she said, adding that she can work more efficiently and devote more time to core responsibilities.
+Alibaba, Tencent, ByteDance and Baidu are among the major companies competing in the sector. Alibaba launched Qwen Office in August after integrating several agent products; its user base exceeded 30 million within a month, making it one of the fastest-growing products in the market. Tencent's WorkBuddy, which began public testing in March 2026, has since added international and enterprise editions and now has more than 10 million daily active users, with daily token consumption exceeding 100 trillion.
+Monthly visits to China's 20 leading desktop-based AI office agent platforms surpassed 300 million in September 2026, nearly five times the figure in June, according to Analysys, a Chinese big-data analytics firm.
+"Office needs are ubiquitous and AI can effectively boost office efficiency, making user growth an inevitable trend," said Pan Helin, a member of an expert committee under the Ministry of Industry and Information Technology.
+AI office tools are moving into real business operations. In retail, staff managing mall vouchers once had to collect submission information manually from dozens of store chat groups and type it into spreadsheets. Connected to AI-powered spreadsheets in a shared workspace, those groups now feed the system automatically.
+It's in enterprise use that competition is heating up. Alibaba data shows Qwen Office has more than 55 million users at enterprises. Version 2.0 supports collaboration between multiple users and AI agents, with features including joint human-AI drafting, shared information spaces, automated tasks and use across three types of devices.
+According to Tencent, WorkBuddy's enterprise edition is deployed in more than 50 industries, serving 50 percent of China's top 500 companies and 60 percent of its top 100. It has more than 2,000 partners.
+Industry observers say improving individual productivity does not automatically translate into greater efficiency for an entire organization, a major challenge is integrating AI agents into existing workflows.
+In livestock farming, predicting herd structure is essential for procurement and operational budgeting. The calculations involve variables such as conception rates, calving schedules and milk production. Employees once relied on Excel and their own experience, often spending more than a week on the task. An AI-powered simulation now compares scenarios in a fraction of that time, supporting procurement, milk production forecasts and business decisions.
+"AI must be brought into frontline operations," said an AI product manager at a large company that uses AI office tools. Frontline employees, the manager noted, are best placed to identify where the technology can create value and how it should be applied.
+Meanwhile, AI office applications are expanding into more industries. Qwen Office recently launched an e-commerce edition, offering a free one-month membership to e-commerce professionals nationwide, whatever platform they use or role they hold. It also offers dedicated solutions for education and government services, with a restaurant edition set to launch soon. Doubao Work has likewise introduced a "workbench" feature, initially covering 21 professional use cases across finance, healthcare, education and creative design.
+Copyright © 2026 People's Daily Online. All Rights Reserved.

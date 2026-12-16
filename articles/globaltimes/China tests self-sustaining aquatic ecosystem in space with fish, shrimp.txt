@@ -1,0 +1,32 @@
+TITLE:
+China tests self-sustaining aquatic ecosystem in space with fish, shrimp
+
+PUBLISHED:
+2026-12-16 20:05:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376370.shtml
+
+ARTICLE TEXT:
+Activity of fish and shrimp under microgravity, captured at 6:21 pm on December 3, 2026. Photo: Courtesy of Chongqing University's College of Aerospace Engineering
+What does it take to keep fish and shrimp alive in space without anyone looking after them? Chinese scientists are seeking answers with a miniature aquatic ecosystem now orbiting Earth, where the creatures have remained in good condition inside a sealed environment without human intervention.
+Named Shennong Kaiwu-4, the experiment aims to find out whether fish, shrimp, aquatic plants and microorganisms can work together to keep a small ecosystem running in the harsh environment of space. The findings could help scientists develop life-support systems for future long-term space missions.
+Developed by a team led by Xie Gengxin, dean of Chongqing University's College of Aerospace Engineering, the experimental payload was launched aboard the Kuaizhou-11 Y10 carrier rocket from the Jiuquan Satellite Launch Center in Northwest China on December 2. It was carried into orbit as part of the DEAR-6 and DEAR-11 space experiment complex.
+As of Tuesday, the aquatic ecosystem payload had been operating in orbit for 13 days. More notably, it had remained fully sealed and unattended for seven weeks since October 29, according to a release sent to the Global Times by the research team.
+However, the experiment faced an unexpected challenge even before reaching orbit. Originally scheduled to remain at the launch site for no more than seven days, the payload had to stay there for 35 days due to launch delays. Throughout this period, no fresh air or additional supplies could be introduced into the sealed system, and no human intervention was possible. Aquatic plants had to produce oxygen through photosynthesis to help sustain the fish and shrimp.
+After launch, the system also had to withstand severe mechanical stresses caused by the coupling of multiple physical factors during the rocket's flight, as well as the near-vacuum conditions, intense solar radiation and high radiation levels in space. Data and video sent back from orbit show that the fish and shrimp remain active, while the aquatic plants and microorganisms are functioning steadily and the water quality remains good.
+"Sending fish and shrimp into space is not about keeping 'space pets.' It is about testing whether a miniature aquatic ecosystem can operate independently in the complex space environment, including microgravity and intense radiation," Xie told the Global Times on Wednesday.
+The aquatic system contains about 3.5 liters of sealed water and brings together fish, shrimp, aquatic plants and microorganisms. Each plays a role in keeping the small environment stable. The plants produce oxygen through photosynthesis, while physical filters and microorganisms help clean the water. Automatic equipment circulates and purifies the water, feeds the animals and monitors conditions such as temperature and pressure. A light guide brings natural sunlight into the system to provide the light needed for photosynthesis.
+The experiment also includes a separate module for plants and insects. The two modules share the same atmospheric and lighting environment but have largely separate nutrient cycles. The terrestrial module has not yet been activated and will begin operating after the aquatic system has been running for a period of time, when conditions permit.
+The research team has received the first set of data from the orbital experiment and is monitoring dissolved oxygen levels in the water, temperature, acidity and the behavior of the organisms to assess whether the ecosystem can remain stable.
+Through the Shennong Kaiwu-4, the team is taking this research further by testing a more complex system involving aquatic life and interactions among multiple organisms.
+Xie said the challenge lies not simply in sending living organisms into space, but in enabling different species to establish stable relationships in a sealed, unattended environment exposed to varying gravity, intense light and radiation.
+"We need to determine whether the fish, plants and microorganisms can work together to maintain water and air quality without outside intervention," he added.
+The data collected in orbit and the experiment's two-module design could help guide the development of life-support systems that recycle resources and sustain life aboard future space stations, on lunar bases and during deep-space missions.
+The latest experiment builds on the team's earlier efforts to explore how living organisms interact in extraterrestrial environments. In 2019, an experiment carried aboard the Chang'e-4 probe produced humanity's first green leaf grown on the Moon. In 2025, the team's Shennong Kaiwu-2 experiment established a three-part closed-loop system involving plants, butterflies and microorganisms to test pollination under microgravity conditions.
