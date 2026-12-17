@@ -1,0 +1,27 @@
+TITLE:
+China issues national standard giving robots unique digital identities
+
+PUBLISHED:
+2026-12-17 16:49:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376437.shtml
+
+ARTICLE TEXT:
+Photo: VCG
+China's State Administration for Market Regulation has approved and issued a national standard for robot product identification codes, which will take effect on February 1, 2027, paving the way for robots to have identifiable and traceable digital identities, CCTV News reported on Thursday.
+As the robotics industry develops rapidly, industrial, service and special-purpose robots are being widely used across various production and daily-life scenarios. However, the diversity of robot types, differences in their technological forms and overlap among application fields have posed significant challenges for quality traceability and safety oversight.
+To address these industry challenges, the standard specifies the principles for compiling robot product identification codes, as well as requirements for coding rules, identification methods and placement. Each code consists of 20 characters, including a five-character manufacturer identification code, a seven-character product description code, a six-character product sequence number, and a two-character field consisting of an extension character and a check digit.
+The standard requires each identification code to be presented in at least three forms: a digitally stored identification, a human-readable identification and a machine-readable identification. It also specifies where the codes must be placed, requiring them to be provided on the robot itself, its outer packaging and accompanying product documents.
+Under the 'one robot, one code' system, manufacturers adopting the standard will assign a unique identifier to each robot, making it easier to access product information and identify those responsible for quality issues, thereby supporting the healthy and orderly development of the robotics industry.
+Experts said that the standard is intended to make robot products easier to identify and clarify accountability, facilitating the management and supervision of robots. 
+China's first mandatory national standard for the metaverse
+ is also being drafted. The standard, which sets requirements for the classification, identification, and identity marking of digital humans, was approved for development, meaning the country will establish a unified system for digital human identity identification, China Media Group (CMG) learned from the China Electronics Standardization Institute on December 9. 
+The standard will clarify the coding rules for digital human identities and set requirements for identity registration and presentation. It will apply to digital humans created using all modeling methods, including AI generation, scanning and reconstruction, and manual modeling, promoting the standardized and more sophisticated development of the industry, experts said.
+Global Times

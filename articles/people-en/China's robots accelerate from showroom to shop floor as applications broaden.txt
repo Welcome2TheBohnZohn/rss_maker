@@ -1,0 +1,39 @@
+TITLE:
+China's robots accelerate from showroom to shop floor as applications broaden
+
+PUBLISHED:
+2026-12-17
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1217/c90000-20530624.html
+
+ARTICLE TEXT:
+China's robots accelerate from showroom to shop floor as applications broaden
+BEIJING, Dec. 17 (Xinhua) -- For years, robots have captured public imagination with flashy tricks -- backflips, street dances -- that delighted audiences but proved little about their practical worth. In 2026, China's robotics industry is making a less theatrical, far more consequential turn: robots are leaving the lab floor to take up work in factories, hospitals and community care centers.
+IN THE SPOTLIGHT
+This trend was particularly evident at two major events held in Beijing in August.
+The 2nd World Humanoid Robot Games drew 666 teams and 2,056 robots from 16 countries, placing greater emphasis on scenario-based contests, industry-demand integration, and practical applications. On the field, humanoid robots were constantly pushing technical boundaries.
+"Every extra centimeter in high jump and every additional kilogram in weightlifting reflects engineers' continuous optimization and rigorous testing of joint motors and reducers," said Jiang Guangzhi, head of the Beijing Municipal Bureau of Economy and Information Technology. "Once robots master these 'last-meter' skills, winning a medal means winning orders, and leaving the arena means entering the worksite."
+Practical robots took center stage at the 2026 World Robot Conference, which brought together cutting-edge technologies and industrial achievements from around the globe, showcasing the new momentum of robots entering diverse sectors. On the conference floor, robots folded laundry, sorted parcels, assembled battery packs and served coffee in simulated workplaces, underscoring a broader move toward job-ready applications.
+Experts at the event agreed that embodied AI products are at a critical tipping point, transitioning from small-batch trials to large-scale deployment.
+"I've attended many international robotics conferences where the focus was largely on the future," said Jack Perry, chairman of the British trade body, the 48 Group Club. "But here, I'm seeing changes that have already happened."
+EXPANDING APPLICATIONS
+This year, the change is becoming increasingly visible in a wider range of real-world applications.
+The public-service sector is leading. In Beijing, 72 robots have been deployed across 14 parks to sweep paths and guide visitors, while an "AI companion robot" with precision navigation, automatic check-in and queue management is being piloted in three hospitals and is expected to expand to more hospitals and community elderly care stations. Robot traffic police have also appeared on the streets of Hangzhou, Kashgar, and Ordos, marking an early step in using embodied AI for urban governance.
+The momentum is equally evident in the industrial sector. By mid-2026, several major automakers - including Xiaomi, BYD and FAW - had begun deploying robots on production lines for testing and validation. Earlier this year, nearly 100 Siasun welding robots went into operation at Geely's Yiwu base, marking the first large-scale use of domestically developed spot-welding robots on a production line.
+Tao Junhui, vice president of logistics robot company Senad, said the company's robots could now move up to 1,000 packages an hour inside truck trailers, regardless of package shape or stacking pattern. China Post has reportedly deployed embodied AI sorting robots across 11 postal hubs in eight cities in south China's Guangdong Province, while more than 16,000 autonomous delivery vehicles and over 400 drones are in service for last-mile delivery nationwide.
+Robots also handle some of the most dangerous work in mines, chemical plants and shipyards, relieving human workers from hazardous conditions.
+This transition is being supported by a rapidly expanding industrial ecosystem. Major clusters have formed in China's economic and innovation powerhouses: the Yangtze River Delta, Pearl River Delta and Beijing-Tianjin-Hebei region, bringing together more than 24,000 embodied AI companies across core components, complete-machine manufacturing and system integration.
+The numbers reflect that momentum. China's robotics enterprises above the designated size (China's statistical grouping with sector-specific revenue or qualification thresholds) generated 165.5 billion yuan (about 24.6 billion U.S. dollars) in revenue in the first half of 2026, up 24.5 percent year on year, after their combined revenue exceeded 300 billion yuan for the full year of 2025. Notably, industrial robot production rose 29.1 percent in the first three quarters of 2026, according to the National Bureau of Statistics.
+HURDLES AHEAD
+Yet industry insiders cautioned that embodied AI still struggles to adapt to unstructured real-world environments, and deployment in homes and hospitals remains largely in the pilot phase. "Butler" and "caregiver" robots, in particular, have yet to move beyond validation.
+Wang Xingxing, founder of Unitree Robotics, which listed on China's STAR Market in August, acknowledged that while robots can handle basic assembly work, they still lag behind human efficiency, and that retraining them for every new task remains a shared bottleneck across the industry.
+"Over the past few years, we have been pushing for robots to truly enter daily life and factories," Wang said, adding that the majority of the company's AI team is dedicated to R&D for household and industrial applications.
+"If you place a robot in any unfamiliar environment - a home, for instance - and it can complete roughly 80 percent of daily tasks via voice or text commands, that signals the arrival of embodied AI's 'ChatGPT moment,' the true tipping point for the industry," he said.
+Copyright © 2026 People's Daily Online. All Rights Reserved.

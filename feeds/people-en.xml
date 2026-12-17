@@ -7,225 +7,220 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:29:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:45:03 +0000</lastBuildDate>
     <item>
-      <title>China's top AI office agents draw 300 million visits a month</title>
-      <link>https://en.people.cn/n3/2026/1216/c90000-20530104.html</link>
-      <description>Published: 2026-12-16
+      <title>China's robots accelerate from showroom to shop floor as applications broaden</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530624.html</link>
+      <description>Published: 2026-12-17
 
-China's top AI office agents draw 300 million visits a month
-An advertisement for AI-powered office tools is displayed on a digital screen at a subway station in Shanghai, east China. (People's Daily Overseas Edition/Liao Ruiling)
-As AI becomes more integrated into office work in China, providers of AI office tools are rolling out products that go beyond individual productivity apps and into enterprise workflows.
-A QuestMobile report released this week on China's AI office agents found that the sector's apps reached a combined 193 million monthly active users in October, up 84.4 percent from July.
-Office work is among the first areas where general-purpose AI agents get applied to real business tasks, the report noted — the volume of meetings, documents, messages and approvals creates steady demand.
-Ms. Li, an office worker in Shanghai, began experimenting with AI office tools this year and now uses them regularly to process data, update records, and prepare reports and presentations.
-"AI office tools have become my work partners. Providing clear instructions and refining them through repeated adjustments helps users get better results," she said, adding that she can work more efficiently and devote more time to core responsibilities.
-Alibaba, Tencent, ByteDance and Baidu are among the major companies competing in the sector. Alibaba launched Qwen Office in August after integrating several agent products; its user base exceeded 30 million within a month, making it one of the fastest-growing products in the market. Tencent's WorkBuddy, which began public testing in March 2026, has since added international and enterprise editions and now has more than 10 million daily active users, with daily token consumption exceeding 100 trillion.
-Monthly visits to China's 20 leading desktop-based AI office agent platforms surpassed 300 million in September 2026, nearly five times the figure in June, according to Analysys, a Chinese big-data analytics firm.
-"Office needs are ubiquitous and AI can effectively boost office efficiency, making user growth an inevitable trend," said Pan Helin, a member of an expert committee under the Ministry of Industry and Information Technology.
-AI office tools are moving into real business operations. In retail, staff managing mall vouchers once had to collect submission information manually from dozens of store chat groups and type it into spreadsheets. Connected to AI-powered spreadsheets in a shared workspace, those groups now feed the system automatically.
-It's in enterprise use that competition is heating up. Alibaba data shows Qwen Office has more than 55 million users at enterprises. Version 2.0 supports collaboration between multiple users and AI agents, with features including joint human-AI drafting, shared information spaces, automated tasks and use across three types of devices.
-According to Tencent, WorkBuddy's enterprise edition is deployed in more than 50 industries, serving 50 percent of China's top 500 companies and 60 percent of its top 100. It has more than 2,000 partners.
-Industry observers say improving individual productivity does not automatically translate into greater efficiency for an entire organization, a major challenge is integrating AI agents into existing workflows.
-In livestock farming, predicting herd structure is essential for procurement and operational budgeting. The calculations involve variables such as conception rates, calving schedules and milk production. Employees once relied on Excel and their own experience, often spending more than a week on the task. An AI-powered simulation now compares scenarios in a fraction of that time, supporting procurement, milk production forecasts and business decisions.
-"AI must be brought into frontline operations," said an AI product manager at a large company that uses AI office tools. Frontline employees, the manager noted, are best placed to identify where the technology can create value and how it should be applied.
-Meanwhile, AI office applications are expanding into more industries. Qwen Office recently launched an e-commerce edition, offering a free one-month membership to e-commerce professionals nationwide, whatever platform they use or role they hold. It also offers dedicated solutions for education and government services, with a restaurant edition set to launch soon. Doubao Work has likewise introduced a "workbench" feature, initially covering 21 professional use cases across finance, healthcare, education and creative design.
+China's robots accelerate from showroom to shop floor as applications broaden
+BEIJING, Dec. 17 (Xinhua) -- For years, robots have captured public imagination with flashy tricks -- backflips, street dances -- that delighted audiences but proved little about their practical worth. In 2026, China's robotics industry is making a less theatrical, far more consequential turn: robots are leaving the lab floor to take up work in factories, hospitals and community care centers.
+IN THE SPOTLIGHT
+This trend was particularly evident at two major events held in Beijing in August.
+The 2nd World Humanoid Robot Games drew 666 teams and 2,056 robots from 16 countries, placing greater emphasis on scenario-based contests, industry-demand integration, and practical applications. On the field, humanoid robots were constantly pushing technical boundaries.
+"Every extra centimeter in high jump and every additional kilogram in weightlifting reflects engineers' continuous optimization and rigorous testing of joint motors and reducers," said Jiang Guangzhi, head of the Beijing Municipal Bureau of Economy and Information Technology. "Once robots master these 'last-meter' skills, winning a medal means winning orders, and leaving the arena means entering the worksite."
+Practical robots took center stage at the 2026 World Robot Conference, which brought together cutting-edge technologies and industrial achievements from around the globe, showcasing the new momentum of robots entering diverse sectors. On the conference floor, robots folded laundry, sorted parcels, assembled battery packs and served coffee in simulated workplaces, underscoring a broader move toward job-ready applications.
+Experts at the event agreed that embodied AI products are at a critical tipping point, transitioning from small-batch trials to large-scale deployment.
+"I've attended many international robotics conferences where the focus was largely on the future," said Jack Perry, chairman of the British trade body, the 48 Group Club. "But here, I'm seeing changes that have already happened."
+EXPANDING APPLICATIONS
+This year, the change is becoming increasingly visible in a wider range of real-world applications.
+The public-service sector is leading. In Beijing, 72 robots have been deployed across 14 parks to sweep paths and guide visitors, while an "AI companion robot" with precision navigation, automatic check-in and queue management is being piloted in three hospitals and is expected to expand to more hospitals and community elderly care stations. Robot traffic police have also appeared on the streets of Hangzhou, Kashgar, and Ordos, marking an early step in using embodied AI for urban governance.
+The momentum is equally evident in the industrial sector. By mid-2026, several major automakers - including Xiaomi, BYD and FAW - had begun deploying robots on production lines for testing and validation. Earlier this year, nearly 100 Siasun welding robots went into operation at Geely's Yiwu base, marking the first large-scale use of domestically developed spot-welding robots on a production line.
+Tao Junhui, vice president of logistics robot company Senad, said the company's robots could now move up to 1,000 packages an hour inside truck trailers, regardless of package shape or stacking pattern. China Post has reportedly deployed embodied AI sorting robots across 11 postal hubs in eight cities in south China's Guangdong Province, while more than 16,000 autonomous delivery vehicles and over 400 drones are in service for last-mile delivery nationwide.
+Robots also handle some of the most dangerous work in mines, chemical plants and shipyards, relieving human workers from hazardous conditions.
+This transition is being supported by a rapidly expanding industrial ecosystem. Major clusters have formed in China's economic and innovation powerhouses: the Yangtze River Delta, Pearl River Delta and Beijing-Tianjin-Hebei region, bringing together more than 24,000 embodied AI companies across core components, complete-machine manufacturing and system integration.
+The numbers reflect that momentum. China's robotics enterprises above the designated size (China's statistical grouping with sector-specific revenue or qualification thresholds) generated 165.5 billion yuan (about 24.6 billion U.S. dollars) in revenue in the first half of 2026, up 24.5 percent year on year, after their combined revenue exceeded 300 billion yuan for the full year of 2025. Notably, industrial robot production rose 29.1 percent in the first three quarters of 2026, according to the National Bureau of Statistics.
+HURDLES AHEAD
+Yet industry insiders cautioned that embodied AI still struggles to adapt to unstructured real-world environments, and deployment in homes and hospitals remains largely in the pilot phase. "Butler" and "caregiver" robots, in particular, have yet to move beyond validation.
+Wang Xingxing, founder of Unitree Robotics, which listed on China's STAR Market in August, acknowledged that while robots can handle basic assembly work, they still lag behind human efficiency, and that retraining them for every new task remains a shared bottleneck across the industry.
+"Over the past few years, we have been pushing for robots to truly enter daily life and factories," Wang said, adding that the majority of the company's AI team is dedicated to R&amp;D for household and industrial applications.
+"If you place a robot in any unfamiliar environment - a home, for instance - and it can complete roughly 80 percent of daily tasks via voice or text commands, that signals the arrival of embodied AI's 'ChatGPT moment,' the true tipping point for the industry," he said.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c90000-20530104.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530624.html</guid>
     </item>
     <item>
-      <title>Mainland warns of resolute measures if "Taiwan independence" separatists cross red line</title>
-      <link>https://en.people.cn/n3/2026/1216/c102775-20530102.html</link>
-      <description>Published: 2026-12-16
+      <title>China unveils development goals for nuclear technology application industry</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530622.html</link>
+      <description>Published: 2026-12-17
 
-Mainland warns of resolute measures if "Taiwan independence" separatists cross red line
-BEIJING, Dec. 16 (Xinhua) -- A Chinese mainland spokesperson on Wednesday warned that the mainland will take resolute measures and deal a crushing blow to "Taiwan independence" separatist forces should they dare to cross the red line of national sovereignty and territorial integrity.
-Chen Binhua, a spokesperson for the State Council Taiwan Affairs Office, made the remarks at a regular press conference in response to Taiwan leader Lai Ching-te's recent assertion that Taiwan must seek peace through strength and bolster its military capabilities.
-"Taiwan independence" and peace across the Taiwan Strait are irreconcilable, Chen said.
-He condemned the Lai authorities for stubbornly clinging to their separatist stance, pursuing military expansion and war preparations, and seeking "Taiwan independence" through military buildup and reliance on external forces, saying their actions are seriously undermining peace and stability across the Strait.
-Persisting on this course will only push Taiwan to the brink of war and bring profound suffering to the people of Taiwan, he said.
-Safeguarding national sovereignty and territorial integrity is a core national interest and a red line that must never be crossed, Chen stressed.
+China unveils development goals for nuclear technology application industry
+BEIJING, Dec. 17 (Xinhua) -- China on Thursday issued guidelines to promote the development of the nuclear technology application industry, outlining efforts to accelerate the sector's high-quality development.
+The guidelines, jointly issued by 13 departments including the China Atomic Energy Authority, noted that by 2030, China's nuclear technology application industry is expected to achieve significant improvements in quality and efficiency, with basic supply becoming stable, independent, and controllable.
+Breakthroughs will be made in a number of key core technologies and high-end products, with some areas reaching internationally advanced levels. Efforts will also be made to cultivate a batch of leading enterprises and high-value brands with global influence, and form multiple industrial clusters with distinctive features and efficient synergy.
+According to the guidelines, the sector is set to become an important growth driver of new quality productive forces and a major source of innovation in global nuclear technology applications.
+Related Stories
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c102775-20530102.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530622.html</guid>
     </item>
     <item>
-      <title>Beyond UNESCO recognition: Preserving the living heritage of Chinese culinary culture</title>
-      <link>https://en.people.cn/n3/2026/1216/c90000-20530036.html</link>
-      <description>Published: 2026-12-16
+      <title>Clued-in | Who does the U.S. ban on Chinese cars really protect?</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530462.html</link>
+      <description>Published: 2026-12-17
 
-Beyond UNESCO recognition: Preserving the living heritage of Chinese culinary culture
-Recently, "Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food" was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity following an evaluation, bringing the total number of Chinese items on UNESCO's intangible cultural heritage lists and Register of Good Safeguarding Practices to 46.
-The significance of Chinese cuisine goes far beyond the flavors it offers.
-A closer look at what Chinese people eat every day reveals deep connections between people and food, as well as between individuals and society.
-Visitors take pictures at an exhibition on ancient Chinese food culture at the National Museum of China in Beijing. (Photo/Liu Jing)
-The emphasis on eating in accordance with the seasons and adapting flavors to seasonal changes reflects an ecological outlook rooted in respect for nature. The five flavors -- sour, sweet, bitter, spicy, and salty -- each have their place and complement one another, embodying the wisdom of balance and harmony.
-"Rituals and etiquette originated in dining practices," reads a line from "The Book of Rites," a Confucian classic dating back some 2,000 years.
-Asking guests about their dietary restrictions before a meal, cooking meat until it is tender enough for older family members, and waiting for everyone to arrive before starting to eat -- these everyday practices reflect cultural values of hospitality and respect for the elderly.
-Food is one of the most sensitive symbols of culture, reflecting the character of individuals, families, society, and the nation. Even the simplest meal carries the imprint of a society's character.
-Indeed, the appeal of Chinese cuisine transcends cultural boundaries.
-Despite their different cultural backgrounds, many foreign visitors have developed a broader and more nuanced understanding of China through their shared appreciation of Chinese food, dining practices, and cooking techniques.
-American scholar Thomas DuBois, for example, often visited local markets when he first arrived in east China's Shandong province. He was surprised by the many ways in which eggplants could be prepared. The cooking methods were simple yet creative.
-Diners enjoy their meals at a restaurant in Nanjing, east China's Jiangsu province. (Photo/Liu Jianhua)
-The subtlety and variety of Chinese cooking, along with the everyday wisdom reflected in its food culture, impressed him so much that he said Chinese cuisine had never disappointed him.
-Chinese cuisine offers not only a feast for the palate but also an opportunity for cultural exchange. People from different countries can explore local customs and traditions through Chinese food and gain a deeper appreciation of the inclusiveness and creativity of Chinese culture.
-The reach of Chinese cuisine now extends across the globe.
-By the end of 2025, nearly 700,000 Chinese restaurants overseas were operating in more than 180 countries and regions.
-On foreign short-video platforms, American vloggers make Chinese dumplings with their children, while a young Spaniard tries his hand at making Chinese hand-pulled noodles. Steamed egg custard, steamed twisted rolls, and smashed cucumber salad pop up on foreign viewers' feeds, while activities such as pulling noodles, carving roasted duck, and cooking food in a hot pot allow people to experience the distinctive appeal of Chinese cuisine firsthand.
-As these flavors and techniques reach new audiences, they provide a tangible, relatable glimpse into daily life in China. When people around the world engage with Chinese approaches to ingredient selection, knife skills, heat control, seasoning, and communal dining, they also absorb underlying cultural values -- particularly the ethos of living in harmony with nature. Is this not a shared feast for our global community?
-UNESCO recognition is only a starting point. How to strengthen the long-term viability of intangible cultural heritage items and ensure that cultural heritage continues to enrich everyday life beyond the lists is a question that must be answered for the dynamic inheritance of intangible cultural heritage.
-An international student displays mooncakes she made during a folk culture experience event held in a residential community in Binzhou, east China's Shandong province. (Photo/Wang Jun)
-In the past, culinary techniques were passed down mainly through oral instruction and hands-on teaching. Today, the Shaxian snack industry, built around popular folk snacks originating in Shaxian district, Sanming, southeast China's Fujian province, has developed standardized systems covering the entire industrial chain. Detailed guidelines now specify everything from how much water should be drained from rice noodles to the number of pleats in a steamed dumpling.
-South China's Guangdong province, meanwhile, has launched the "Cantonese cuisine master" program, linking the entire chain from agricultural production and food preparation to market sales. The program has helped generate more than one million employment and entrepreneurship opportunities, enabling those who learn culinary skills to boost their family incomes and bring benefits to their hometowns.
-When aspiring learners have access to professional training, practitioners can work with dignity, and enthusiasts have opportunities to experience and appreciate traditions, intangible cultural heritage items can flourish while enriching one another.
-Chinese cuisine and other intangible cultural heritage items are becoming more deeply integrated into everyday life and continuing to gain new vitality.
-From the kitchen to the dining table, every cooking technique, seasoning, meal and ingredient in Chinese households carries cultural significance and embodies a rich heritage.
-It is hoped that the flavors of China will travel far and wide and continue to delight people around the world, and that more valuable cultural heritage will be effectively safeguarded, injecting greater vitality into the garden of world civilizations.
+Clued-in | Who does the U.S. ban on Chinese cars really protect?
+The U.S. House of Representatives passed the Connected Vehicle Security Act, which seeks to ban imports of Chinese automobiles, on Dec. 9. Though justified on the grounds of "safeguarding national security" and "protecting U.S. manufacturing," the bill is yet another protectionist move by Washington.
+Using "national security" as a pretext to suppress foreign companies is nothing new for the United States. In July, the U.S. Federal Communications Commission added foreign-made power inverters and advanced robotics to its so-called "Covered List," citing national security risks. U.S. media reports said the move was aimed at countering fierce competition from Chinese robotics manufacturers.
+Over the years, Washington has pressured Japan into a semiconductor agreement, broken up France's Alstom, placed more than 1,000 Chinese companies on sanctions lists, and imposed additional tariffs on steel and aluminum from the European Union and other countries and regions. There have been countless instances of the U.S. concocting pretexts such as "national security," "overcapacity" and "trade imbalances" to impede other countries' technological and economic development.
+In fact, tariffs exceeding 100 percent and existing restrictions on connected vehicles have already kept most Chinese cars out of the U.S. market, leaving the bill with little additional impact on vehicle imports. Its main effect is to write into law restrictions that any administration could otherwise adjust, entrenching them over the long term and making protectionism less subject to election cycles.
+Republican Sen. Bernie Moreno likened China's auto industry to "fentanyl" that is sickening the U.S. auto sector. The underlying argument is that shielding U.S. automakers from Chinese competition will give them a "safe" environment in which to transform. However, an article in Foreign Affairs said that Chinese companies are increasingly leading the world in many industries, and shutting them out would only keep U.S. companies and consumers from accessing the technological frontier.
+Politico reported on Dec. 7 that the ban is protectionism with a twist because the U.S. doesn't have much of a plan to compete in the electric vehicle market. The report quoted a senior Wall Street banker as saying that there's no economic incentive for U.S. companies to catch up.
+Meanwhile, the average price of a new car in the U.S. is approaching $50,000. A September report by Dave Cantin Group, an automotive mergers and acquisitions (M&amp;A) advisory company, found that 51 percent of U.S. consumers would consider buying a Chinese car. Among consumers under 35, the figure rose to 77 percent.
+So who does U.S. protectionism really protect? Perhaps it serves only the short-term interests of a few.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c90000-20530036.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530462.html</guid>
     </item>
     <item>
-      <title>Doral Declaration released at G20 Miami Summit</title>
-      <link>https://en.people.cn/n3/2026/1216/c102775-20530105.html</link>
-      <description>Published: 2026-12-16
-
-Doral Declaration released at G20 Miami Summit
-MIAMI, United States, Dec. 15 (Xinhua) -- The Doral Declaration was released on Tuesday at the 21st G20 Summit.
-The declaration reaffirmed the G20's role as the leader-led, consensus-based forum for international economic cooperation, founded to advance durable economic growth, financial stability and prosperity for all.
-Advancing stronger and more durable economic growth is a key priority across G20 economies, and they will support stronger, more durable and balanced growth through measures such as simplifying and reducing red tape and regulations that are overly burdensome as well as embracing innovation, it said.
-Energy security is fundamental to economic growth, national security, and human flourishing, said the declaration. Noting that promoting access to affordable, reliable, and secure energy is essential for energy abundance, economic transformation, industrialization and shared prosperity, G20 leaders underscored the importance of timely efforts to support stable, diversified, affordable and reliable energy supplies and technologies.
-The declaration also said that innovation is the defining driver of economic prosperity and transformational development. The leaders noted that to maximize the benefit of Super Intelligence (also known as artificial intelligence in some other countries) for all, it is important to address its risks and enable its safe, secure, and trustworthy deployment.
-It also welcomed Britain's G20 presidency in 2027.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c102775-20530105.html</guid>
-    </item>
-    <item>
-      <title>Full text: Remarks by Chinese President Xi Jinping at Session II of the G20 Summit</title>
-      <link>https://en.people.cn/n3/2026/1216/c90000-20529916.html</link>
-      <description>Published: 2026-12-16
-
-Full text: Remarks by Chinese President Xi Jinping at Session II of the G20 Summit
-MIAMI, United States, Dec. 15 (Xinhua) -- Chinese President Xi Jinping on Tuesday delivered a speech at the second session of the 21st G20 Summit in Miami under the title "Strengthening Global Energy Cooperation To Build a Clean and Beautiful World Together."
-Following is the English version of the full text of the speech:
-Remarks by H.E. Xi Jinping
-President of the People's Republic of China
-At Session II of the G20 Miami Summit on Energy Abundance
-Miami, December 15, 2026
-Today, the international energy landscape is undergoing profound shifts, marked by interwoven opportunities and challenges. The G20 should continue working in multiple areas to jointly realize the beautiful vision of a world enjoying energy abundance together. In this connection, the Chinese side has four points to make.
-First, it's important to vigorously enhance energy accessibility. We need to give top priority to heeding and meeting the needs of developing countries, always put the people first, develop an international energy supply system that is efficient, inclusive, affordable and resilient, strengthen energy infrastructure connectivity, and promote the diversification of energy sources.
-Second, it's important to effectively safeguard energy security. We should strengthen policy communication and coordination to keep global energy markets stable. We need to ensure free flow through energy routes, and make energy industrial and supply chains more resilient. We should strengthen the monitoring of energy markets, and keep energy prices stable.
-Third, it's important to steadily advance energy transition. We should support countries across the world in independently choosing energy transition pathways that serve their particular national conditions and stage of development. We should keep promoting the transformation of energy technologies and expand cooperation on green energy to drive industrial upgrading and the spread of better technologies. Developed countries should earnestly fulfill the pledge of supporting developing countries in funding, technology, and capacity building.
-Fourth, it's important to actively engage in minerals cooperation. We should enhance policy coordination and industry synergy, help developing countries take a fair share of benefits from international cooperation on critical minerals, and develop an open and inclusive international cooperation system for minerals that ensures mutual benefit and green and clean development.
-China has built the world's largest renewable energy system and most comprehensive clean energy industrial chain, providing strong support for other countries to access clean, reliable and affordable energy. China is ready to work with all parties to keep strengthening global energy cooperation and build a clean and beautiful world.
-Thank you.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c90000-20529916.html</guid>
-    </item>
-    <item>
-      <title>Xi says China willing to deepen cooperation with Brazil in AI, critical minerals, satellite communications and finance</title>
-      <link>https://en.people.cn/n3/2026/1216/c90000-20529908.html</link>
-      <description>Published: 2026-12-16
-
-Xi says China willing to deepen cooperation with Brazil in AI, critical minerals, satellite communications and finance
-Chinese President Xi Jinping meets with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit in Miami, the United States, Dec. 15, 2026. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 15 (Xinhua) -- Chinese President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance.
-Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president.
-China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said.
-Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said.
-Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said.
-The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added.
-China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said.
-Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system.
-For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides, noting that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission.
-Lula congratulated Xi on successfully chairing the China-Russia-U.S. summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries.
-The Brazilian side supports China in hosting the BRICS "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said.
-Chinese President Xi Jinping meets with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit in Miami, the United States, Dec. 15, 2026. (Xinhua/Xie Huanchi)
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c90000-20529908.html</guid>
-    </item>
-    <item>
-      <title>Xi says China, U.S. should remain committed to constructive relationship of strategic stability</title>
-      <link>https://en.people.cn/n3/2026/1216/c90000-20530118.html</link>
-      <description>Published: 2026-12-16
-
-Xi says China, U.S. should remain committed to constructive relationship of strategic stability
-Chinese President Xi Jinping attends a dinner hosted by U.S. President Donald Trump in Miami, the United States, Dec. 15, 2026. Xi and Trump had an in-depth exchange of views on China-U.S. relations and issues of common concern, and reached important consensus. (Xinhua/Shen Hong)
-MIAMI, United States, Dec. 15 (Xinhua) -- Chinese President Xi Jinping said Tuesday that China and the United States should remain committed to their constructive relationship of strategic stability.
-Xi made the remarks at the dinner hosted by U.S. President Donald Trump in Miami, the U.S. state of Florida.
-Xi thanked Trump for the warm and friendly reception and congratulated him on the successful hosting of the 21st G20 summit.
-Calling this year a historic and landmark year in China-U.S. relations, Xi said that he and Trump had met four times this year, jointly guiding the two sides to actively explore the right way for the two major countries to get along.
-The two leaders had established a new vision of a constructive China-U.S. relationship of strategic stability based on respect, fairness and reciprocity, bringing benefits to the two countries and the wider world, Xi said.
-The two sides should respect each other's core interests and major concerns, and continue to steer the giant ship of China-U.S. relations on the right course, he said.
-During Trump's state visit to China in May, the two leaders agreed on a new vision of building a constructive China-U.S. relationship of strategic stability.
-Xi paid a reciprocal visit to the United States in September. In less than half a year, the Chinese and U.S. presidents exchanged state visits, making history in the bilateral ties. Their second meeting saw Xi and Trump agree to base the new vision on respect, fairness and reciprocity.
-When the two leaders met in China's Shenzhen in November on the sidelines of the 2026 APEC Economic Leaders' Meeting, they agreed to formulate an action plan to implement the new vision.
-Trump thanked Xi on Tuesday for his major contribution to the success of the G20 Summit.
-Noting that Xi is a great leader, Trump said that he has great respect for Xi, and they understand and respect each other. He also expressed willingness to maintain close contact with Xi, engage in candid and in-depth communication on major issues in U.S.-China relations, and promote the continuous development of the bilateral relationship of strategic stability.
-Xi expounded China's position on the Taiwan question. Trump said that the U.S. policy on Taiwan has not changed and the United States does not support the views and actions of the leader of the Taiwan region.
-During his trip to China's Shenzhen in November for the APEC Economic Leaders' Meeting, Trump said that the United States does not support "Taiwan independence."
-Trump also said Tuesday that the United States is willing to export more chips to China. Both sides agreed to carry out cooperation in the chip sector for mutual benefits.
-The two leaders also exchanged views on issues related to Japan and the Korean Peninsula.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1216/c90000-20530118.html</guid>
-    </item>
-    <item>
-      <title>Xi meets French President Macron in Miami</title>
-      <link>https://en.people.cn/n3/2026/1215/c90000-20529545.html</link>
-      <description>Published: 2026-12-15
+      <title>China adds 20 countries to visa-free program for Hainan</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530633.html</link>
+      <description>Published: 2026-12-17
 
 Home&gt;&gt;
 		
-Xi meets French President Macron in Miami
- (Xinhua) 13:16, December 15, 2026
-Chinese President Xi Jinping meets with French President Emmanuel Macron on the sidelines of the 21st G20 Summit in Miami, the United States, Dec. 14, 2026. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 14 (Xinhua) -- Chinese President Xi Jinping met with French President Emmanuel Macron on Monday in Miami, the U.S. state of Florida.
-Xi arrived in Miami on Sunday for the 21st G20 Summit.
-Chinese President Xi Jinping meets with French President Emmanuel Macron on the sidelines of the 21st G20 Summit in Miami, the United States, Dec. 14, 2026. (Xinhua/Xie Huanchi)
+China adds 20 countries to visa-free program for Hainan
+ (Xinhua) 16:43, December 17, 2026
+BEIJING, Dec. 17 (Xinhua) -- China on Thursday announced the addition of 20 countries, including Moldova and Laos, to its visa-free program for Hainan, home to the world's largest free trade port by area.
+The move came ahead of the first anniversary of the launch of island-wide special customs operations in Hainan Free Trade Port in the southern province.
 (Web editor: Xue Yanyan, Liang Jun)
 		About People's Daily Online |  Join Us | Contact Us
 		
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1215/c90000-20529545.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530633.html</guid>
     </item>
     <item>
-      <title>Xi attends G20 Summit dinner</title>
-      <link>https://en.people.cn/n3/2026/1215/c90000-20529785.html</link>
-      <description>Published: 2026-12-15
+      <title>China, U.S. to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530631.html</link>
+      <description>Published: 2026-12-17
 
 Home&gt;&gt;
 		
-Xi attends G20 Summit dinner
- (Xinhua) 18:04, December 15, 2026
-Chinese President Xi Jinping attends the G20 Summit dinner held by U.S. President Donald Trump and his wife, Melania Trump, at the Mar-a-Lago estate in Palm Beach, Florida, the United States, Dec. 14, 2026.
-(Web editor: Lei Zheqiong, Shi Jing)
+China, U.S. to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations
+ (Xinhua) 16:41, December 17, 2026
+BEIJING, Dec. 17 (Xinhua) -- The economic and trade teams of China and the United States will work to further extend the implementation of joint arrangements reached during the economic and trade consultations in Kuala Lumpur, so as to provide stable expectations and a sound environment for enterprises of both countries, the Chinese commerce ministry announced Thursday.
+(Web editor: Xue Yanyan, Liang Jun)
 		About People's Daily Online |  Join Us | Contact Us
 		
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1215/c90000-20529785.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530631.html</guid>
     </item>
     <item>
-      <title>Xi urges G20 to foster global growth through openness, cooperation and shared development</title>
-      <link>https://en.people.cn/n3/2026/1215/c90000-20529326.html</link>
-      <description>Published: 2026-12-15
+      <title>Snow scenery of Zhongnan Mountains Nanwutai scenic area in Xi'an, China's Shaanxi</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530629.html</link>
+      <description>Published: 2026-12-17
 
-Xi urges G20 to foster global growth through openness, cooperation and shared development
-Chinese President Xi Jinping delivers a speech at the first session of the 21st G20 Summit under the title "Building a Cooperative Partnership to Promote Global Growth" in Miami, the United States, Dec. 14, 2026. Xi attended on Monday the 21st G20 Summit in Miami, the U.S. state of Florida. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 14 (Xinhua) -- Chinese President Xi Jinping on Monday called on G20 members to demonstrate their due responsibility, pursue growth for the world economy, generate momentum for global governance, and deliver benefits to the people of all countries.
-In his remarks at the 21st G20 Summit in Miami, Xi said that the G20 plays an important role as a stabilizer of the world economy and a catalyst for international cooperation, noting that the world economy is currently facing many challenges.
-The G20 members should cement steady and resilient foundation for global growth, Xi said, calling for continuing to strengthen policy coordination in areas such as fiscal and monetary policies and regulatory modernization on the basis of respecting each other's sovereignty in economic policymaking.
-Xi urged G20 members to mitigate risks in finance and emerging technologies, harness technological innovation to empower various sectors of the economy, and foster new drivers of economic growth.
-He also called on them to keep global industrial and supply chains stable and smooth, and support developing countries in better integrating into green mineral value chains.
-Xi also urged G20 members to foster an open and inclusive environment for global growth, calling for supporting the multilateral trading system, strengthening connectivity, and promoting trade and investment liberalization and facilitation in line with the policy goal of building an open world economy.
-He noted that protectionism cannot create new industries, jobs or competitiveness, stressing that smooth trade flows are vital to the health of the global economy.
-Xi said that the right way to address trade imbalances is not to restrict trade, but to expand mutually beneficial cooperation and promote upward balance and higher-quality growth.
-G20 members should also expand pathways to global growth built on mutually beneficial cooperation, Xi said.
-Humanity is a community with a shared future that shares weal and woe, in which countries should support each other and enable each other to succeed, see others' development as an opportunity rather than a challenge, and avoid politicizing economic issues or framing them indiscriminately as security issues, he said.
-Last month, the 33rd Asia-Pacific Economic Cooperation Economic Leaders' Meeting was successfully held in Shenzhen, China, opening up new prospects for Asia-Pacific cooperation, Xi said.
-Noting that China is committed to realizing the great rejuvenation of the Chinese nation, and that other G20 members also have their own development blueprints, Xi said these can be aligned and are compatible with each other, enabling all to succeed together through mutually beneficial cooperation.
-Xi noted that the Chinese economy is advancing toward innovation-driven, high-quality and sound development, and the 15th Five-Year Plan for economic and social development has achieved a good start, providing the world with growing opportunities for investment, market and cooperation.
-A China that is committed to the vision of building a community with a shared future for humanity and works hand in hand with all countries for development, and a China that follows a win-win strategy of opening up and keeps opening itself wider with a higher standard, will always be a long-term, reliable cooperation partner for all countries and keep making positive contributions to the development and prosperity of the world, Xi said.
-Chinese President Xi Jinping poses for a group photo with other leaders attending the 21st G20 Summit prior to the summit in Miami, the United States, Dec. 14, 2026. Xi attended on Monday the 21st G20 Summit in Miami, the U.S. state of Florida. (Xinhua/Xie Huanchi)
+Snow scenery of Zhongnan Mountains Nanwutai scenic area in Xi'an, China's Shaanxi
+An aerial drone photo taken on Dec. 16, 2026 shows the snow scenery of Zhongnan Mountains Nanwutai scenic area in Chang'an District of Xi'an, northwest China's Shaanxi Province. Known in ancient times as Taiyi Mountains, Nanwutai in the Zhongshan Mountains of the Qinling range reaches an altitude of 1,688 meters. (Xinhua/Shao Rui)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1215/c90000-20529326.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530629.html</guid>
+    </item>
+    <item>
+      <title>China responds to global uncertainties with its stable development</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530435.html</link>
+      <description>Published: 2026-12-17
+
+China responds to global uncertainties with its stable development
+China's annual Central Economic Work Conference was recently held in Beijing. Chinese President Xi Jinping, also general secretary of the Communist Party of China (CPC) Central Committee, delivered an important speech, reviewing economic work in 2026, analyzing the current economic situation, and laying out priorities for 2027.
+At present, changes unseen in a century are accelerating across the world, major-country relations are shaping the international landscape, and shifts in the global environment are deeply affecting domestic development.
+Photo shows a busy scene at the international container terminal at Yantai Port in Yantai, east China's Shandong province. (Photo/Tang Ke)
+Despite a constantly changing external environment and weakening momentum for global growth, China's economy has continued to grow steadily, increasingly driven by new growth drivers and an improved economic structure. This fact sends a clear message of China's firm resolve to respond to global uncertainties with its stable development.
+The certainty of China's economic development is a scarce source of strength that the world needs.
+According to the World Investment Report 2026 released by the United Nations Conference on Trade and Development (UNCTAD), geopolitical tensions, trade policy uncertainty, high financing costs and economic fragmentation are intertwined, creating multiple risks that continue to weigh on the global economic recovery.
+In such turbulent times, the international community's desire for steady growth and stable expectations has grown even stronger.
+Backed by its vast market potential, complete industrial system, rich talent pool, and well-developed infrastructure, China has shown strong resilience under pressure and played an important role in keeping global industrial and supply chains stable.
+In the first three quarters of this year, China's economy grew by between 4.5 and 5 percent. China's economy generated an additional 5.7 trillion yuan (about $851 billion) in economic output, the largest increase for the same period in five years and ranking among the fastest-growing major economies.
+Several foreign media outlets have noted that against a backdrop of frequent policy shifts in major economies, China's steady economic growth and consistent policies stand out even more clearly, injecting much-needed confidence into the world economy in a turbulent era.
+New growth drivers are gaining strong momentum, providing solid support for high-quality development. China is developing new quality productive forces suited to local conditions to drive economic transformation, and their leading role is becoming increasingly clear.
+Photo shows an intelligent assembly line for new energy excavators at Xuzhou Construction Machinery Group (XCMG) in Xuzhou, east China's Jiangsu province. (Photo/Kuai Chuang)
+In the first three quarters of this year, new growth drivers, such as high-end manufacturing, the digital and intelligent economy, and modern services, accounted for more than 40 percent of China's economic growth.
+In Jingdezhen, east China's Jiangxi province, 3D printing has helped push the ceramic industry's output past 100 billion yuan. In Shaoxing, east China's Zhejiang province, digital and smart equipment has enabled textile manufacturers to sharply shorten production cycles.
+In northwest China's Ningxia Hui autonomous region, a solar power project built in a former coal mining subsidence area now generates more than 10 billion kilowatt-hours of electricity annually.
+By tailoring development paths to local realities, regions across the country are turning innovation potential into growth drivers, accelerating the formation of a modern industrial system that is smarter, greener, and more integrated.
+In its China Economic Outlook, BBVA Research, the research services arm of BBVA, a major bank in Spain, noted that China has performed strongly in fields related to AI and high-end manufacturing, providing solid support for industrial and foreign trade growth.
+China continues to deepen high-standard opening-up, steadily unlocking the appeal of its vast domestic market. In the first 10 months of this year, more than 6,900 foreign-funded enterprises made additional investments in China.
+German engineering and technology company Bosch opened its largest global heating, ventilation, and air-conditioning (HVAC) research and development center in China.
+Photo shows a photovoltaic power station built on the site of an abandoned iron mine in Pingyuan county, Meizhou, south China's Guangdong province. (Photo/Feng Xiquan)
+South Korea's tech giant Samsung Electronics launched its first overseas advanced manufacturing technology research institute in China, and German cleaning company Karcher put the third-phase expansion of its Chinese plant into operation.
+These facts demonstrate foreign companies' firm commitment to deepening their presence in the Chinese market.
+In the first 11 months of this year, China's total imports and exports volume grew by 20.8 percent year on year, with growth recorded in trade with nearly 130 countries and regions. Growth of imports far outpaced that of exports, proving China's strength both as the "world's factory" with resilient supply chains and as a "global market" full of opportunities.
+According to a report by the UNCTAD, China has remained a major destination and source for global investment, ranking among the world's top recipients of foreign investment and offering stable market expectations for multinational investors.
+Despite a few countries pushing for decoupling and severing supply chains, a growing number of foreign businesses are showing through concrete action that China's development is an opportunity for the world.
+Building on a strong start to the 15th Five-Year Plan (2026-2030), China's economy is moving steadily toward high-quality development, backed by a stable foundation, strong resilience, and lasting momentum.
+The systematic arrangements made at the conference to stabilize employment, businesses, markets, and expectations send a clear signal of policy consistency and stability.
+China will continue to offset external uncertainties through its own steady growth. At the same time, it will join hands with other countries to deepen practical cooperation and address risks and challenges, working toward an open world economy and a future of shared prosperity.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530435.html</guid>
+    </item>
+    <item>
+      <title>China strives to advance economic transformation and development</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530510.html</link>
+      <description>Published: 2026-12-17
+
+China strives to advance economic transformation and development
+Economic transformation and development underpin Chinese modernization and determine the true caliber of high-quality growth.
+China's annual Central Economic Work Conference conducted an in-depth analysis of several major issues to be addressed in next year's economic work, one of which is promoting economic transformation and development.
+Robots tighten bolts on an intelligent assembly line for new energy excavators at Xuzhou Construction Machinery Group (XCMG) in Xuzhou, east China's Jiangsu province, Dec. 7, 2026. (Photo/Kuai Chuang)
+Since the dawn of this new era, China's economy has entered a period of profound transformation, with high-quality development emerging as its defining theme.
+Through continued efforts to deepen supply-side structural reform and vigorously implement the innovation-driven development strategy, China has steadily improved the quality and efficiency of economic development, bringing about profound shifts in development models, economic structure, and growth drivers.
+In today's China, traditional industries are upgrading and transforming, with tens of thousands of smart factories across the country. The "new trio," namely electric vehicles, lithium batteries and photovoltaic products, has achieved leapfrog growth and leads the world.
+Quantum information, integrated circuits, nuclear fusion and other technologies are advancing rapidly, while multiple large AI models have achieved fresh breakthroughs in performance.
+In the first three quarters of this year, new growth drivers, represented by high-end manufacturing, the digital and intelligent economy, and modern services, accounted for more than 40 percent of China's economic growth.
+As traditional industries upgrade, emerging industries stay ahead, and future industries break new ground, China's economy is gaining new growth drivers while its structure continues to optimize, showing strong resilience and vitality.
+At the same time, policymakers acknowledge that economic transformation is a gradual process, not an overnight achievement. The meeting made a major assessment: "China's economy is at a critical stage of transformation and development."
+A 5G-powered intelligent robot and maintenance personnel conduct a special inspection of power supply equipment at a substation in Chuzhou, east China's Anhui province, Dec. 10, 2026. (Photo/Song Weixing)
+Today, global changes unseen in a century are accelerating, competition in key technologies is intensifying, resource and environmental constraints are tightening, the cost advantages of traditional production factors are gradually diminishing, and the traditional ways of combining factors of production are no longer sustainable.
+With its total output exceeding 140 trillion yuan (about $20.94 trillion), the Chinese economy needs stronger driving forces to move forward.
+Meanwhile, a new round of scientific and technological revolution and industrial transformation is advancing at an accelerated pace, making scientific and technological strength and innovation capacity increasingly central to a nation's core competitiveness.
+Opening up new fields and arenas of development and forging new growth drivers and advantages through scientific and technological innovation is an urgent imperative for high-quality development.
+If China fails to move beyond traditional models of economic growth and paths of productivity development, its room for development will continue to narrow. Failing to ride the momentum of the new round of scientific and technological revolution and industrial transformation risks letting a historic opportunity slip away.
+Industrial transformation and upgrading is an inevitable trend, and the process essentially involves the replacement of the old with the new. In this process, the development of some businesses and regions will inevitably diverge. Shifting growth drivers involves pain, but stalling and taking a wait-and-see approach comes at a higher price.
+Guided by the new development philosophy, China must seize the new opportunities arising from transformation and development, and foster new quality productive forces suited to local conditions.
+Only by coordinating the upgrading of traditional industries, the growth of emerging industries, and forward-looking planning for future industries to speed up the building of a modern industrial system can the economy be steered toward sustained, innovation-driven, high-quality, and sound development.
+A 70-megawatt fishery-solar hybrid photovoltaic power station sits amid lakes, mountains, and islands, forming a picturesque ecological scene in Hengxi village, Fenyi county, Xinyu city, east China's Jiangxi province, Dec. 1, 2026. (Photo/Zhao Chunliang)
+The key to advancing economic transformation and development lies in fostering the deep integration of scientific and technological innovation and industrial innovation. This is essential for spearheading the development of new quality productive forces through high-level sci-tech self-reliance and strength.
+In recent years, China's modern industrial system has served as a strategic anchor enabling the economy to brave headwinds while maintaining strong resilience and vitality. This has been made possible precisely because sci-tech innovation has empowered industrial innovation, achieving a seamless connection between the innovation chain and industrial chain.
+In Shenzhen, south China's Guangdong province, the robotics industry is racing ahead.
+Shenzhen has built a "golden triangle" integrating industry, academia and research to foster innovation, and established a "one-hour industrial circle" to facilitate the efficient operation of industrial sci-tech innovation clusters. The city has created a city-wide testing ground where R&amp;D and application reinforce each other. In 2025, the total output value of Shenzhen's robotics industry rose 20.56 percent year on year.
+On the new journey ahead, China will prioritize both sci-tech innovation supply and the driving role of industrial demand.
+By empowering industrial innovation with high-quality sci-tech supply, guiding sci-tech innovation with demand from high-end, green, and intelligent industries, and unblocking the channels that accelerate the translation of science and technology into productive forces, China will continuously inject fresh momentum into economic transformation and development and open up new space for development.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530510.html</guid>
+    </item>
+    <item>
+      <title>Orbital experiments advance China's space ecosystem research</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530632.html</link>
+      <description>Published: 2026-12-17
+
+Orbital experiments advance China's space ecosystem research
+A Kuaizhou-11 Y10 carrier rocket with a space experiment complex onboard blasts off from the Jiuquan Satellite Launch Center in northwest China, Dec. 2, 2026. The rocket lifted off at 7:56 p.m. (Beijing Time) from the Jiuquan Satellite Launch Center, successfully placing the space experiment complex, consisting of DEAR-6 and DEAR-11, into its planned orbit. The launch mission was a complete success. (Photo by Wang Jiangbo/Xinhua)
+CHONGQING, Dec. 17 (Xinhua) -- A miniature space ecosystem housing fish and shrimp is functioning well in orbit, and its first set of in-orbit experimental data has been received, according to researchers with Chongqing University.
+The payload, developed by a research team of the university and launched aboard a Kuaizhou-11 Y10 carrier rocket on Dec. 2, has spent over a dozen days in orbit and about seven weeks in fully sealed, unattended operation.
+It consists of aquatic and terrestrial modules that share air and lighting conditions but maintain largely independent nutrient cycles. Its aquatic module contains about 3.5 liters of sealed water, with fish, shrimp, aquatic plants and microorganisms forming an ecological cycle spanning multiple trophic levels.
+Downlinked data and video footage show that the fish and shrimp are active, the aquatic plants and microbial community are stable, and water quality remains good, the researchers said. Further scientific experiments and data analysis are underway.
+In the meantime, researchers have been monitoring dissolved oxygen, temperature, pH levels and animal behavior to assess the system's material cycles and ecological stability.
+The team puts priority in verifying the aquatic ecosystem's in-orbit operation and stability. Experiments involving the terrestrial module have yet to begin and will start once the aquatic module has operated for a period and suitable experimental conditions are in place.
+"Sending fish and shrimp into space is not about keeping 'space pets'," said Xie Gengxin, dean of Chongqing University's College of Aerospace Engineering and the payload's chief designer and commander.
+"It is about testing whether a miniature aquatic ecosystem can sustain itself under complex space conditions such as microgravity and intense radiation," he said.
+Data collected from the payload will support research into how fish and aquatic plants adapt to space and how closed ecosystems operate over extended periods. The payload will also help build engineering expertise for controlled ecological life-support technologies at future bases beyond Earth, Xie said.
+Xie said the experiments extend China's space ecosystem research from observing a butterfly emerge from its pupa in orbit to studying fish and shrimp coexisting in a closed aquatic system, with a focus on respiration, excretion and behavioral adaptation.
+On Dec. 13, 2025, a butterfly pupa was sent into space aboard the Kuaizhou-11 Y8 carrier rocket inside an experimental space ecosystem payload also developed by the university, where an adult butterfly later emerged from the pupa in orbit.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530632.html</guid>
+    </item>
+    <item>
+      <title>Xi returns to Beijing after G20 summit</title>
+      <link>https://en.people.cn/n3/2026/1217/c90000-20530512.html</link>
+      <description>Published: 2026-12-17
+
+Home&gt;&gt;
+		
+Xi returns to Beijing after G20 summit
+ (Xinhua) 14:40, December 17, 2026
+BEIJING, Dec. 17 (Xinhua) -- Chinese President Xi Jinping returned to Beijing on Thursday afternoon after attending the 21st G20 Summit in Miami.
+Xi's entourage, including Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and director of the General Office of the CPC Central Committee, Wang Yi, a member of the Political Bureau of the CPC Central Committee and foreign minister, and He Lifeng, a member of the Political Bureau of the CPC Central Committee and vice premier, returned on the same flight.
+(Web editor: Xue Yanyan, Liang Jun)
+		About People's Daily Online |  Join Us | Contact Us
+		
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530512.html</guid>
     </item>
   </channel>
 </rss>
