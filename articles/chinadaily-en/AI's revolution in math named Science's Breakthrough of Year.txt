@@ -1,0 +1,25 @@
+TITLE:
+AI's revolution in math named Science's Breakthrough of Year
+
+PUBLISHED:
+2026-12-18
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html
+
+ARTICLE TEXT:
+LOS ANGELES -- Science magazine on Thursday named AI's transformational impact on mathematics as the 2026 Breakthrough of the Year.
+Among the nine runner-up breakthroughs, two involved advances by Chinese research teams: new evidence from China's BESIII experiment supporting the existence of the glueball, a subatomic particle made entirely of gluons; and the development of the first nuclear clocks by independent teams in Europe and China.
+AI has now arrived at the frontier of mathematical research, the magazine noted. "Although impressive results came thick and fast from the year's beginning, September marked the start of a blizzard of landmark proofs," the magazine said.
+On Nov 20, AI accomplished something "few humans thought possible": solving the Riemann hypothesis, widely considered math's greatest mystery, which had stood unproved for 167 years. The solution was announced by Anthropic in-house mathematician Levent Alpöge in a four-page post on his personal website, according to the magazine.
+Beyond the Riemann hypothesis, AI systems made a series of notable advances in mathematics this year. OpenAI claimed to have solved the Navier-Stokes problem, one of seven Millennium Prize Problems, and dumped 722 AI-generated mathematical manuscripts onto the internet in a single evening.
+OpenAI and Anthropic also independently reported a refutation of the exponential time hypothesis, a 27-year-old pillar of theoretical computer science, among other advances.
+The magazine noted, however, that it remains unclear how many of these results will withstand scrutiny. OpenAI withdrew three manuscripts within one day of its paper dump. With Riemann, the AI's world-changing insight was buried in 17 million lines of a programming language known as Lean, requiring time for mathematicians to digest and scrutinize.
+"AI seems poised to change the future of science in far-reaching and unpredictable ways," the magazine said.
+Other runner-up breakthroughs named by Science this year covered a wide range of fields, including medicine, neuroscience, physics, climate science, astronomy and human evolution.

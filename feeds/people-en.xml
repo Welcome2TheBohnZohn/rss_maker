@@ -7,50 +7,158 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:16:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:23:06 +0000</lastBuildDate>
     <item>
-      <title>China's robots accelerate from showroom to shop floor as applications broaden</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530624.html</link>
-      <description>Published: 2026-12-17
+      <title>Chinese AI video models roll out flurry of new releases; expert credit R&amp;D, application strengths</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530770.html</link>
+      <description>Published: 2026-12-18
 
-China's robots accelerate from showroom to shop floor as applications broaden
-BEIJING, Dec. 17 (Xinhua) -- For years, robots have captured public imagination with flashy tricks -- backflips, street dances -- that delighted audiences but proved little about their practical worth. In 2026, China's robotics industry is making a less theatrical, far more consequential turn: robots are leaving the lab floor to take up work in factories, hospitals and community care centers.
-IN THE SPOTLIGHT
-This trend was particularly evident at two major events held in Beijing in August.
-The 2nd World Humanoid Robot Games drew 666 teams and 2,056 robots from 16 countries, placing greater emphasis on scenario-based contests, industry-demand integration, and practical applications. On the field, humanoid robots were constantly pushing technical boundaries.
-"Every extra centimeter in high jump and every additional kilogram in weightlifting reflects engineers' continuous optimization and rigorous testing of joint motors and reducers," said Jiang Guangzhi, head of the Beijing Municipal Bureau of Economy and Information Technology. "Once robots master these 'last-meter' skills, winning a medal means winning orders, and leaving the arena means entering the worksite."
-Practical robots took center stage at the 2026 World Robot Conference, which brought together cutting-edge technologies and industrial achievements from around the globe, showcasing the new momentum of robots entering diverse sectors. On the conference floor, robots folded laundry, sorted parcels, assembled battery packs and served coffee in simulated workplaces, underscoring a broader move toward job-ready applications.
-Experts at the event agreed that embodied AI products are at a critical tipping point, transitioning from small-batch trials to large-scale deployment.
-"I've attended many international robotics conferences where the focus was largely on the future," said Jack Perry, chairman of the British trade body, the 48 Group Club. "But here, I'm seeing changes that have already happened."
-EXPANDING APPLICATIONS
-This year, the change is becoming increasingly visible in a wider range of real-world applications.
-The public-service sector is leading. In Beijing, 72 robots have been deployed across 14 parks to sweep paths and guide visitors, while an "AI companion robot" with precision navigation, automatic check-in and queue management is being piloted in three hospitals and is expected to expand to more hospitals and community elderly care stations. Robot traffic police have also appeared on the streets of Hangzhou, Kashgar, and Ordos, marking an early step in using embodied AI for urban governance.
-The momentum is equally evident in the industrial sector. By mid-2026, several major automakers - including Xiaomi, BYD and FAW - had begun deploying robots on production lines for testing and validation. Earlier this year, nearly 100 Siasun welding robots went into operation at Geely's Yiwu base, marking the first large-scale use of domestically developed spot-welding robots on a production line.
-Tao Junhui, vice president of logistics robot company Senad, said the company's robots could now move up to 1,000 packages an hour inside truck trailers, regardless of package shape or stacking pattern. China Post has reportedly deployed embodied AI sorting robots across 11 postal hubs in eight cities in south China's Guangdong Province, while more than 16,000 autonomous delivery vehicles and over 400 drones are in service for last-mile delivery nationwide.
-Robots also handle some of the most dangerous work in mines, chemical plants and shipyards, relieving human workers from hazardous conditions.
-This transition is being supported by a rapidly expanding industrial ecosystem. Major clusters have formed in China's economic and innovation powerhouses: the Yangtze River Delta, Pearl River Delta and Beijing-Tianjin-Hebei region, bringing together more than 24,000 embodied AI companies across core components, complete-machine manufacturing and system integration.
-The numbers reflect that momentum. China's robotics enterprises above the designated size (China's statistical grouping with sector-specific revenue or qualification thresholds) generated 165.5 billion yuan (about 24.6 billion U.S. dollars) in revenue in the first half of 2026, up 24.5 percent year on year, after their combined revenue exceeded 300 billion yuan for the full year of 2025. Notably, industrial robot production rose 29.1 percent in the first three quarters of 2026, according to the National Bureau of Statistics.
-HURDLES AHEAD
-Yet industry insiders cautioned that embodied AI still struggles to adapt to unstructured real-world environments, and deployment in homes and hospitals remains largely in the pilot phase. "Butler" and "caregiver" robots, in particular, have yet to move beyond validation.
-Wang Xingxing, founder of Unitree Robotics, which listed on China's STAR Market in August, acknowledged that while robots can handle basic assembly work, they still lag behind human efficiency, and that retraining them for every new task remains a shared bottleneck across the industry.
-"Over the past few years, we have been pushing for robots to truly enter daily life and factories," Wang said, adding that the majority of the company's AI team is dedicated to R&amp;D for household and industrial applications.
-"If you place a robot in any unfamiliar environment - a home, for instance - and it can complete roughly 80 percent of daily tasks via voice or text commands, that signals the arrival of embodied AI's 'ChatGPT moment,' the true tipping point for the industry," he said.
+Chinese AI video models roll out flurry of new releases; expert credit R&amp;D, application strengths
+AI-generated image (People's Daily Online)
+Chinese artificial intelligence (AI) video models have rolled out a wave of new versions within a month — from ByteDance's Seedance 2.6 to Alibaba's HappyWan — aimed at professional film and advertising work and competing on length, speed and cost.
+Chinese experts said that the fast development stems from China's research and development (R&amp;D) and application strengths, with the country already home to a complete chain from models to tools to content. Tech companies can also quickly master new capabilities and turn them into a new industry standard, they noted.
+ByteDance unveiled Seedance 2.6 on Wednesday, calling it a full upgrade from Seedance 2.5, with more expressive camera movement and acting, a more cinematic feel in lighting and texture, and better alignment with complex briefs and directorial intent.
+The new version beat Seedance 2.5 on all six dimensions in six internal Elo evaluations, making it the most broadly capable and best-balanced state-of-the-art model in the world today, said the company.
+Seedance 2.6 is available in two versions to match varying quality and efficiency needs: a flagship edition supporting 720P, 1080P and native 4K for higher-spec visuals and professional output, and a Flash edition supporting 720P and 1080P for lightweight, high-frequency everyday creation and fast iteration. The model API will be released soon.
+Ahead of ByteDance, four Chinese AI video model vendors released new models, with performance upgrades targeting professional film and advertising scenarios.
+On November 25, Sand.ai launched MAGI-2, a next-generation video-generation model supporting native 30-second 1080P video and audio generation, and it pledged to release the model weights as soon as possible.
+On December 8, Alibaba released HappyWan, its next-generation video-generation model, with upgrades across generation length, all-round reference, visual texture, multilingual adaptation and precise editing.
+According to Alibaba, the new model can turn out a 45-second video in one pass, versus a 30-second ceiling for previous models, and accept up to 70 inputs — 50 images, 10 videos and 10 audio clips.
+Kuaishou and AISphere released new video models back-to-back on Monday and Tuesday. Kuaishou's Kling opened a 4.5 preview to members, also touting 45-second generation, while AISphere launched PixVerse V7, highlighting speed and pushing clip length to 60 seconds.
+"This marks a concentrated cashing-in of the supply capability of Chinese AI generation models. The country already has a complete chain from models to tools to content, though a stable profit loop has yet to emerge," Tian Feng, former dean of SenseTime's Intelligence Industry Research Institute, told the Global Times on Thursday.
+Tian said that the pace of product iteration and upgrading has accelerated. For instance, Alibaba was first to hit 45 seconds on December 8. Kling matched it few days later, and AISphere opened a 60-second test mode later. "These tech companies can quickly catch up on the new capabilities, turning them into the new industry standard," Tian noted.
+Tian attributed the rapid iteration to China's advantages in R&amp;D as well as application, which include efficient use of computing power, frequent real-world scenario training, and products that actually sell.
+ByteDance CEO Liang Rubo said that Seedance uses chips designed five years ago for search and recommendation, which require no high-bandwidth memory and cost $30 each.
+"If other Chinese tech firms can copy the approach, high-end chip restrictions will weigh less on video generation than on large-language models," Tian said.
+Besides, the micro-drama boom has also provided high-intensity real-world training, the expert said.
+In the first 10 months of this year, nearly 550,000 micro-dramas went online in China, more than 94 percent of them AI-made, or about 1,800 a day on average. "These clients have short turnaround times and lots of shots, so problems surface fast and products get fixed rapidly," Tian said.
+More importantly, Chinese video models have become production tools for the world. In the latest image-to-video leaderboard from third-party evaluator Artificial Analysis, Chinese AI companies hold four of the top five spots: Alibaba's HappyWan shot to No.1 globally with an Elo score of 11686, while PixVerse V7 ranked second.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530624.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530770.html</guid>
     </item>
     <item>
-      <title>China unveils development goals for nuclear technology application industry</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530622.html</link>
-      <description>Published: 2026-12-17
+      <title>When the Hongqi limousine drives onto the center of the world stage: Global Times editorial</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530668.html</link>
+      <description>Published: 2026-12-18
 
-China unveils development goals for nuclear technology application industry
-BEIJING, Dec. 17 (Xinhua) -- China on Thursday issued guidelines to promote the development of the nuclear technology application industry, outlining efforts to accelerate the sector's high-quality development.
-The guidelines, jointly issued by 13 departments including the China Atomic Energy Authority, noted that by 2030, China's nuclear technology application industry is expected to achieve significant improvements in quality and efficiency, with basic supply becoming stable, independent, and controllable.
-Breakthroughs will be made in a number of key core technologies and high-end products, with some areas reaching internationally advanced levels. Efforts will also be made to cultivate a batch of leading enterprises and high-value brands with global influence, and form multiple industrial clusters with distinctive features and efficient synergy.
-According to the guidelines, the sector is set to become an important growth driver of new quality productive forces and a major source of innovation in global nuclear technology applications.
-Related Stories
+When the Hongqi limousine drives onto the center of the world stage: Global Times editorial
+People visit the booth of Hongqi at the Myanmar Auto &amp;Parts Expo 2025 in Yangon, Myanmar, Sept. 12, 2025. The expo kicked off here on Friday. (Xinhua/Myo Kyaw Soe)
+From Africa to Europe, from Bali to Miami, the Hongqi limousine frequently takes part in the grand occasions of major-country diplomacy with Chinese characteristics. Through countless diplomatic details, China's weight on the international stage and the global significance of its ideas and proposals shine through. Wherever Hongqi cars go, they present a more confident, open, responsible and enterprising China.
+The G20 summit in Miami has concluded, yet the major-country demeanor displayed by Chinese diplomacy continues to capture global attention. Recently, a video clip of a Hongqi limousine arriving at the summit venue has gone viral on overseas social media. The footage shows the Hongqi vehicle slowly approaching an honor guard standing by the driveway before coming to a smooth, precise stop right in front of him. Some netizens marveled that the front bumper stopped "just one centimeter" from the guard, demonstrating the car's precise handling capabilities. Others saw it as a showcase of China's automotive industry and independent manufacturing capabilities. For many, the image of the solemn and majestic Hongqi car parked in the center of the red carpet has become a symbol of China standing at the center of the world stage.
+At the Hongqi Culture Exhibition Hall of FAW Group in Changchun, Northeast China's Jilin Province, the sheet-metal tools used to build the earliest Hongqi vehicles are still on display. In 1958, working with a very weak industrial base, FAW workers relied on sheer determination to hand-hammer the body panels of New China's first luxury sedan. Two years later, the Hongqi debuted at the Leipzig International Fair in Germany, where foreign automotive experts hailed it as "China's Rolls-Royce."
+During the 1960s and 1970s, "meeting Chairman Mao, staying at the Diaoyutai State Guesthouse, and riding in a Hongqi" became a bucket-list trio for many visiting foreign dignitaries. Ahead of Richard Nixon's historic visit to China, the US side initially planned to ship over its own presidential vehicle, but then Chinese Premier Zhou Enlai had full confidence in Hongqi - and the Chinese sedan fulfilled its reception duties flawlessly. The Hongqi cars of that era embodied a nation that had endured many hardships - its cherishing of national dignity and its longing for modernization. The Chinese people were determined to welcome guests from around the world with a car built with their own hands.
+Today, Hongqi still bears the same name, yet the scenery outside its windows has transformed beyond recognition. Once, it navigated the streets of Beijing, witnessing New China's arduous journey to break through external blockades and open up diplomatic frontiers. Now, from Africa to Europe, from Bali to Miami, the Hongqi limousine frequently takes part in the grand occasions of major-country diplomacy with Chinese characteristics.
+During the G20 Miami Summit, when President Xi Jinping arrived at Mar-a-Lago for the welcome dinner, President Donald Trump and First Lady Melania Trump warmly greeted him at the drop-off point. Later, when the Chinese and US heads of state had a bilateral dinner at the Doral resort, Trump again waited outside the banquet hall to personally greet the Chinese leader. Through countless diplomatic details like these, China's weight on the international stage and the global significance of its ideas and proposals shine through naturally.
+During the APEC meeting in Shenzhen, nearly 700 Hongqi vehicles were designated as official vehicles serving delegations from participating economies. As Hongqi cars have made their way from China onto the international stage, what has remained unchanged is the spirit of independence and the composure and confidence that characterize China's diplomacy. What has changed is China's strength behind these vehicles.
+The birth of Hongqi marked a historic breakthrough in the development of China's homegrown automobile industry. Today, China has become the world's largest automobile producer and exporter, making continuous breakthroughs across the entire industrial chain, from new-energy vehicles (NEVs) and intelligent connected vehicles to power batteries and automotive software. In the first 11 months of this year, China's automobile exports exceeded 10 million units.
+Drawing on its comprehensive industrial system, China is now capable of supplying global markets with a steady stream of high-quality industrial products at a great price. From high-speed trains and large passenger aircraft to NEVs and humanoid robots, a growing number of products embodying ingenuity and creativity are reshaping the world's perception of China. The national confidence of the Chinese people today is deeply rooted in these tangible achievements.
+There is a deeper context behind the world's growing attention to China. Today, geopolitical conflicts persist and trade protectionism is on the rise. From commodity prices to international capital flows, many of the key factors shaping the global economy are fraught with uncertainty. In such a world, the very presence of a country with strong manufacturing capabilities, a super-large market, stable development prospects and a firm commitment to openness and cooperation carries particular significance.
+In Miami, noting that China is committed to realizing the great rejuvenation of the Chinese nation, and that other G20 members also have their own development blueprints, President Xi said these can be aligned and are compatible with each other, enabling all to succeed together through mutually beneficial cooperation.
+Such a broad vision of a major country that closely links its own development with that of the world is particularly worth cherishing. The more China develops and grows stronger, the more capable it will be of contributing to world peace and prosperity. This is a key to understanding China's diplomacy.
+Hongqi vehicles have borne witness to the unremitting efforts of hundreds of millions of Chinese people, as well as China's enduring commitment to independence and to the path of peaceful development. They also embody China's ambition to drive development through scientific and technological innovation and industrial upgrading, and to benefit the world through openness and cooperation.
+China has become an important defender of global peace and stability, a major contributor to world economic growth and an important driving force for reform of global governance. Wherever Hongqi vehicles go, they present to the world a China that is more confident, open, responsible and enterprising. We have every reason to be proud.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530622.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530668.html</guid>
+    </item>
+    <item>
+      <title>Hainan FTP sees strong trade growth one year after island-wide customs operations</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530658.html</link>
+      <description>Published: 2026-12-18
+
+Hainan FTP sees strong trade growth one year after island-wide customs operations
+This photo shows a corner of an itinerant exhibition marking the first anniversary of the launch of island-wide special customs operations at Hainan Free Trade Port (FTP), in Haikou, south China's Hainan Province, Dec. 15, 2026. The itinerant exhibition opened here on Tuesday. A total of 11 legs have been planned for the exhibition across the island province. (Xinhua/Pu Xiaoxu)
+HAIKOU, Dec. 17 (Xinhua) -- China's Hainan Free Trade Port (FTP) has recorded strong growth in both goods and services trade one year after the launch of island-wide special customs operations, as preferential policies such as zero tariffs deliver tangible benefits and further advance high-standard opening-up.
+Hainan's foreign trade in goods reached 343.5 billion yuan (about 51.2 billion U.S. dollars) in the first 11 months of this year, up 40.5 percent year on year, while foreign trade in services rose 12.8 percent to 70.22 billion yuan, according to a press conference held in Haikou, the provincial capital, on Thursday.
+China launched island-wide special customs operations in the Hainan FTP, the world's largest free trade port by area, on Dec. 18 last year, allowing freer entry of overseas goods, expanding zero-tariff coverage and introducing more business-friendly measures.
+The move is widely seen as a landmark in China's efforts to promote free trade and expand high-standard opening-up amid rising protectionism worldwide.
+The benefits of the zero-tariff policy have continued to expand. By November, 127 enterprises had benefited from the policy in the first year of island-wide special customs operations, importing goods worth 5 billion yuan and enjoying tariff exemptions of about 860 million yuan.
+The FTP has also made cross-border travel and financial transactions more convenient. From the launch of the special customs operations through Nov. 30, the port recorded over 2.72 million inbound and outbound passenger trips, up 19.8 percent year on year. Visa-free arrivals reached 735,000, up 32.9 percent.
+Over the first year of island-wide special customs operations, Hainan's cross-border receipts and payments exceeded 120 billion U.S. dollars, up more than 20 percent year on year, according to the Hainan Provincial Branch of the People's Bank of China.
+International businesses are also stepping up their presence in Hainan. By Nov. 30, the number of newly established enterprises and foreign-invested enterprises had increased 46.4 percent and 22.3 percent, respectively, year on year. Twenty-two foreign companies from Fortune Global 500 have settled on the island.
+Wang Bin, director of the Publicity Department of the Communist Party of China Hainan Provincial Committee, said the province would continue working toward its strategic goal of making the Hainan FTP a major gateway for China's opening-up in the new era, contributing to the country's broader efforts to foster new development dynamic through higher-standard opening up.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530658.html</guid>
+    </item>
+    <item>
+      <title>"China's country music" finds new audiences with renewed glamour</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530698.html</link>
+      <description>Published: 2026-12-18
+
+"China's country music" finds new audiences with renewed glamour
+* Inscribed on the national intangible cultural heritage list in 2006, Huangmei Opera grew out of folk ballads sung by locals along the middle and lower reaches of the Yangtze River, and took shape in Anqing after their fusion with local vocal traditions.
+* In recent years, as China has placed greater emphasis on safeguarding and revitalizing its cultural heritage, a raft of supportive policies have been launched to breathe new life into Huangmei Opera.
+* New momentum at home is also fueling Huangmei Opera's global journey. In recent times, Anhui Zaifen Huangmei Xiqu Art Theatre has taken performances to countries including France, the United States and Germany.
+HEFEI, Dec. 17 (Xinhua) -- Xie Huihui puts on flowing water sleeves and traditional hair ornaments, but she is not stepping onto a conventional theatre stage. Instead, the young Huangmei Opera performer starts singing before a camera, with her mellow melodies streaming live to thousands of online viewers across the country.
+"It was tough at the start," Xie recalled of her very first livestream six years ago. She was so nervous and flustered that she could barely speak smoothly. "After a 90-minute stream, I gained only six followers."
+Xie is with the Huaining Huangmei Opera troupe in the city of Anqing, east China's Anhui Province. During the past few years, this 70-year-old troupe has been expanding its presence from the traditional stage into the digital world. The troupe runs 12 livestreams a month, and its Douyin account boasts more than 1.45 million followers, with cumulative views topping 200 million.
+Artists perform Huangmei Opera via livestream in Huaining County of Anqing City, east China's Anhui Province, Dec. 11, 2026. (Xinhua/Zhou Mu)
+This new mode of communication has drawn younger audiences to the time-honored art form. "Some young people assume Huangmei Opera is for the older generation. But after hearing our singing in the livestreams, many become fascinated and even ask where they can take lessons," she said.
+This online surge is just one example of how Huangmei Opera, one of China's major traditional operas, or xiqu, keeps its heritage alive.
+Inscribed on the national intangible cultural heritage list in 2006, Huangmei Opera grew out of folk ballads sung by locals along the middle and lower reaches of the Yangtze River, and took shape in Anqing after their fusion with local vocal traditions. It is often called "China's country music," featuring bright, lyrical melodies and compelling storytelling rooted in everyday life.
+Just like many other traditional xiqu, Huangmei Opera once struggled with dwindling audiences, financial strain and the loss of performers, as drastic social changes have given rise to a wealth of modern entertainment options that have drawn audiences away from opera.
+In recent years, as China has placed greater emphasis on safeguarding and revitalizing its cultural heritage, a raft of supportive policies have been launched to breathe new life into this art.
+In 2022, Anqing, the heartland of Huangmei Opera, enacted the country's first local legislation dedicated to its protection, backed by special funds and coordinated institutional mechanisms. Earlier this year, China rolled out a three-year action plan, stipulating measures to support opera troupes, build up talent pools, and strengthen preservation, inheritance and popularization.
+Artists perform Huangmei Opera at the Anhui Zaifen Huangmei Xiqu Art Theatre in Anqing City, east China's Anhui Province, Dec. 10, 2026. (Xinhua/Zhou Mu)
+This policy support has been joined by a surge of youthful cultural enthusiasm. A growing number of young people are rediscovering the charm of traditional aesthetics, with opera costumes, stage makeup and operatic vocal styles gaining popularity.
+Against this backdrop, young artists are pushing creative boundaries. Wang Chenchen, a 25-year-old performer with Anhui Zaifen Huangmei Xiqu Art Theatre in Anqing, stands among these trailblazers.
+While respecting the classics, she experiments with cross-genre fusions, blending Huangmei Opera with folk tunes, pop music, rap and other art forms. She has also accompanied her singing on acoustic guitar and created pop songs infused with operatic flair, injecting fresh musical elements into traditional vocal lines.
+"Huangmei Opera is natural, approachable and highly adaptable. It can blend with many other art forms and take on varied expressions," she said, adding that all experimentation must preserve the art's down-to-earth nature and capacity to convey goodness, beauty and sincere human emotion.
+New technology opens still more doors. Earlier this year, China's first AIGC Huangmei Opera micro-drama "Picking Pigweed" was released. Produced by Anhui Broadcasting Corporation, it leverages AIGC digital humans, motion capture and AI rendering to reimagine the classic for digital-native audiences.
+On Wednesday, the Xinhua Institute, a national high-level think tank affiliated with Xinhua News Agency, released a think tank report about the inheritance and development of Huangmei Opera, framing the opera as a "distinctive model for the living inheritance of traditional xiqu."
+Chinese Huangmei Opera artist Han Zaifen applies makeup before going on stage at Queen's Hall in Edinburgh, Britain, Aug. 12, 2026. (Xinhua/Zhao Jiasong)
+New momentum at home is also fueling Huangmei Opera's global journey. In recent times, Anhui Zaifen Huangmei Xiqu Art Theatre has taken performances to countries including France, the United States and Germany.
+This August, the troupe staged "The Lady Consort Prince" at the Edinburgh Festival Fringe. This tale of a young woman, who disguises herself as a man and sits for the imperial examination in an effort to save the man she loves, resonated with international audiences.
+Monika Owczarek, a Polish resident of Edinburgh, said the story reminded her of Hua Mulan: "Both women disguise themselves as men and emerge as strong female protagonists who refuse to accept the limits placed on them."
+Huangmei Opera's overseas outreach is not new. As early as the 1950s and 1960s, some Huangmei Opera films such as "The Butterfly Lovers" won popularity across Southeast Asia.
+Jiang Yuanyuan, with Anhui Zaifen Huangmei Xiqu Art Theatre, who has engaged in overseas promotion for years, noted that early overseas shows drew mostly local Chinese communities. Today, non‑Chinese audiences make up the majority at some performances overseas.
+Cross-cultural engagement has, notably, evolved from one-way performances to shared creation. German scholar Thomas Wilkinson, an opera lover, encountered Huangmei Opera in a documentary more than a decade ago. He traveled to Anqing in 2024 and has since collaborated with local artists to craft an English-language Huangmei Opera script, striving to adapt the xiqu rhythm for English lyrics.
+A German guest (R) experiences Huangmei Opera performance at the Anhui Zaifen Huangmei Xiqu Art Theatre in Anqing City, east China's Anhui Province, Dec. 17, 2025. (Xinhua)
+"An English-language Huangmei Opera would make this art form more accessible outside China to all the different audiences who respond to English lyrics," he said.
+"If Huangmei Opera were an Eastern woman, she would be lively and quick-witted, pure and down-to-earth," said Han Zaifen, head of Anhui Zaifen Huangmei Xiqu Art Theatre and a two-time winner of the Plum Blossom Award, the highest award for Chinese theatrical art.
+"Its melodies spring from folk roots, capturing the love and joy found in ordinary people's lives," she said. "And love and joy can cross borders and transcend time."
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530698.html</guid>
+    </item>
+    <item>
+      <title>About 120 units of new temporary shelters established in earthquake hit village of Huining County</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530707.html</link>
+      <description>Published: 2026-12-18
+
+About 120 units of new temporary shelters established in earthquake hit village of Huining County
+An aerial drone photo taken on Dec. 17, 2026 shows temporary shelters in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province. (Xinhua/Zhang Zhimin)
+HUINING, Dec. 17 (Xinhua) -- About 120 units of temporary shelters have been established in Liujiacha Village of Huining County after a 5.8-magnitude earthquake jolted here on Monday.
+A villager makes tea at a temporary shelter in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province, Dec. 17, 2026. (Xinhua/Zhang Rui)
+A villager has a video chat with her son at a temporary shelter in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province, Dec. 17, 2026. (Xinhua/Zhang Rui)
+Staff members work outside temporary shelters in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province, Dec. 17, 2026. (Xinhua/Zhang Rui)
+A staff member constructs temporary shelters in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province, Dec. 17, 2026. (Xinhua/Zhang Rui)
+An aerial drone photo taken on Dec. 17, 2026 shows temporary shelters in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province. (Xinhua/Zhang Zhimin)
+An aerial drone photo taken on Dec. 17, 2026 shows staff members constructing temporary shelters in Liujiacha Village of Laojunpo Town in Huining County, northwest China's Gansu Province. (Xinhua/Zhang Zhimin)
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530707.html</guid>
+    </item>
+    <item>
+      <title>Twin giant pandas leave France for China, new pair expected in 2027</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530677.html</link>
+      <description>Published: 2026-12-18
+
+Twin giant pandas leave France for China, new pair expected in 2027
+Giant panda Huanlili is seen at Paris Charles de Gaulle Airport in France, Dec. 17, 2026. France-born female giant panda twins Huanlili and Yuandudu embarked on their journey back to China on Thursday. (Xinhua/Wu Huiwo)
+A new pair of giant pandas, Zi Yu and Xing Yun, will arrive at Beauval in January 2027 as part of the cooperation set to continue for another 10 years.
+PARIS, Dec. 17 (Xinhua) -- Giant panda twins Huan Lili and Yuan Dudu left Paris Charles de Gaulle Airport on Thursday for Chengdu, southwest China, after spending more than five years at Beauval Zoo in central France.
+Born at Beauval on Aug. 2, 2021, Huan Lili and Yuan Dudu are the first giant panda twins born and raised in France. Many visitors attended a farewell event at the zoo on Saturday.
+At a farewell ceremony at the airport, Beauval Zoo Director Rodolphe Delord said French animal keepers and Chinese veterinarians would accompany the two pandas on the flight to Chengdu, which would take about 10 hours.
+"Our shared priority is to ensure the safety and well-being of these animals throughout the journey," he said, noting that the departure was a particularly emotional moment for the zoo staff who had watched the twins grow up.
+He commended China's decades-long efforts to protect giant pandas and said he hopes that the twins will one day become mothers themselves.
+A transport crate carrying giant panda Yuandudu is about to be loaded onto a plane at Paris Charles de Gaulle Airport in France, Dec. 17, 2026. France-born female giant panda twins Huanlili and Yuandudu embarked on their journey back to China on Thursday. (Xinhua/Wu Huiwo)
+Chen Li, minister at the Chinese Embassy in France, said messages and photos posted on social media showed how attached the French public had become to the twins. He described the cooperation on giant panda conservation as "a vivid illustration of the friendship between China and France."
+"China stands ready to work hand in hand with France to turn their shared love of pandas into an even warmer bond between the two peoples and further consolidate bilateral friendship and cooperation," Chen added.
+France and China signed a letter of intent to continue panda conservation cooperation during French President Emmanuel Macron's state visit to China in December 2025.
+Three panda cubs have been born at Beauval since Huan Huan and Yuan Zi arrived in France in 2012: Yuan Meng in 2017 and the twins in 2021.
+Twin panda cubs Huan Lili and Yuan Dudu are seen during their Chinese name unveiling ceremony at Beauval Zoo in Saint-Aignan, France, Nov. 18, 2021. (Xinhua/Gao Jing)
+According to Delord, a new pair of giant pandas, Zi Yu and Xing Yun, will arrive at Beauval in January 2027 as part of the cooperation set to continue for another 10 years.
+Beauval plans to hold events in 2027 to highlight pandaconservation, research andeffortsto reintroduce the animals into the wild.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530677.html</guid>
     </item>
     <item>
       <title>Clued-in | Who does the U.S. ban on Chinese cars really protect?</title>
@@ -85,104 +193,6 @@ The move came ahead of the first anniversary of the launch of island-wide specia
 		
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530633.html</guid>
-    </item>
-    <item>
-      <title>China, U.S. to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530631.html</link>
-      <description>Published: 2026-12-17
-
-Home&gt;&gt;
-		
-China, U.S. to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations
- (Xinhua) 16:41, December 17, 2026
-BEIJING, Dec. 17 (Xinhua) -- The economic and trade teams of China and the United States will work to further extend the implementation of joint arrangements reached during the economic and trade consultations in Kuala Lumpur, so as to provide stable expectations and a sound environment for enterprises of both countries, the Chinese commerce ministry announced Thursday.
-(Web editor: Xue Yanyan, Liang Jun)
-		About People's Daily Online |  Join Us | Contact Us
-		
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530631.html</guid>
-    </item>
-    <item>
-      <title>Snow scenery of Zhongnan Mountains Nanwutai scenic area in Xi'an, China's Shaanxi</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530629.html</link>
-      <description>Published: 2026-12-17
-
-Snow scenery of Zhongnan Mountains Nanwutai scenic area in Xi'an, China's Shaanxi
-An aerial drone photo taken on Dec. 16, 2026 shows the snow scenery of Zhongnan Mountains Nanwutai scenic area in Chang'an District of Xi'an, northwest China's Shaanxi Province. Known in ancient times as Taiyi Mountains, Nanwutai in the Zhongshan Mountains of the Qinling range reaches an altitude of 1,688 meters. (Xinhua/Shao Rui)
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530629.html</guid>
-    </item>
-    <item>
-      <title>China responds to global uncertainties with its stable development</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530435.html</link>
-      <description>Published: 2026-12-17
-
-China responds to global uncertainties with its stable development
-China's annual Central Economic Work Conference was recently held in Beijing. Chinese President Xi Jinping, also general secretary of the Communist Party of China (CPC) Central Committee, delivered an important speech, reviewing economic work in 2026, analyzing the current economic situation, and laying out priorities for 2027.
-At present, changes unseen in a century are accelerating across the world, major-country relations are shaping the international landscape, and shifts in the global environment are deeply affecting domestic development.
-Photo shows a busy scene at the international container terminal at Yantai Port in Yantai, east China's Shandong province. (Photo/Tang Ke)
-Despite a constantly changing external environment and weakening momentum for global growth, China's economy has continued to grow steadily, increasingly driven by new growth drivers and an improved economic structure. This fact sends a clear message of China's firm resolve to respond to global uncertainties with its stable development.
-The certainty of China's economic development is a scarce source of strength that the world needs.
-According to the World Investment Report 2026 released by the United Nations Conference on Trade and Development (UNCTAD), geopolitical tensions, trade policy uncertainty, high financing costs and economic fragmentation are intertwined, creating multiple risks that continue to weigh on the global economic recovery.
-In such turbulent times, the international community's desire for steady growth and stable expectations has grown even stronger.
-Backed by its vast market potential, complete industrial system, rich talent pool, and well-developed infrastructure, China has shown strong resilience under pressure and played an important role in keeping global industrial and supply chains stable.
-In the first three quarters of this year, China's economy grew by between 4.5 and 5 percent. China's economy generated an additional 5.7 trillion yuan (about $851 billion) in economic output, the largest increase for the same period in five years and ranking among the fastest-growing major economies.
-Several foreign media outlets have noted that against a backdrop of frequent policy shifts in major economies, China's steady economic growth and consistent policies stand out even more clearly, injecting much-needed confidence into the world economy in a turbulent era.
-New growth drivers are gaining strong momentum, providing solid support for high-quality development. China is developing new quality productive forces suited to local conditions to drive economic transformation, and their leading role is becoming increasingly clear.
-Photo shows an intelligent assembly line for new energy excavators at Xuzhou Construction Machinery Group (XCMG) in Xuzhou, east China's Jiangsu province. (Photo/Kuai Chuang)
-In the first three quarters of this year, new growth drivers, such as high-end manufacturing, the digital and intelligent economy, and modern services, accounted for more than 40 percent of China's economic growth.
-In Jingdezhen, east China's Jiangxi province, 3D printing has helped push the ceramic industry's output past 100 billion yuan. In Shaoxing, east China's Zhejiang province, digital and smart equipment has enabled textile manufacturers to sharply shorten production cycles.
-In northwest China's Ningxia Hui autonomous region, a solar power project built in a former coal mining subsidence area now generates more than 10 billion kilowatt-hours of electricity annually.
-By tailoring development paths to local realities, regions across the country are turning innovation potential into growth drivers, accelerating the formation of a modern industrial system that is smarter, greener, and more integrated.
-In its China Economic Outlook, BBVA Research, the research services arm of BBVA, a major bank in Spain, noted that China has performed strongly in fields related to AI and high-end manufacturing, providing solid support for industrial and foreign trade growth.
-China continues to deepen high-standard opening-up, steadily unlocking the appeal of its vast domestic market. In the first 10 months of this year, more than 6,900 foreign-funded enterprises made additional investments in China.
-German engineering and technology company Bosch opened its largest global heating, ventilation, and air-conditioning (HVAC) research and development center in China.
-Photo shows a photovoltaic power station built on the site of an abandoned iron mine in Pingyuan county, Meizhou, south China's Guangdong province. (Photo/Feng Xiquan)
-South Korea's tech giant Samsung Electronics launched its first overseas advanced manufacturing technology research institute in China, and German cleaning company Karcher put the third-phase expansion of its Chinese plant into operation.
-These facts demonstrate foreign companies' firm commitment to deepening their presence in the Chinese market.
-In the first 11 months of this year, China's total imports and exports volume grew by 20.8 percent year on year, with growth recorded in trade with nearly 130 countries and regions. Growth of imports far outpaced that of exports, proving China's strength both as the "world's factory" with resilient supply chains and as a "global market" full of opportunities.
-According to a report by the UNCTAD, China has remained a major destination and source for global investment, ranking among the world's top recipients of foreign investment and offering stable market expectations for multinational investors.
-Despite a few countries pushing for decoupling and severing supply chains, a growing number of foreign businesses are showing through concrete action that China's development is an opportunity for the world.
-Building on a strong start to the 15th Five-Year Plan (2026-2030), China's economy is moving steadily toward high-quality development, backed by a stable foundation, strong resilience, and lasting momentum.
-The systematic arrangements made at the conference to stabilize employment, businesses, markets, and expectations send a clear signal of policy consistency and stability.
-China will continue to offset external uncertainties through its own steady growth. At the same time, it will join hands with other countries to deepen practical cooperation and address risks and challenges, working toward an open world economy and a future of shared prosperity.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530435.html</guid>
-    </item>
-    <item>
-      <title>China strives to advance economic transformation and development</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530510.html</link>
-      <description>Published: 2026-12-17
-
-China strives to advance economic transformation and development
-Economic transformation and development underpin Chinese modernization and determine the true caliber of high-quality growth.
-China's annual Central Economic Work Conference conducted an in-depth analysis of several major issues to be addressed in next year's economic work, one of which is promoting economic transformation and development.
-Robots tighten bolts on an intelligent assembly line for new energy excavators at Xuzhou Construction Machinery Group (XCMG) in Xuzhou, east China's Jiangsu province, Dec. 7, 2026. (Photo/Kuai Chuang)
-Since the dawn of this new era, China's economy has entered a period of profound transformation, with high-quality development emerging as its defining theme.
-Through continued efforts to deepen supply-side structural reform and vigorously implement the innovation-driven development strategy, China has steadily improved the quality and efficiency of economic development, bringing about profound shifts in development models, economic structure, and growth drivers.
-In today's China, traditional industries are upgrading and transforming, with tens of thousands of smart factories across the country. The "new trio," namely electric vehicles, lithium batteries and photovoltaic products, has achieved leapfrog growth and leads the world.
-Quantum information, integrated circuits, nuclear fusion and other technologies are advancing rapidly, while multiple large AI models have achieved fresh breakthroughs in performance.
-In the first three quarters of this year, new growth drivers, represented by high-end manufacturing, the digital and intelligent economy, and modern services, accounted for more than 40 percent of China's economic growth.
-As traditional industries upgrade, emerging industries stay ahead, and future industries break new ground, China's economy is gaining new growth drivers while its structure continues to optimize, showing strong resilience and vitality.
-At the same time, policymakers acknowledge that economic transformation is a gradual process, not an overnight achievement. The meeting made a major assessment: "China's economy is at a critical stage of transformation and development."
-A 5G-powered intelligent robot and maintenance personnel conduct a special inspection of power supply equipment at a substation in Chuzhou, east China's Anhui province, Dec. 10, 2026. (Photo/Song Weixing)
-Today, global changes unseen in a century are accelerating, competition in key technologies is intensifying, resource and environmental constraints are tightening, the cost advantages of traditional production factors are gradually diminishing, and the traditional ways of combining factors of production are no longer sustainable.
-With its total output exceeding 140 trillion yuan (about $20.94 trillion), the Chinese economy needs stronger driving forces to move forward.
-Meanwhile, a new round of scientific and technological revolution and industrial transformation is advancing at an accelerated pace, making scientific and technological strength and innovation capacity increasingly central to a nation's core competitiveness.
-Opening up new fields and arenas of development and forging new growth drivers and advantages through scientific and technological innovation is an urgent imperative for high-quality development.
-If China fails to move beyond traditional models of economic growth and paths of productivity development, its room for development will continue to narrow. Failing to ride the momentum of the new round of scientific and technological revolution and industrial transformation risks letting a historic opportunity slip away.
-Industrial transformation and upgrading is an inevitable trend, and the process essentially involves the replacement of the old with the new. In this process, the development of some businesses and regions will inevitably diverge. Shifting growth drivers involves pain, but stalling and taking a wait-and-see approach comes at a higher price.
-Guided by the new development philosophy, China must seize the new opportunities arising from transformation and development, and foster new quality productive forces suited to local conditions.
-Only by coordinating the upgrading of traditional industries, the growth of emerging industries, and forward-looking planning for future industries to speed up the building of a modern industrial system can the economy be steered toward sustained, innovation-driven, high-quality, and sound development.
-A 70-megawatt fishery-solar hybrid photovoltaic power station sits amid lakes, mountains, and islands, forming a picturesque ecological scene in Hengxi village, Fenyi county, Xinyu city, east China's Jiangxi province, Dec. 1, 2026. (Photo/Zhao Chunliang)
-The key to advancing economic transformation and development lies in fostering the deep integration of scientific and technological innovation and industrial innovation. This is essential for spearheading the development of new quality productive forces through high-level sci-tech self-reliance and strength.
-In recent years, China's modern industrial system has served as a strategic anchor enabling the economy to brave headwinds while maintaining strong resilience and vitality. This has been made possible precisely because sci-tech innovation has empowered industrial innovation, achieving a seamless connection between the innovation chain and industrial chain.
-In Shenzhen, south China's Guangdong province, the robotics industry is racing ahead.
-Shenzhen has built a "golden triangle" integrating industry, academia and research to foster innovation, and established a "one-hour industrial circle" to facilitate the efficient operation of industrial sci-tech innovation clusters. The city has created a city-wide testing ground where R&amp;D and application reinforce each other. In 2025, the total output value of Shenzhen's robotics industry rose 20.56 percent year on year.
-On the new journey ahead, China will prioritize both sci-tech innovation supply and the driving role of industrial demand.
-By empowering industrial innovation with high-quality sci-tech supply, guiding sci-tech innovation with demand from high-end, green, and intelligent industries, and unblocking the channels that accelerate the translation of science and technology into productive forces, China will continuously inject fresh momentum into economic transformation and development and open up new space for development.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530510.html</guid>
     </item>
     <item>
       <title>Orbital experiments advance China's space ecosystem research</title>

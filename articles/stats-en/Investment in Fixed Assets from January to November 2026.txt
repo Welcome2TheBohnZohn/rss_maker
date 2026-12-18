@@ -1,0 +1,104 @@
+TITLE:
+Investment in Fixed Assets from January to November 2026
+
+PUBLISHED:
+2026-12-16 10:00:00
+
+SOURCE:
+National Bureau Statistics English
+
+CATEGORY:
+Economic
+
+URL:
+https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966112.html
+
+ARTICLE TEXT:
+Investment in Fixed Assets from January to November 2026
+From January to November 2026, the national investment in fixed assets (excluding rural households) was 39,510.7 billion yuan, a year-on-year decrease of 8.9% (calculated on a comparable basis; see Annotation 7 for details). Specifically, the investment in intellectual property products increased by 9.4% year on year.
+By industry, the investment in the primary industry was 757.5 billion yuan, a year-on-year decrease of 7.8%; the investment in the secondary industry was 15,520.3 billion yuan, down 4.4%; and the investment in the tertiary industry was 23,232.9 billion yuan, down 11.7%.
+The industrial investment decreased by 4.3% year on year. Specifically, the investment in mining increased by 2.4%, the investment in manufacturing decreased by 3.7%, and the investment in production and supply of electricity, heat power, gas and water decreased by 8.5%.
+The investment in infrastructure (see Annotation 1 for details of statistical scope) decreased by 6.0% year on year. Specifically, the investment in information transmission increased by 32.0%, the investment in air transportation increased by 11.2%, and the investment in water transportation increased by 9.3%.
+By region, the investment in the eastern region decreased by 12.8% year on year, the investment in the central region decreased by 14.1%, the investment in the western region decreased by 9.5%, and the investment in the northeastern region decreased by 25.2%.
+By statistical category of registration, the investment in fixed assets of domestic-invested enterprises decreased by 8.7% year on year, the investment in fixed assets of enterprises funded by investors from Hong Kong, Macao, and Taiwan decreased by 9.9%, and the investment in fixed assets of foreign-invested enterprises decreased by 5.7%.
+From January to November2026, non-governmental investment in fixed assets decreased by 12.1% year on year. On a month-on-month basis, the investment in fixed assets (excluding rural households) decreased by 0.57% in November.
+Investment in Fixed Assets (Excluding Rural Households) from January to November 2026
+| Indicator | Growth Rate Y/Y (%) | 
+| Investment in Fixed Assets (Excluding Rural Households) | -8.9 | 
+| Of which: State-holding | -4.9 | 
+| Of which: Non-governmental investment | -12.1 | 
+| By component |  | 
+| Construction and installation | -11.9 | 
+| Purchase of equipment and instruments | 8.5 | 
+| Other expenses | -14.1 | 
+| By industry |  | 
+| Primary industry | -7.8 | 
+| Secondary industry | -4.4 | 
+| Tertiary industry | -11.7 | 
+| By sector |  | 
+| Agriculture, forestry, animal husbandry and fishery | -7.8 | 
+| Mining | 2.4 | 
+| Manufacturing | -3.7 | 
+| Of which: Processing of food from agricultural and sideline products | -5.6 | 
+| Manufacture of foods | -11.4 | 
+| Textile industry | 0.5 | 
+| Manufacture of raw chemical materials and chemical products | -9.8 | 
+| Manufacture of medicines | -9.4 | 
+| Smelting and pressing of non-ferrous metals | -6.5 | 
+| Manufacture of metal products | -11.6 | 
+| Manufacture of general-purpose machinery | -3.2 | 
+| Manufacture of special-purpose machinery | -9.5 | 
+| Manufacture of automobiles | -8.7 | 
+| Manufacture of railway, ship, aerospace and other transport equipment | 13.8 | 
+| Manufacture of electrical machinery and apparatus | -0.9 | 
+| Manufacture of computers, communication equipment and other electronic equipment | 10.3 | 
+| Production and supply of electricity, heat power, gas and water | -8.5 | 
+| Transport, storage and postal services | -0.6 | 
+| Of which: Road transportation | -12.3 | 
+| Water conservancy, environment and public facilities management | -16.1 | 
+| Of which: Water conservancy management | -17.5 | 
+| Management of public facilities | -16.0 | 
+| Education | -16.4 | 
+| Health and social services | -14.5 | 
+| Culture, sports and entertainment | -19.4 | 
+| By statistical category of registration |  | 
+| Of which: Domestic-invested enterprises | -8.7 | 
+| Enterprises funded by investors from Hong Kong, Macao, and Taiwan | -9.9 | 
+| Foreign-invested enterprises | -5.7 | 
+| Note: The growth rates in this table are not adjusted for price factors. |  | 
+Annotations:
+1. Notes on Indicators
+Investment in fixed assets (excluding rural households): It is a general term representing the monetary value of the workload completed in a certain period concerning the construction and acquisition of fixed assets, as well as the related expenses.
+Investment in infrastructure: According to the current statistical rules, investment in infrastructure includes investment in fixed assets in the following industries: production and supply of electricity and heat power, production and supply of gas, production and supply of water, railway transportation, road transportation, water transportation, air transportation, pipeline transport, multi-modal transportation and forwarding agency, loading, unloading and delivery, postal services, telecommunications, radio, TV and satellite transmission services, internet and related services, water conservancy management, ecological conservation and environmental governance, and management of public facilities. The growth rate of investment in infrastructure is calculated on a comparable basis.
+State-holding enterprises: Absolute state-holding where the proportion of the paid-in capital (equity) owned by contributors with a state-owned economic component in the total paid-in capital (equity) of the enterprise is greater than 50%.
+Relative state-holding where the proportion of paid-in capital (equity) owned by contributors with a state-owned economic component in the total paid-in capital (equity) of the enterprise is no greater than 50%, but is more than the proportion of contributors with any other economic component; or state-holding by agreement where the proportion of paid-in capital held by contributors with a state-owned economic component is no greater than that of contributors with other economic components, but the actual control of the enterprise is exercised by contributors with a state-owned economic component according to the agreement.
+For enterprises in which each of the two parties holds 50% and no absolute controlling party is specified, if one of the parties is a state-owned economic component, the enterprise shall be classified as state-holding.
+The investment projects of administrative and public institutions are classified as state-holding.
+Statistical category of registration: The classification is conducted in accordance with the Regulations on the Statistical Classification of Market Entities (Guotongzi [2023] No. 14), jointly issued by the National Bureau of Statistics of China and the State Administration for Market Regulation.
+2. Statistical Coverage
+Investment in fixed asset projects with a total planned investment of 5 million yuan or more, as well as investment in all real estate development projects.
+3. Survey Method
+Statistics on investment in fixed assets are collected through a comprehensive monthly survey (with reporting exempted for January).
+4. Definition of Eastern, Central, Western and Northeastern Regions
+The eastern region includes 10 provinces (municipalities), namely, Beijing, Tianjin, Hebei, Shanghai, Jiangsu, Zhejiang, Fujian, Shandong, Guangdong, and Hainan; the central region includes 6 provinces, namely, Shanxi, Anhui, Jiangxi, Henan, Hubei, and Hunan; the western region includes 12 provinces (municipalities and autonomous regions), namely, Inner Mongolia, Guangxi, Chongqing, Sichuan, Guizhou, Yunnan, Xizang, Shaanxi, Gansu, Qinghai, Ningxia, and Xinjiang; the northeastern region includes 3 provinces, namely, Liaoning, Jilin and Heilongjiang.
+5. Industrial Classification Standard
+The Industrial Classification for National Economic Activities (GB/T 4754-2017) was implemented.
+6. Revision of Month-on-Month Data
+According to the results of automatic correction based on the seasonal adjustment model, the month-on-month growth rates of investment in fixed assets (excluding rural households) since November 2025 have been revised. The revised results and month-on-month data for November 2026 are as follows:
+| Year | Month | Growth Rate M/M (%) | 
+| 2025 | November | -0.26 | 
+|  | December | -2.80 | 
+| 2026 | January | 0.75 | 
+|  | February | 0.05 | 
+|  | March | -1.27 | 
+|  | April | -2.73 | 
+|  | May | -1.25 | 
+|  | June | -0.50 | 
+|  | July | -1.71 | 
+|  | August | -1.10 | 
+|  | September | 0.04 | 
+|  | October | -3.22 | 
+|  | November | -0.57 | 
+7. Explanation of Year-on-Year Growth Rate
+In accordance with relevant provisions on the reform of investment statistical methods, statistical law enforcement inspections, and other matters, the data on investment in fixed assets for the same period of the previous year have been revised, and the growth rates of investment in fixed assets are calculated on a comparable basis.
+Due to cross‑regional investment, there are limitations to the comparability between regional investment growth rates and the national investment growth rate.

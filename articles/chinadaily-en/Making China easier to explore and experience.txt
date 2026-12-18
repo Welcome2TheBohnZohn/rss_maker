@@ -1,0 +1,56 @@
+TITLE:
+Making China easier to explore and experience
+
+PUBLISHED:
+2026-12-18
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/18/WS6b248211e4b03ebf851a2fca.html
+
+ARTICLE TEXT:
+Multilingual digital services, AI-powered travel recommendations and global payment networks are reshaping the visitor experience, while new mobile attractions are bringing fresh life to destinations.
+When Yu Yuelin arrived in the southern island province of Hainan in mid-December, she found bilingual mini programs on her WeChat ready to help her navigate the island, from finding local services to making travel arrangements.
+More than the convenience of the technology, it was the way it eased the uncertainty of visiting an unfamiliar place that impressed her, says Yu, international partnership manager with WeChat Mini Programs.
+"Travel is all about experience, and the first impression matters," she adds.
+For China's tourism industry, that first impression increasingly begins on a mobile phone. International visitors need to find reliable information, understand local services, book transport and accommodation, and pay for what they use. Yet many services designed for domestic consumers can still be difficult for overseas travelers to access, experts say.
+At the Culture and Tourism Innovations Debut during the China International Travel Mart in the provincial capital Haikou from Dec 12 to 14, companies and industry representatives presented a range of approaches to addressing these barriers.
+For WeChat Mini Programs, the task is to help visitors find, understand and use Chinese services without having to download a separate application for every destination or business, according to Yu.
+She says the platform was working to make official local services more visible in overseas search results and AI-generated recommendations. For example, a traveler searching for ticket information for Zhangjiajie, a popular destination in Hunan province known for its grand mountain landscapes, could find the destination's official mini program alongside international booking platforms.
+She adds that WeChat's translation functions could translate mini program interfaces and menus into 26 languages. More than 400,000 mini programs have recorded translation use this year, she notes. Businesses can also use managed glossaries to ensure that brand names, products and services are translated consistently.
+Payment is another point at which a seemingly small inconvenience can disrupt a trip. Ant International's Alipay+ is seeking to address that problem by allowing travelers to use mobile wallets they already rely on at home, rather than requiring them to download a new payment application after arriving in China.
+Zhang Yechi, head of Alipay+ travel marketing at Ant International, says the company's network has integrated with more than 90 mobile payment partners and covered more than 300 payment methods. Travelers using wallets such as Malaysia's Touch 'n Go and Thailand's True-Money can make payments in China through their familiar applications.
+The company is also seeking to make those wallets an entry point to a wider range of travel services. Through partner wallets, visitors can access AI-powered travel assistance in their own languages, receive personalized recommendations and book flights, hotels and attraction tickets, according to Zhang.
+"Once in China, they can use the network for services, including transport, ticket purchases, shopping and tax refunds," she says, adding that Alipay+ is also working with local governments and business partners to develop more than 1,000 inbound-friendly business districts and scenic areas across the country.
+"We are creating a welcoming, consumer-friendly environment where international visitors feel safe and confident," she adds.
+David Mann, chief economist for Asia Pacific at the Mastercard Economics Institute, says businesses should offer a range of payment options.
+His research also points to the role of technology in influencing not only how inbound travelers to China travel, but where they choose to go.
+AI is becoming an increasingly important tool in travel discovery, Mann says. Travelers who make greater use of AI tools tend to find less familiar destinations, including places that may not be prominent in conventional travel searches.
+"They go to the more interesting hidden-gem locations," he notes.
+Mastercard has observed similar patterns among travelers in Europe and Thailand, he says.
+"It is not just the old-fashioned pattern of one thing going viral on social media and everyone being pushed in that direction," Mann says. "It is very tailored to you because you're using AI."
+That could create opportunities for destinations beyond China's best-known tourism cities. While Beijing, Shanghai and Shenzhen continue to account for a large share of inbound spending, tier-two and tier-three cities have recorded some of the fastest growth, Mann says.
+China's inbound tourism market still has considerable room to expand, he adds.
+Mastercard's research shows that visitors from South Korea, Thailand and Malaysia account for relatively stronger retail spending, while travelers from the United States, the United Kingdom and Germany have a greater share of spending on hotels. Dining is particularly important for visitors from South Korea and Singapore, according to the research.
+For AI recommendations to translate into actual visits and spending, China Digital Culture Group is working on a multilingual high-quality dataset project for inbound tourism. The project received approval from the National Development and Reform Commission this year and is intended to address gaps in information about Chinese destinations and services.
+"We are not simply building a database, but digital infrastructure to serve inbound tourism," says Yige Miaozi, director of the group's general office.
+The project will bring together information on tourism, transport, accommodation, dining and shopping, while adding cultural annotations and knowledge links to help AI systems interpret Chinese cultural references more accurately, she says.
+Its two main components are the development of a multilingual dataset and cooperation with partners to create at least 20 practical applications. These are intended to cover different stages of a trip, from searching for information before departure to arriving in China, traveling between cities and spending locally, she says.
+"The value of data ultimately has to be realized through real-world application scenarios," she adds.
+Shanghai has been an early testing ground. Since September 2025, the group has worked with Shanghai's culture and tourism authorities to develop an inbound tourism service initiative. Tests at hotels, restaurants, attractions, transport hubs and cultural venues have covered multilingual searches, product displays, reservations, food ordering, payments and service verification.
+The group is now seeking cooperation with more cities, scenic areas and companies across the inbound tourism supply chain, with the aim of extending the data and service solutions.
+While digital services and data are helping visitors navigate China, tourism businesses are also looking at ways to make destinations more attractive through new experiences.
+Pop Mart, the Chinese designer-toy company, is trying to give visitors more reasons to explore, spend time and return to Chinese destinations by bringing elements of its immersive theme park experience to cities across the country through a mobile carnival.
+"The tourism market today does not lack good spaces. What it lacks is high-quality IP content that is youth-oriented, mobile, asset-light and highly shareable," says Zhang Xiaoyun, government-enterprise cooperation manager at Pop Mart International Group.
+After Pop Mart City Park, also known as Pop Land, opened in Beijing's Chaoyang Park in September 2023, the company received inquiries from fans, government officials and tourism partners in other cities about bringing the experience to their locations.
+The resulting city park and carnival combines themed installations and photo spots with interactive games, character appearances, food and exclusive merchandise. Its storyline follows Labubu on an adventure to different cities, allowing the company to adapt the experience to local settings.
+The first stop was Shanghai, where the event ran for two months this year at the Oriental Pearl Tower area in Pudong and Shanghai No 1 Department Store in Huangpu district. The two locations formed a citywide attraction, linking themed installations and activities with surrounding commercial districts.
+Pop Mart reported that the Shanghai event generated more than 2,000 related social media posts within a week and millions of online views. The company also reported sustained increases in foot traffic and consumer spending in nearby commercial areas and attractions.
+The next stop is scheduled to be Sanya, Hainan, with the event running from December to February. The event will adapt its adventure theme to the coastal setting and work with local tourism resources, including the city's duty-free shopping and island attractions.
+For Zhang, the idea is to take the appeal of a permanent theme park beyond its original location and make it accessible to more cities.
+"Instead of building a theme park, we asked ourselves whether we could take its most popular elements apart, load them onto vehicles and take them to different cities," she says.

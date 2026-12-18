@@ -1,0 +1,31 @@
+TITLE:
+Advanced tech driving healthcare for elderly
+
+PUBLISHED:
+2026-12-18
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/18/WS6b247cf2e4b03ebf851a2fb9.html
+
+ARTICLE TEXT:
+Advanced technologies, including artificial intelligence and wearable devices, are transforming how China's elderly access health information and services, helping to alleviate structural shortages in elderly healthcare as the country undergoes a demographic transition.
+A new report released by the China Research Center on Aging on Thursday highlights the potential of AI to improve elderly healthcare. It notes that older people face long-term, complex and dynamic health issues that require continuous monitoring and management, while AI can enhance elderly care through advanced data collection and analysis.
+The report said AI-driven "silver healthcare" has gradually moved from concept to practice, with products now available and applications being used in real-world scenarios. AI technology has significantly changed how older people access health information and consultation services, providing strong support for the country in proactively addressing population aging.
+According to an online survey conducted from August to October this year, 44.33 percent of respondents chose AI applications for preliminary consultations before visiting a hospital, while roughly 58 percent still preferred to seek hospital treatment when they felt unwell.
+The report cited Ant Afu, an AI-powered health consultation application developed by technology company Ant Group, as an example. The application had about 150 million users as of September this year, with daily visits reaching 20 million. About a quarter of its users are elderly people.
+According to the report, older people who are relatively younger, have higher levels of education or possess greater digital literacy are more likely to accept and prefer health information provided by AI.
+"Elderly people with lower levels of education face 'technical' barriers, such as not knowing how to download AI health applications or use them. Those with higher levels of education, however, are more concerned about the credibility of AI, such as whether it can provide accurate answers," the report said.
+The report also found that AI health applications have helped alleviate health-related anxiety and reduce hospital visits among older people. Those with higher levels of education are also better equipped to use these tools to manage their emotions and acquire health knowledge.
+Wang Xinguo, a 58-year-old resident of Hangzhou, Zhejiang province, is proficient in using AI tools and applications to address his back pain and seek advice on raising his granddaughter.
+"It's very convenient. AI can help analyze my medical test results and health checkup reports and provide quick suggestions," he said.
+However, the digital divide remains a challenge for disadvantaged elderly groups as AI becomes increasingly integrated into healthcare, the report said. It called for greater efforts by authorities to improve older people's digital literacy, including through regular training sessions and lectures on how to use AI applications.
+The report also recommended that authorities take proactive steps to establish a dedicated "silver healthcare" database, with strict safeguards for personal information. Such a database could enable AI applications to provide health warnings and recommendations based on accurate data while preventing privacy breaches.
+Cui Wei, an associate professor at the School of Government and Public Affairs of the Communication University of China, said at a conference in Beijing on Thursday that he hoped AI-powered health products and services would become more elder-friendly by better addressing the actual needs of older people.
+He also stressed the importance of narrowing the digital divide among the elderly and strengthening oversight of high-tech products through the establishment of relevant standards and regulations.
+chengsi@chinadaily.com.cn

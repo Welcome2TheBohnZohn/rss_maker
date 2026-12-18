@@ -1,0 +1,37 @@
+TITLE:
+Chinese AI video models roll out flurry of new releases; expert credit R&D, application strengths
+
+PUBLISHED:
+2026-12-18
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1218/c90000-20530770.html
+
+ARTICLE TEXT:
+Chinese AI video models roll out flurry of new releases; expert credit R&D, application strengths
+AI-generated image (People's Daily Online)
+Chinese artificial intelligence (AI) video models have rolled out a wave of new versions within a month — from ByteDance's Seedance 2.6 to Alibaba's HappyWan — aimed at professional film and advertising work and competing on length, speed and cost.
+Chinese experts said that the fast development stems from China's research and development (R&D) and application strengths, with the country already home to a complete chain from models to tools to content. Tech companies can also quickly master new capabilities and turn them into a new industry standard, they noted.
+ByteDance unveiled Seedance 2.6 on Wednesday, calling it a full upgrade from Seedance 2.5, with more expressive camera movement and acting, a more cinematic feel in lighting and texture, and better alignment with complex briefs and directorial intent.
+The new version beat Seedance 2.5 on all six dimensions in six internal Elo evaluations, making it the most broadly capable and best-balanced state-of-the-art model in the world today, said the company.
+Seedance 2.6 is available in two versions to match varying quality and efficiency needs: a flagship edition supporting 720P, 1080P and native 4K for higher-spec visuals and professional output, and a Flash edition supporting 720P and 1080P for lightweight, high-frequency everyday creation and fast iteration. The model API will be released soon.
+Ahead of ByteDance, four Chinese AI video model vendors released new models, with performance upgrades targeting professional film and advertising scenarios.
+On November 25, Sand.ai launched MAGI-2, a next-generation video-generation model supporting native 30-second 1080P video and audio generation, and it pledged to release the model weights as soon as possible.
+On December 8, Alibaba released HappyWan, its next-generation video-generation model, with upgrades across generation length, all-round reference, visual texture, multilingual adaptation and precise editing.
+According to Alibaba, the new model can turn out a 45-second video in one pass, versus a 30-second ceiling for previous models, and accept up to 70 inputs — 50 images, 10 videos and 10 audio clips.
+Kuaishou and AISphere released new video models back-to-back on Monday and Tuesday. Kuaishou's Kling opened a 4.5 preview to members, also touting 45-second generation, while AISphere launched PixVerse V7, highlighting speed and pushing clip length to 60 seconds.
+"This marks a concentrated cashing-in of the supply capability of Chinese AI generation models. The country already has a complete chain from models to tools to content, though a stable profit loop has yet to emerge," Tian Feng, former dean of SenseTime's Intelligence Industry Research Institute, told the Global Times on Thursday.
+Tian said that the pace of product iteration and upgrading has accelerated. For instance, Alibaba was first to hit 45 seconds on December 8. Kling matched it few days later, and AISphere opened a 60-second test mode later. "These tech companies can quickly catch up on the new capabilities, turning them into the new industry standard," Tian noted.
+Tian attributed the rapid iteration to China's advantages in R&D as well as application, which include efficient use of computing power, frequent real-world scenario training, and products that actually sell.
+ByteDance CEO Liang Rubo said that Seedance uses chips designed five years ago for search and recommendation, which require no high-bandwidth memory and cost $30 each.
+"If other Chinese tech firms can copy the approach, high-end chip restrictions will weigh less on video generation than on large-language models," Tian said.
+Besides, the micro-drama boom has also provided high-intensity real-world training, the expert said.
+In the first 10 months of this year, nearly 550,000 micro-dramas went online in China, more than 94 percent of them AI-made, or about 1,800 a day on average. "These clients have short turnaround times and lots of shots, so problems surface fast and products get fixed rapidly," Tian said.
+More importantly, Chinese video models have become production tools for the world. In the latest image-to-video leaderboard from third-party evaluator Artificial Analysis, Chinese AI companies hold four of the top five spots: Alibaba's HappyWan shot to No.1 globally with an Elo score of 11686, while PixVerse V7 ranked second.
+Copyright © 2026 People's Daily Online. All Rights Reserved.
