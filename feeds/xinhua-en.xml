@@ -7,207 +7,233 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:24:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:13:06 +0000</lastBuildDate>
     <item>
-      <title>China's Hubei experiences widespread snowfall</title>
-      <link>https://english.news.cn/20261215/6de581cda0de4d68a639a7a98b9c9e4b/c.html</link>
-      <description>Published: 2026-12-15
+      <title>How China's dialects find new voice in AI age</title>
+      <link>https://english.news.cn/20261218/95d06955d6e34ee9827cd6af9fa60145/c.html</link>
+      <description>Published: 2026-12-18
 
-A high-speed electrical multiple unit (EMU) train passes by the Yellow Crane Tower scenic spot in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Xinhua/Xiao Yijiu)
-Vehicles drive by the Yellow Crane Tower scenic spot in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Xinhua/Xiao Yijiu)
-Tourists pose for photos at Yellow Crane Tower park in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Xinhua/Xiao Yijiu)
-Children play in a snowball fight near Yellow Crane Tower in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Xinhua/Xiao Yijiu)
-People take selfies in the snow in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Xinhua/Xiao Yijiu)
-A train passes by the Yellow Crane Tower scenic spot in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Xinhua/Xiao Yijiu)
-A drone photo taken on Dec. 15, 2026 shows the snow scenery at the East Lake scenic area in Wuhan, central China's Hubei Province. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Photo by Zhao Jun/Xinhua)
-Tourists enjoy the snow scenery at the East Lake scenic area in Wuhan, central China's Hubei Province, Dec. 15, 2026. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Photo by Zhao Jun/Xinhua)
-A drone photo taken on Dec. 15, 2026 shows the snow scenery at the Yellow Crane Tower scenic spot in Wuhan, central China's Hubei Province. Hubei has experienced widespread snowfall from Monday night till Tuesday. (Photo by Zhao Jun/Xinhua)</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/6de581cda0de4d68a639a7a98b9c9e4b/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- Picture this: you're at a pub, surrounded by chatter, when a one-minute voice message from your grandma pops up on your phone. You tap the transcribe button, only to find the text makes little sense because the app can't recognize her dialect.
+For millions of people in China, this scene is all too common. The hassle is minor, the nuisance nagging. But there is a fix now.
+WeChat, one of China's most widely used messaging platforms, has recently introduced a feature that allows users to transcribe voice messages sent in local dialects, in response to the demand for better dialect recognition.
+The new feature supports 14 types of dialects, including Cantonese and Hakka, covering 171 cities and other localities across 24 provincial-level regions in China, according to a statement from WeChat.
+The statement noted that the service is still being refined and users are encouraged to provide feedback when they encounter errors in dialect recognition in everyday use.
+After trying out the feature, many users were quick to share their experiences online. "It can accurately transcribe what I say in Sichuan dialect," a user named "Ting Feng" commented, calling the feature "impressive" given the considerable variations in local speech across southwest China's Sichuan Province.
+Some noted that recognition fell short on certain dialects, and called for broader coverage of those spoken in their hometowns.
+The much-discussed feature reflects broader efforts to meet the needs of dialect speakers and preserve the diversity of dialects in China through technological advances.
+SERVING PRACTICAL NEEDS
+China is one of the world's most linguistically diverse countries, with more than 130 languages belonging to five major language families. Chinese is the country's most widely used language.
+Modern Chinese comprises Putonghua, or Mandarin, the standard spoken form of Chinese, and dialects that are generally classified into 10 major groups, each encompassing several subdialects and numerous local varieties.
+By 2025, Putonghua had reached 87.72 percent of the population nationwide. As Putonghua becomes more prevalent in public settings, some dialect speakers, particularly older adults, may find it difficult to navigate an increasingly digital world and access public services with ease.
+Against this backdrop, AI is opening up new possibilities for overcoming dialect barriers. "It makes no sense that AI can understand foreign languages such as English, French and Japanese while failing to understand the dialects spoken by people in our own country," said the WeChat product team in an earlier report.
+Developing AI's capability to understand dialects begins with data collection. In Wenzhou, east China's Zhejiang Province, a project to collect Wenzhou dialect data has been underway since March, aiming to build a digital archive of the dialect, which is known for its complexity but has a limited online presence.
+To date, 15,000 residents have taken part in recording speech samples, contributing over 6,400 hours of valid audio data to the database. The alignment rate between speech and text exceeded 97 percent, setting a new quality benchmark for large-scale dialect data collection in China, data from the project team showed.
+"The continuous accumulation of high-quality, annotated speech data has provided essential support for training AI speech models," said Jiang Shuzhen, the project's chief expert.
+The city has already seen growing use of AI in dialect-related services. In a recent case, local police managed to communicate with a 73-year-old dialect speaker and prevent the resident from falling victim to telecom fraud, with the help of an AI-powered tool that enables real-time translation between Putonghua and the Wenzhou dialect.
+The tool has been introduced at police service counters and other public service centers, with plans to extend its use to community services and tourism services, according to local authorities.
+UNLOCKING CULTURAL POTENTIAL
+The value of dialects, experts believe, transcends their role as a tool for communication. "Dialects are powerful expressions of cultural identity and vital carriers of cultural heritage," said Jiang.
+Earlier this year, "Dear You," a low-budget film shot entirely in the Chaoshan (Teochew) dialect of south China's Guangdong Province, won both critical acclaim and commercial success. Its rating on Douban, a Chinese review platform, rose to 9.3, the highest score for a Chinese film in the past decade, while its box office revenue exceeded 2 billion yuan (about 298 million U.S. dollars).
+Zhang Jingfen, a linguistics researcher at Peking University, observed that the use of dialect, rather than hindering the film's storytelling or limiting its appeal to wider audiences, has lent the story a stronger sense of authenticity, deepened its emotional resonance and offered viewers a more immersive experience of local culture.
+The film's success shows how cinema can bring out the cultural richness of dialects and give them new life. Technology is handing regional speech a louder microphone, keeping it alive and putting it in front of wider audiences.
+In August, an exhibition hall dedicated to preserving China's diverse language resources opened in Changsha, the capital of central China's Hunan Province. Through a range of digital exhibits, visitors can explore the country's linguistic diversity and experience the distinctive sounds of its many languages and dialects.
+At an interactive station, visitors can record themselves speaking in their own dialects, while AI transforms their voices into dynamic sound-wave visualizations in real time, making intangible sounds of speech visible.
+"Digital technologies are helping bring the findings of language preservation research out of databases and into public cultural spaces," said Chen Xuliang, deputy Party secretary of the Hunan Museum, which hosts the exhibition hall.
+Technology, however, is doing more than making dialects accessible to the public. It is also putting creative tools into people's hands, giving them a more active role in sharing and revitalizing their local language.
+A shining example is the growing popularity of AI-generated micro-dramas featuring regional dialects. By lowering barriers to video production, AI tools have made it easier for creators to develop content in the dialects they know best, bringing more regional voices into the digital spotlight.
+Some have even gone further. Li Chenhao, a Wenzhou native, developed an AI assistant in the Wenzhou dialect on his own, handling the process from building the underlying technical framework to designing the user interface.
+"I expect this product to bring family members closer and preserve the Wenzhou dialect as part of our local cultural heritage," he said.
+Looking ahead, Li sees cultural tourism as a promising area for his product. He hopes to see it integrated into tourist attractions and museums, adding a distinctly local flavor to the visitor experience. ■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/95d06955d6e34ee9827cd6af9fa60145/c.html</guid>
     </item>
     <item>
-      <title>Disaster relief supplies arrive in earthquake-affected Huining</title>
-      <link>https://english.news.cn/20261215/71098f8283d44883a32e82a54bddcd07/c.html</link>
-      <description>Published: 2026-12-15
+      <title>Column: Why China's economic policy matters to the world</title>
+      <link>https://english.news.cn/20261218/7aceb465cd334d36b79b3ab1bfa7ceb1/c.html</link>
+      <description>Published: 2026-12-18
 
-SpotNews | Disaster relief supplies arrive in earthquake-affected Huining-Xinhua
-SpotNews | Disaster relief supplies arrive in earthquake-affected Huining
-Source: Xinhua
-Editor: huaxia
-2026-12-15 16:51:16
-A volunteer helps transport donated supplies at a temporary shelter in Liujiacha Village of Huining County, northwest China's Gansu Province, Dec. 15, 2026. (Xinhua/Lang Bingbing)
-HUINING, Dec. 15 (Xinhua) -- Disaster relief supplies and donations from all walks of life have been continuously transported to Huining after a 5.8-magnitude earthquake struck the county in northwest China's Gansu Province on Monday.
-An aerial drone photo taken on Dec. 15, 2026 shows vehicles loaded with relief supplies arriving at a temporary shelter in Liujiacha Village of Huining County, northwest China's Gansu Province. (Xinhua/Lang Bingbing)
-A vehicle loaded with relief supplies arrives at a temporary shelter in Liujiacha Village of Huining County, northwest China's Gansu Province, Dec. 15, 2026. (Xinhua/Liu Keying)
-An aerial drone photo taken on Dec. 15, 2026 shows a view of a temporary shelter in Liujiacha Village of Huining County, northwest China's Gansu Province. (Xinhua/Lang Bingbing)
-A rescuer (R) receives a bowl of beef noodles at a temporary shelter in Liujiacha Village of Huining County, northwest China's Gansu Province, Dec. 15, 2026. (Xinhua/Lang Bingbing)■</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/71098f8283d44883a32e82a54bddcd07/c.html</guid>
+by Maya Majueran
+As 2026 draws to a close, the recently concluded Central Economic Work Conference has set the tone for China's economic policies in 2027, offering important insights into the country's development priorities and the direction of the world's second-largest economy.
+For those who continue to view the global economy predominantly through a Western lens, the conference may appear to be a domestic affair. Yet such a perspective overlooks the realities of an increasingly interconnected world.
+China's economic performance matters to countries across every continent, just as developments in other major economies matter to China and the wider international community.
+According to the latest projections from the Organization for Economic Cooperation and Development, U.S. economic growth is projected at 2.5 percent in 2026, while the euro area is forecast to grow by just 1 percent.
+Against this backdrop, the policy signals emerging from Beijing carry significance far beyond China's borders. The Central Economic Work Conference said the country will implement a more proactive and effective fiscal policy and an appropriately accommodative monetary policy.
+Why does China's economic stability matter so much to the wider world? Because China is no longer merely a participant in the global economy; it has become one of its principal engines of growth.
+Over the past decade, China has accounted for around 30 percent of global economic growth. According to projections based on data from the International Monetary Fund's World Economic Outlook, China is expected to contribute 26.6 percent of global real GDP growth in 2026, nearly three times the U.S. contribution of 9.9 percent.
+The significance of China's growth, however, should not be reduced to a comparison of national growth rates. What matters equally is how its economic development generates demand, creates opportunities and supports production across borders.
+The fundamental objective should not be to determine which economy outperforms another, but to ensure that the combined growth of nations contributes to global stability, economic resilience and shared prosperity.
+Consider global supply chains. China has evolved from being the world's factory into a major supplier of the machinery, components and intermediate goods that other economies need to manufacture their own products.
+When global supply chains face disruption, whether from energy shocks, geopolitical tensions or logistical bottlenecks, the effects can spread rapidly across national borders. China's extensive industrial ecosystem can act as a buffer against wider economic instability.
+A stable and predictable Chinese economy supports industrial production beyond its borders, illustrating how deeply the economic fortunes of nations are interconnected.
+The Central Economic Work Conference also sent a significant signal regarding policy predictability. By outlining priorities for the coming year, it provided businesses, investors and international partners with a clearer understanding of China's economic policy direction.
+For multinational companies and investors navigating an increasingly volatile global environment, a clearer policy framework can help guide long-term investment decisions, business planning and economic cooperation.
+The conference itself also acknowledged the challenges facing the economy and called for more effective measures to address risks and strengthen the foundations for growth.
+Economic resilience is not defined by the absence of challenges, but by the ability to recognize, manage and overcome them. The effectiveness of policy implementation will be crucial to sustaining growth and strengthening China's contribution to the global economy.
+Some observers may view China's economic resilience primarily through the prism of geopolitical competition. Yet such a perspective overlooks the realities of economic interdependence.
+A slowing West has much to gain from a stable and growing China. The country's efforts to expand domestic demand and rebalance its growth model could create new opportunities for international businesses and trading partners.
+While trade tensions and strategic differences may persist, the alternative to a stable Chinese economy is not necessarily greater prosperity elsewhere, but potentially weaker global demand, more disrupted supply chains and heightened economic uncertainty.
+Economic competition should not prevent countries from recognizing their common interest in one another's prosperity. China's development, like that of other major economies, should be viewed as an opportunity for shared growth rather than a threat to others.
+The recently concluded Central Economic Work Conference deserves attention because the country's economic trajectory remains an important factor of global prosperity.
+Global prosperity is not a competition in which one nation's success requires another's failure. It is a collective achievement built on the ability of nations to grow, cooperate and prosper together.
+Editor's note: Maya Majueran serves as the director of the Belt and Road Initiative Sri Lanka, an independent and pioneering organization with strong expertise in Belt and Road Initiative advice and support.
+The views expressed in this article are those of the author and do not necessarily reflect those of Xinhua News Agency.■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/7aceb465cd334d36b79b3ab1bfa7ceb1/c.html</guid>
     </item>
     <item>
-      <title>Xi says China, France should jointly tackle global challenges like AI governance, energy security, climate change</title>
-      <link>https://english.news.cn/20261215/75dc1e1880814e7c959b79127925f92f/c.html</link>
-      <description>Published: 2026-12-15
+      <title>Domestically developed ultra-large-diameter shield tunneling machine rolls off production line</title>
+      <link>https://english.news.cn/20261218/11f237b87ebf4ab9b08dc8bf196da577/c.html</link>
+      <description>Published: 2026-12-18
 
-Chinese President Xi Jinping meets with French President Emmanuel Macron on the sidelines of the 21st G20 Summit in Miami, the United States, Dec. 14, 2026. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 14 (Xinhua) -- Chinese President Xi Jinping said Monday that China and France should jointly tackle global challenges like AI governance, energy security and climate change.
-Xi made the remarks when meeting with French President Emmanuel Macron in Miami, the U.S. state of Florida, on the sidelines of the 21st G20 Summit.
-Xi said that China-France relations have stood the test of a shifting international landscape, and played an important role in promoting sound interaction between major countries and safeguarding world peace.
-China has always valued France's important status and stands ready to work with France to uphold the "China-France spirit" of independence and self-reliance, mutual understanding, foresight, mutual benefit and win-win, and to promote the sustained and steady development of bilateral relations, Xi said.
-Xi said that the two sides should maintain close communication at all levels and respect each other's core interests, and should further leverage the role of various dialogue mechanisms to enhance understanding, consolidate mutual trust and advance cooperation.
-China welcomes more French enterprises and products into the Chinese market, and supports enterprises of the two countries in tapping emerging cooperation potential in energy transition, green development, AI, quantum technology and the silver economy, and in improving the quality and efficiency of cooperation, he said.
-He said that the two sides should jointly uphold the international system with the United Nations at its core, strengthen communication and coordination within multilateral mechanisms such as the G20, and support each other's major initiatives.
-Stressing that China-EU relations are at a critical juncture, Xi said that whether the two sides can make the right choice that conforms to the trend of the times and serves the interests of the Chinese and European people tests their strategic vision.
-Cultivating sound China-EU relations benefits both sides and is vital to building an equal and orderly multipolar world and safeguarding world peace and stability, Xi said.
-He said that the two sides should stay anchored to their partnership positioning, persist in candid dialogue and equal consultation, expand cooperation amid the division of labor in emerging industries, and make the pie of cooperation bigger, so as to keep advancing China-EU economic and trade relations.
-Macron said that in recent years, under the joint guidance of the two leaders, the foundation of France-China relations has been continuously consolidated.
-France attaches great importance to its relations with China and will adhere to strategic autonomy and the one-China policy, Macron said, adding that the French side stands ready to jointly promote the steady development of France-China relations through mutual understanding and mutual respect.
-Macron said the French side looks forward to maintaining the momentum of high-level exchanges with the Chinese side, strengthening trade and investment cooperation, and deepening people-to-people exchanges.
-Macron said France supports the further strengthening of mutually beneficial and sustainable economic and trade relations between the EU and China, and stands ready to enhance coordination and cooperation with China on major global issues such as AI governance and jointly uphold multilateralism and the authority of the United Nations.
-The two sides also exchanged views on the Ukraine crisis and other matters. ■
-Chinese President Xi Jinping meets with French President Emmanuel Macron on the sidelines of the 21st G20 Summit in Miami, the United States, Dec. 14, 2026. (Xinhua/Xie Huanchi)</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/75dc1e1880814e7c959b79127925f92f/c.html</guid>
+A drone photo shows staff members inspecting the "Yong'an" shield tunneling machine at the first industrial park of China Railway Construction Heavy Industry Corporation Limited in Changsha, central China's Hunan Province, Dec. 18, 2026. Named "Yong'an," the domestically developed ultra-large-diameter shield tunneling machine rolled off the production line here on Friday. The machine will be put into use in the construction of the Jintang undersea tunnel along the Ningbo-Zhoushan expressway in east China's Zhejiang Province. (Xinhua/Chen Sihan)
+Staff members test the "Yong'an" shield tunneling machine at the first industrial park of China Railway Construction Heavy Industry Corporation Limited in Changsha, central China's Hunan Province, Dec. 18, 2026. Named "Yong'an," the domestically developed ultra-large-diameter shield tunneling machine rolled off the production line here on Friday. The machine will be put into use in the construction of the Jintang undersea tunnel along the Ningbo-Zhoushan expressway in east China's Zhejiang Province. (Xinhua/Chen Sihan)
+A drone photo shows staff members inspecting the "Yong'an" shield tunneling machine at the first industrial park of China Railway Construction Heavy Industry Corporation Limited in Changsha, central China's Hunan Province, Dec. 18, 2026. Named "Yong'an," the domestically developed ultra-large-diameter shield tunneling machine rolled off the production line here on Friday. The machine will be put into use in the construction of the Jintang undersea tunnel along the Ningbo-Zhoushan expressway in east China's Zhejiang Province. (Xinhua/Chen Sihan)
+Staff members inspect the "Yong'an" shield tunneling machine at the first industrial park of China Railway Construction Heavy Industry Corporation Limited in Changsha, central China's Hunan Province, Dec. 18, 2026. Named "Yong'an," the domestically developed ultra-large-diameter shield tunneling machine rolled off the production line here on Friday. The machine will be put into use in the construction of the Jintang undersea tunnel along the Ningbo-Zhoushan expressway in east China's Zhejiang Province. (Xinhua/Chen Sihan)
+A drone photo shows the "Yong'an" shield tunneling machine at the first industrial park of China Railway Construction Heavy Industry Corporation Limited in Changsha, central China's Hunan Province, Dec. 18, 2026. Named "Yong'an," the domestically developed ultra-large-diameter shield tunneling machine rolled off the production line here on Friday. The machine will be put into use in the construction of the Jintang undersea tunnel along the Ningbo-Zhoushan expressway in east China's Zhejiang Province. (Xinhua/Chen Sihan)</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/11f237b87ebf4ab9b08dc8bf196da577/c.html</guid>
     </item>
     <item>
-      <title>Xi attends G20 Summit dinner</title>
-      <link>https://english.news.cn/20261215/3cba770a89304fb8b0dcb22e45a57107/c.html</link>
-      <description>Published: 2026-12-15
+      <title>China's robots accelerate from showroom to shop floor as applications broaden</title>
+      <link>https://english.news.cn/20261218/bb7bf25a2a5248efbda3ac0bbad47706/c.html</link>
+      <description>Published: 2026-12-18
 
-Chinese President Xi Jinping attends the G20 Summit dinner held by U.S. President Donald Trump and his wife, Melania Trump, at the Mar-a-Lago estate in Palm Beach, Florida, the United States, Dec. 14, 2026. (Xinhua/Yin Bogu)
-新华网
-Editor: huaxia
-2026-12-15 17:17:30</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/3cba770a89304fb8b0dcb22e45a57107/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- For years, robots have captured public imagination with flashy tricks -- backflips, street dances -- that delighted audiences but proved little about their practical worth. In 2026, China's robotics industry is making a less theatrical, far more consequential turn: robots are leaving the lab floor to take up work in factories, hospitals and community care centers.
+IN THE SPOTLIGHT
+This trend was particularly evident at two major events held in Beijing in August.
+The 2nd World Humanoid Robot Games drew 666 teams and 2,056 robots from 16 countries, placing greater emphasis on scenario-based contests, industry-demand integration, and practical applications. On the field, humanoid robots were constantly pushing technical boundaries.
+"Every extra centimeter in high jump and every additional kilogram in weightlifting reflects engineers' continuous optimization and rigorous testing of joint motors and reducers," said Jiang Guangzhi, head of the Beijing Municipal Bureau of Economy and Information Technology. "Once robots master these 'last-meter' skills, winning a medal means winning orders, and leaving the arena means entering the worksite."
+Practical robots took center stage at the 2026 World Robot Conference, which brought together cutting-edge technologies and industrial achievements from around the globe, showcasing the new momentum of robots entering diverse sectors. On the conference floor, robots folded laundry, sorted parcels, assembled battery packs and served coffee in simulated workplaces, underscoring a broader move toward job-ready applications.
+Experts at the event agreed that embodied AI products are at a critical tipping point, transitioning from small-batch trials to large-scale deployment.
+"I've attended many international robotics conferences where the focus was largely on the future," said Jack Perry, chairman of the British trade body, the 48 Group Club. "But here, I'm seeing changes that have already happened."
+EXPANDING APPLICATIONS
+This year, the change is becoming increasingly visible in a wider range of real-world applications.
+The public-service sector is leading. In Beijing, 72 robots have been deployed across 14 parks to sweep paths and guide visitors, while an "AI companion robot" with precision navigation, automatic check-in and queue management is being piloted in three hospitals and is expected to expand to more hospitals and community elderly care stations. Robot traffic police have also appeared on the streets of Hangzhou, Kashgar, and Ordos, marking an early step in using embodied AI for urban governance.
+The momentum is equally evident in the industrial sector. By mid-2026, several major automakers - including Xiaomi, BYD and FAW - had begun deploying robots on production lines for testing and validation. Earlier this year, nearly 100 Siasun welding robots went into operation at Geely's Yiwu base, marking the first large-scale use of domestically developed spot-welding robots on a production line.
+Tao Junhui, vice president of logistics robot company Senad, said the company's robots could now move up to 1,000 packages an hour inside truck trailers, regardless of package shape or stacking pattern. China Post has reportedly deployed embodied AI sorting robots across 11 postal hubs in eight cities in south China's Guangdong Province, while more than 16,000 autonomous delivery vehicles and over 400 drones are in service for last-mile delivery nationwide.
+Robots also handle some of the most dangerous work in mines, chemical plants and shipyards, relieving human workers from hazardous conditions.
+This transition is being supported by a rapidly expanding industrial ecosystem. Major clusters have formed in China's economic and innovation powerhouses: the Yangtze River Delta, Pearl River Delta and Beijing-Tianjin-Hebei region, bringing together more than 24,000 embodied AI companies across core components, complete-machine manufacturing and system integration.
+The numbers reflect that momentum. China's robotics enterprises above the designated size (China's statistical grouping with sector-specific revenue or qualification thresholds) generated 165.5 billion yuan (about 24.6 billion U.S. dollars) in revenue in the first half of 2026, up 24.5 percent year on year, after their combined revenue exceeded 300 billion yuan for the full year of 2025. Notably, industrial robot production rose 29.1 percent in the first three quarters of 2026, according to the National Bureau of Statistics.
+HURDLES AHEAD
+Yet industry insiders cautioned that embodied AI still struggles to adapt to unstructured real-world environments, and deployment in homes and hospitals remains largely in the pilot phase. "Butler" and "caregiver" robots, in particular, have yet to move beyond validation.
+Wang Xingxing, founder of Unitree Robotics, which listed on China's STAR Market in August, acknowledged that while robots can handle basic assembly work, they still lag behind human efficiency, and that retraining them for every new task remains a shared bottleneck across the industry.
+"Over the past few years, we have been pushing for robots to truly enter daily life and factories," Wang said, adding that the majority of the company's AI team is dedicated to R&amp;D for household and industrial applications.
+"If you place a robot in any unfamiliar environment - a home, for instance - and it can complete roughly 80 percent of daily tasks via voice or text commands, that signals the arrival of embodied AI's 'ChatGPT moment,' the true tipping point for the industry," he said. ■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/bb7bf25a2a5248efbda3ac0bbad47706/c.html</guid>
     </item>
     <item>
-      <title>China, UNCTAD release G20-themed reports on trade, investment</title>
-      <link>https://english.news.cn/20261215/c68485fcfcb6428f84cd587a715a4cbb/c.html</link>
-      <description>Published: 2026-12-15
+      <title>Xinhua Headlines: World's largest FTP further fueling China's opening-up drive</title>
+      <link>https://english.news.cn/20261218/e3fce4696fd64d0fa503174e152f2005/c.html</link>
+      <description>Published: 2026-12-18
 
-This photo taken on Dec. 14, 2026 shows copies of two reports jointly issued by China's Ministry of Commerce (MOFCOM) and the United Nations Conference on Trade and Development (UNCTAD) titled "A Decade of Investment Policymaking Following the 2016 G20 Guiding Principles for Global Investment" and "G20 Trade and Investment Outcomes Since 2016: Analysis of Key Trends" in Miami, the United States.(Xinhua/Zhang Keren)
-MIAMI, United States, Dec. 14 (Xinhua) -- China's Ministry of Commerce (MOFCOM) and the United Nations Conference on Trade and Development (UNCTAD) jointly issued two reports on trade and investment in the last decade regarding G20 members on Monday.
-Named A Decade of Investment Policymaking Following the 2016 G20 Guiding Principles for Global Investment, the first report examines developments in investment policymaking over the past decade and puts forward recommendations for deepening cooperation in the years ahead.
-Investment policymaking in G20 member countries has generally remained aligned with the multiple objectives set out in the 2016 G20 Guiding Principles for Global Investment, which have played an important role in advancing international investment governance reform, according to the report.
-The report said G20 members should continue to safeguard an open, transparent and non-discriminatory investment environment, improve the governance of investment incentives, advance investment facilitation throughout the investment life cycle, strengthen policy coordination on investment, industry, trade, the environment and security, promote the modernization of international investment agreements, and jointly build an international investment policy system characterized by greater balance, predictability and a stronger development orientation.
-The adoption of the G20 Guiding Principles for Global Investment Policymaking at the 2016 G20 Hangzhou Summit established an overarching framework for global investment rules and provided important guidance for policy coordination and negotiations on investment agreements among member countries.
-Meanwhile, the establishment of the G20 Trade and Investment Working Group (TIWG) in 2016, during China's G20 presidency, marked an important step in institutionalizing G20 economic and trade cooperation.
-Titled G20 Trade and Investment Outcomes Since 2016: Analysis of Key Trends, the second report examines major trends, achievements and areas of consensus in trade and investment cooperation, and assesses the prospects for the policy agenda going forward.
-The TIWG provides an institutionalized platform for G20 members to discuss policies, coordinate positions and develop outcome documents, effectively advancing economic and trade cooperation within the G20 framework, the analysis said.
-In recent years, the TIWG's agenda has expanded beyond trade and investment facilitation to cover digital trade, supply chain resilience, e-commerce and sustainable development. More than 20 outcomes have been achieved, making significant contributions to promoting more equitable and inclusive economic globalization, it noted. ■
-This photo taken on Dec. 14, 2026 shows the release ceremony of two reports on trade and investment in the last decade regarding G20 members jointly issued by China's Ministry of Commerce (MOFCOM) and the United Nations Conference on Trade and Development (UNCTAD) in Miami, the United States.(Xinhua/Zhang Keren)</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/c68485fcfcb6428f84cd587a715a4cbb/c.html</guid>
+* Friday marks one year since the Hainan FTP launched island-wide special customs operations.
+* The Hainan FTP is opening its doors wider not only to goods and investment but also to people.
+* Hainan's transformation reflects China's continued commitment to high-standard opening up.
+HAIKOU, Dec. 18 (Xinhua) -- New York, Singapore, Beijing. Having worked in some of the world's major business hubs, British consultant Michael Wright is placing his next business bet on a sun-kissed location -- China's tropical island of Hainan, home to the world's largest free trade port (FTP) by area.
+In April, Wright set up a talent strategy consulting firm in Haikou, the provincial capital, helping Chinese companies recruit and develop talent and expand into overseas markets.
+His move came after the Hainan FTP launched island-wide special customs operations, which involve easing the entry of imports, expanding zero-tariff coverage, and introducing measures to improve the business environment. Friday marks one year since this landmark step in China's pursuit of high-standard opening up.
+While his business does not directly benefit from the FTP's zero-tariff rules, Wright sees opportunities in the growing number of companies drawn by these policies. He has also gained from streamlined work and residence permit approvals and smoother cross-border fund transfers.
+"The greatest thing is the possibility, the potential," Wright said, speaking about the appeal of the Hainan FTP.
+Wright's optimism stems from decades of steady opening up on the island. Once an underdeveloped frontier outpost in south China, Hainan became the country's largest special economic zone in 1988. A master plan released in 2020 charted a three-step course toward transforming the island into a globally influential, high-level FTP by mid-century. The launch of island-wide special customs operations marked the fulfillment of the first step designated for the 2025 timeframe.
+Over the past year, growing foreign investment, tailored policy incentives, and the opening of more sectors have underscored China's commitment to high-standard opening up and given fresh impetus to global cooperation.
+POLICIES TAKE EFFECT
+From the launch of the new customs arrangements through Nov. 30, the number of new enterprises in Hainan increased by 46.4 percent year on year, with that of new foreign-invested enterprises rising by 22.3 percent, according to official data.
+In the first 11 months of 2026, Hainan's foreign trade in goods grew by 40.5 percent year on year, while its trade in services increased by 12.8 percent. Twenty-two foreign companies on the Fortune Global 500 list have established a presence on the island.
+Businesses, both foreign and domestic, are showing confidence in Hainan's long-term prospects.
+A gas turbine assembly base and service center of Omterra, a leading German energy technology company, topped out on Friday. Designed to serve China and overseas markets, the facility will integrate assembly, maintenance and technical training.
+Francis Jarvis, senior vice president of gas services at Omterra, said the FTP's efficient logistics and streamlined administrative procedures help the company speed up manufacturing and respond more quickly to customer needs.
+For Liu Shutong, a Chinese entrepreneur, the appeal of doing business in Hainan comes down to a simple calculation.
+Drawn by the island's preferential tariff policies, he set up a recreational vehicle (RV) manufacturing company in the Yangpu Economic Development Zone, where nine production lines are poised to start operations. His company taps into both domestic and overseas supply chains to build RVs for Chinese and international markets.
+Under the policy, eligible goods made with imported materials can enter the Chinese mainland free of import duties if processing in the Hainan FTP adds at least 30 percent to their value. First piloted in Yangpu in 2021, the policy was expanded island-wide in December 2025.
+For an imported chassis costing 300,000 yuan (about 44,736 U.S. dollars), the policy could save his company 45,000 yuan in import duties, Liu said.
+From the launch of island-wide special customs operations through Nov. 30, the total value of goods benefiting from zero-tariff policies reached 38.64 billion yuan, up 34.2 percent year on year.
+Meanwhile, the value of goods processed in the Hainan FTP and sold to the Chinese mainland free of import duties amounted to 1.03 billion yuan, with 61.36 million yuan in import duties waived.
+NEW OPENING-UP FRONTIER
+The Hainan FTP is opening its doors wider not only to goods and investment, but also to people.
+Russian tourist Elena was soaking up the sunshine in the coastal resort of Sanya during a two-week vacation, her first visit to Hainan.
+"I chose Hainan for its pleasant climate and convenient visa-free entry," she said.
+Nationals of 108 countries are now eligible for visa-free entry to Hainan, including 20 countries newly added to the visa-free scheme for Hainan under a policy announced Thursday.
+From the launch of the special customs operations through Nov. 30, Hainan recorded over 2.72 million inbound and outbound passenger trips, up 19.8 percent year on year. Visa-free arrivals reached 735,000, up 32.9 percent.
+New opportunities are also emerging in healthcare and education. The Boao Lecheng International Medical Tourism Pilot Zone has introduced more than 650 overseas drugs, medical devices and special foods approved for special use, while Hainan Bielefeld University of Applied Sciences, the first higher education institution on the Chinese mainland independently run by an overseas university, offers students access to international education.
+Hainan's transformation is part of China's broader efforts to deepen its engagement with the global economy. The country's 15th Five-Year Plan (2026-2030) outline calls for advancing high-standard opening up.
+The recently concluded Central Economic Work Conference, which outlined economic priorities for 2027, further called for fostering a new pattern of opening up that is driven by the country's own initiative, secure and resilient, and features win-win cooperation.
+China has taken a series of steps in this direction, including removing all manufacturing-related restrictions from its national negative list for foreign investment, expanding the number of its pilot free trade zones to 23, and granting zero-tariff treatment to imports from all 53 African countries with which it has diplomatic relations.
+"Hainan is emerging as a new frontier of China's opening up, a new hub for mutually beneficial regional cooperation, and a new engine for economic globalization," said Wang Fengli, deputy director of the Office of the Free Trade Port Working Committee of the Communist Party of China Hainan Provincial Committee.
+Against a backdrop of rising unilateralism and protectionism, the steady implementation of policies under the Hainan FTP's special customs operations demonstrates China's unwavering commitment to mutually beneficial cooperation with the rest of the world, regardless of how global conditions change, said economist Li Shijie.
+For Wright, the decision to put down roots in Hainan is about more than business. He is drawn to the island's relaxed lifestyle and is looking for a place where he can settle permanently and find a balance between work and life.
+"For the first time, I think in my life, I can say I've found somewhere where I can find that balance," he said. ■
+(Reporting by Cheng Lu, Zhou Huimin, Rong Jiaojiao, Wu Maohui and Yao Yuan; Video reporters: Zheng Xin, Wu Maohui, Guo Liangchuan, Sha Shiyuan, Zhou Huimin and Wei Ying; Video editors: Wu You and Zheng Qingbin.)</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/e3fce4696fd64d0fa503174e152f2005/c.html</guid>
     </item>
     <item>
-      <title>Xinhua Commentary: EU, China have bigger pie to make through cooperation</title>
-      <link>https://english.news.cn/20261215/31c95f99767946febe986b3d8516ba7c/c.html</link>
-      <description>Published: 2026-12-15
+      <title>China unveils standards roadmap for humanoid robot industry</title>
+      <link>https://english.news.cn/20261218/9171299853c441a3861531c68aea441a/c.html</link>
+      <description>Published: 2026-12-18
 
-BEIJING, Dec. 15 (Xinhua) -- China and the European Union (EU) should reaffirm their status as partners for cooperation in a world struggling to cope with rising protectionism and mounting uncertainties.
-That is the very message Chinese President Xi Jinping has sought to convey to the European leaders he met with on the sidelines of the Group of 20 (G20) summit in the U.S. coastal city of Miami.
-In recent years, China and Europe have made significant strides in mutually beneficial cooperation. Given the scale and breadth of their practical cooperation, particularly in trade and the economy, some differences are only natural. But for the two sides, cooperation always far outweighs competition, and common ground far exceeds differences.
-How the two major forces in a multipolar world manage their differences and sustain cooperation will have a bearing not only on their own development but also on the broader international landscape.
-Mutual respect comes first.
-China has consistently viewed the EU as a partner and supported its strategic autonomy. And it is always Beijing's stance to address their differences through dialogue and consultation.
-As the EU seeks to restore its economic competitiveness, European leaders should not view China's development through the lens of zero-sum thinking or resort to protectionist measures.
-China's industrial capabilities, expanding market and technological progress can offer opportunities for European businesses. As Xi has emphasized, the EU's "de-risking" should not mean reducing cooperation, and diversification should not mean cutting China out.
-Bilateral trade imbalance has become a source of growing concern in Europe. However, it is an issue that has emerged in the course of development, and the right solution is to seek upward balance and go forward for sound and stable development of China-EU economic and trade ties.
-The automotive sector offers a case in point.
-Chinese electric vehicle manufacturers have become increasingly competitive in the global market, creating new choices for European consumers and opportunities for industrial cooperation. Yet the EU's trade measures targeting Chinese electric vehicles have added friction to an industry undergoing rapid technological transformation.
-Protecting domestic producers from competition may offer temporary relief, but it cannot substitute for innovation, investment and industrial upgrading. Nor can trade restrictions alone resolve the underlying imbalance between the two sides.
-A more sustainable way forward is to expand the areas in which both sides can benefit. China is implementing its 15th Five-Year Plan (2026-2030), with a continued focus on expanding domestic demand, boosting consumption, further opening up and upgrading its industries, which will generate more opportunities for European exporters and investors.
-As Xi put it, China is ready to share development opportunities with the EU and achieve a dynamic balance in China-EU economic and trade relations.
-The two sides should also uphold multilateralism and fulfill their responsibilities as major powers to tackle global challenges, including climate change and effective global governance of such cutting-edge technologies as AI. These areas of common interest deserve sustained attention and practical cooperation.
-In a nutshell, China and Europe should not allow their differences to overshadow the substantial common interests that have brought them together.
-The two sides should embrace a rational and pragmatic approach, make their cooperation more productive with a longer list of deliverables, and keep moving forward along the path of mutual benefit and win-win cooperation. ■</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/31c95f99767946febe986b3d8516ba7c/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- China unveiled guidelines on developing a national standards system for the humanoid robot industry on Friday, setting a target to formulate at least 100 key standards by 2028 to support the industry's high-quality development.
+The guidelines, jointly issued by the Ministry of Industry and Information Technology (MIIT) and eight other government departments, call for building a systematic, science-based and coordinated standards system by 2028, with more than 200 enterprises and public institutions participating in its implementation.
+The standards framework set out in the guidelines covers six areas: common foundational standards, brain-inspired technologies and intelligent computing, robot limbs and components, complete robots and systems, applications, and safety and ethics.
+Humanoid robots are a new generation of AI-powered intelligent terminals with human-like forms and capabilities, designed to perform complex tasks autonomously. Their industrial ecosystem spans a wide range of fields, including AI-powered "brains," motion-control technologies, joints, sensors, computing systems and data.
+Liang Liang, an official with the MIIT, said the industry is at a critical stage, transitioning from breakthroughs in individual technologies to large-scale deployment, making the formulation of standards essential to the sector's growth.
+Priorities in standards-setting will be given to areas with urgent industrial needs and higher risks, Liang said, adding that the standards will be updated in response to technological advances and new application scenarios, and businesses, research institutes, universities and end users are welcome to participate in the formulation work.
+The push for standards comes as China steps up efforts to promote the development and application of humanoid robots. In the first half of 2026, the country developed more than 400 humanoid robot models and produced over 40,000 units, with full-year output expected to exceed 100,000 units, according to the MIIT.
+Humanoid robots and embodied AI products are being broadly tested and applied in more than 300 scenarios, including warehousing, logistics, catering, retail and household services. ■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/9171299853c441a3861531c68aea441a/c.html</guid>
     </item>
     <item>
-      <title>Xi's article on building a modern industrial system to be published</title>
-      <link>https://english.news.cn/20261215/ef3c5da07c684604a71692644535ce73/c.html</link>
-      <description>Published: 2026-12-15
+      <title>China's fiscal revenue maintains steady growth in first 11 months</title>
+      <link>https://english.news.cn/20261218/1b2a39721c1a4699ae5e3fca9cbd3c1f/c.html</link>
+      <description>Published: 2026-12-18
 
-BEIJING, Dec. 15 (Xinhua) -- An article by Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee, on solidly building a modern industrial system, will be published on Wednesday.
-The article by Xi, also Chinese president and chairman of the Central Military Commission, will be published in this year's 24th issue of the Qiushi Journal, a flagship magazine of the CPC Central Committee. It is a compilation of excerpts from Xi's important remarks on the subject made between October 2017 and January 2026.
-According to the article, a modern industrial system is the material and technological foundation of a modern country, and efforts to build it are aimed at achieving an overall leap in the industrial system and consolidating the industrial foundation of the new development paradigm.
-The article says China should grasp the new wave of technological revolution, such as AI, deepen informatization and digitization, meet the requirements of harmonious coexistence between humanity and nature, and achieve resource conservation and environmental friendliness. It should also promote coordination and collaboration among industries, regions, enterprises of all sizes, and upstream and downstream links to improve the overall efficiency of the industrial system.
-It says China should keep the share of manufacturing in the national economy at an appropriate level, vigorously develop advanced manufacturing, and build new growth engines from sectors like next-generation information technology, AI, biotechnology, new energy, new materials, high-end equipment and environmental protection.
-It urges efforts to promptly apply technological innovation achievements to specific industries and industrial chains, transform and upgrade traditional industries, cultivate and strengthen emerging industries, and plan and build future industries.
-The article stresses that China must also uphold the integrated development of the primary industry, the secondary industry and the tertiary industry, and stick to open cooperation in building a modern industrial system. ■</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/ef3c5da07c684604a71692644535ce73/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- China's fiscal revenue maintained steady growth in the first 11 months of 2026, with the general public budget revenue reaching 20.96 trillion yuan (around 3.13 trillion U.S. dollars), up 4.5 percent year on year, official data showed on Friday.
+Tax revenue totaled roughly 17.41 trillion yuan during this period, up 5.6 percent year on year, while non-tax revenue edged down 0.6 percent to approximately 3.55 trillion yuan, according to data released by the Ministry of Finance.
+Central government general public budget revenue grew 6.9 percent year on year, while local government revenue increased by 2.7 percent, the data revealed.
+Among major tax categories, domestic value-added tax revenue increased 5.3 percent year on year, while corporate income tax revenue rose 5.5 percent. The value-added tax and consumption tax on imported goods stood at 1.88 trillion yuan, up 13.9 percent.
+On the spending side, China's general public budget spending reached about 25.03 trillion yuan in the first 11 months, up 0.7 percent from a year earlier.
+During the period, education expenditure rose 1.5 percent; social security and employment expenditure grew 4.7 percent; and health expenditure expanded by 5.7 percent.
+In the first 11 months, the government-managed funds budget revenue reached 3.48 trillion yuan, down 13.7 percent. The government-managed funds budget expenditure stood at 8 trillion yuan, a year-on-year decrease of 13.2 percent, the data showed. ■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/1b2a39721c1a4699ae5e3fca9cbd3c1f/c.html</guid>
     </item>
     <item>
-      <title>Xi urges China, Britain to further tap cooperation potential in finance, biomedicine, new energy, AI</title>
-      <link>https://english.news.cn/20261215/2046edd0f13a44d78b416efd5e6c2349/c.html</link>
-      <description>Published: 2026-12-15
+      <title>Xi signs order to promulgate regulations on Chinese-foreign joint military training</title>
+      <link>https://english.news.cn/20261218/40ce744dfe7f4a1bb3289bcc14fdabf1/c.html</link>
+      <description>Published: 2026-12-18
 
-Chinese President Xi Jinping meets with British Prime Minister Andy Burnham on the sidelines of the 21st G20 summit in Miami, the United States, Dec. 14, 2026. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 14 (Xinhua) -- Chinese President Xi Jinping said on Monday that China and Britain should deepen trade and investment cooperation, further tap the potential of cooperation in finance, biomedicine, new energy, AI and other fields, and create more growth dividends.
-Xi made the remarks when meeting with British Prime Minister Andy Burnham in Miami, the U.S. state of Florida, on the sidelines of the 21st G20 summit.
-Mutual respect is the cornerstone of positive interaction among major countries, Xi said, noting that historical experience shows that advancing mutually beneficial cooperation between China and Britain based on mutual respect best serves the common interests of both sides.
-Noting that next year marks the 55th anniversary of the establishment of ambassador-level diplomatic relations between China and Britain, Xi said both sides should take this opportunity to build on the momentum, enhance strategic mutual trust, deepen mutually beneficial cooperation, and intensify people-to-people and cultural exchanges so as to continuously elevate the long-term and stable comprehensive strategic partnership between China and Britain to new heights.
-Xi said that Britain was the first major Western country to conduct trade with the People's Republic of China, adding that the cooperation between the two countries in various fields is deeply interwoven. Both sides should further enhance cooperation in education, culture, sports and art, encourage youth exchanges, activate local interactions, and produce more tangible results that benefit the people, he added.
-Xi emphasized that at present, the international situation is complex and volatile, and global challenges keep emerging. China and Britain, both permanent members of the UN Security Council, need to shoulder their responsibilities as major countries and enhance strategic communication on major issues concerning world peace and stability.
-Next year, China and Britain will assume the presidency of the BRICS cooperation mechanism and the G20 respectively, Xi said. He added that both sides can play a leading role in upholding multilateralism and free trade, and jointly promote an equal and orderly multipolar world and a universally beneficial and inclusive economic globalization.
-For his part, Burnham said that the British government attaches great importance to its relations with China and is willing to continue to strengthen cooperation on the basis of mutual trust, mutual understanding and mutual respect. The British side stands ready to advance a long-term and stable comprehensive strategic partnership with China, which is not affected by any temporary issue or incident, he added.
-Burnham noted that Britain is clear about the sensitivity of the Taiwan question to China and will adhere to its established position.
-Britain hopes to use the 55th anniversary next year of the establishment of ambassador-level diplomatic relations between the two countries as an opportunity to step up high-level exchanges, intensify cooperation in trade, finance, AI, sports and health, and deepen local and people-to-people exchanges, he said.
-Britain will assume the presidency of the G20 next year and looks forward to close coordination and cooperation with China, making positive contributions to safeguarding world peace and promoting economic growth, Burnham said.
-The two sides also exchanged views on the Ukraine crisis and other matters of mutual concern. ■
-Chinese President Xi Jinping meets with British Prime Minister Andy Burnham on the sidelines of the 21st G20 summit in Miami, the United States, Dec. 14, 2026. (Xinhua/Xie Huanchi)</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/2046edd0f13a44d78b416efd5e6c2349/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- Xi Jinping, chairman of the Central Military Commission, has signed an order to promulgate a set of regulations on Chinese-foreign joint military training.
+The regulations, which will take effect on Jan. 1, 2027, focus on deepening international military cooperation and making military training more combat-oriented by establishing a comprehensive framework for joint military training between China and foreign countries.
+Comprising nine chapters and 82 articles, the document sets out rules covering the planning and preparation, organization and implementation, review and evaluation, and application of outcomes of such training. It clarifies responsibilities and authorities, standardizes procedures and methods, strengthens management throughout the process, and improves supporting mechanisms.
+The document aims to improve the quality and effectiveness of joint military training with foreign countries and promote the high-quality development of international military cooperation. ■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/40ce744dfe7f4a1bb3289bcc14fdabf1/c.html</guid>
     </item>
     <item>
-      <title>Full text</title>
-      <link>https://english.news.cn/20261215/d33fd81c8c4d40e8ac842c1a9475370f/c.html</link>
-      <description>Published: 2026-12-15
+      <title>Xi signs order to issue regulations on military healthcare</title>
+      <link>https://english.news.cn/20261218/42c34299f9ce4b5280b46e5b0a8c6bd6/c.html</link>
+      <description>Published: 2026-12-18
 
-Chinese President Xi Jinping delivers a speech at the first session of the 21st G20 Summit under the title "Building a Cooperative Partnership to Promote Global Growth" in Miami, the United States, Dec. 14, 2026. Xi attended on Monday the 21st G20 Summit in Miami, the U.S. state of Florida. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 14 (Xinhua) -- Chinese President Xi Jinping on Monday delivered a speech at the first session of the 21st G20 Summit in Miami under the title "Building a Cooperative Partnership to Promote Global Growth."
-Following is the English version of the full text of the speech:
-Remarks by H.E. Xi Jinping
-President of the People's Republic of China
-At Session I of the G20 Miami Summit on Growth and Deregulation
-Miami, December 14, 2026
-The Honorable President Donald J. Trump,
-Dear Colleagues,
-I am delighted to attend the G20 Summit. I'd like to thank President Trump and the U.S. government for the warm hospitality.
-The G20 plays an important role as a stabilizer for the world economy and a catalyst for international cooperation. As the world economy is now confronted with multiple challenges, it's quite positive that President Trump hosts the Summit under the theme of "Promoting Economic Growth and Prosperity" and has working groups established to advance G20 cooperation.
-All G20 members are important international and regional forces, and should undertake our due responsibilities to promote world economic growth, revitalize global governance, and improve people's well-being for all nations. In this connection, I would like to make three observations.
-First, it's important to build a robust and resilient foundation for global growth. We need to continuously enhance coordination of our fiscal, monetary and regulatory modernization policies, etc., on the basis of respecting each other's sovereignty over economic policies, accommodate each other's interests and concerns, and find more common ground.
-We need to prevent and defuse risks in the financial sector and of emerging technologies, harness scientific and technological innovation to empower a great many trades and industries, and foster new drivers of economic growth.
-We need to work together to keep global industrial and supply chains stable and unimpeded, and support developing countries in better integrating into the value chains of green mining and minerals. Active and prudent efforts need to be made to address sovereign debt challenges and enhance the resilience of economic growth.
-Second, it's important to build an open and inclusive environment for global growth. We need to pursue policies aimed at building an open world economy, support the multilateral trading system, strengthen connectivity, and promote trade and investment liberalization and facilitation.
-Protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive. Unfettered trade is critical to the metabolism of a healthy global economy. The right way to address trade imbalance is not to impose restrictions on trade flows, but to expand mutually beneficial cooperation and promote the upward balance and high-quality growth of trade.
-To follow through on a vision like this with concrete actions, China has worked with various parties to advance high-quality Belt and Road cooperation to enhance connectivity among nations. Every year, China holds import-focused expos to open up its market to the world. Since May 1 this year, China has given zero-tariff treatment to all African countries having diplomatic relations with China.
-As we meet today, China and the United Nations Conference on Trade and Development are releasing two reports, namely a 10-year policy review of the G20 Guiding Principles for Global Investment Policymaking adopted at the 2016 Hangzhou Summit, and an analysis of key trends in G20 trade and investment. We believe this will help facilitate global trade and investment cooperation.
-Third, it's important to expand cooperative and win-win pathways for global growth. Humanity is one community with a shared future, where we rise or fall together. All countries should support each other and help each other succeed, see others' development as opportunities rather than challenges, and avoid politicizing economic issues or framing them indiscriminately as security issues.
-The 33rd APEC Economic Leaders' Meeting, held last month in Shenzhen, China, was a great success. It opened up new horizons for Asia Pacific cooperation. China is committed to achieving the great rejuvenation of the Chinese nation, President Trump is committed to making America great again, and other G20 members also have your own development blueprints. These visions can go hand in hand with rather than against each other, and contribute to each other's success in the pursuit of mutual benefit and win-win progress.
-Dear Colleagues,
-China's economy is showing a strong momentum of high-quality, innovation-driven growth, and the 15th Five-Year Plan for economic and social development has gotten off to a good start. This is presenting to the world more and more investment opportunities, market opportunities, and cooperation opportunities.
-I firmly believe that a China that is committed to the vision of building a community with a shared future for humanity and works hand in hand with all countries for development, and a China that follows a win-win strategy of opening up and keeps opening itself wider with higher standard, will always be a long-term, reliable cooperation partner for all countries and keep making positive contribution to the development and prosperity of the world.
-Thank you. ■</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/d33fd81c8c4d40e8ac842c1a9475370f/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- Xi Jinping, chairman of the Central Military Commission, has signed an order to issue a set of regulations on military healthcare.
+The regulations, which will take effect on Feb. 1, 2027, focus on consolidating and enhancing military combat capabilities. The document clarifies the responsibilities, tasks, service scope and requirements for military medical and health institutions.
+The document also lays out rules on medical education and sci-tech research, as well as drugs and equipment, to improve the medical and health system for the military and promote the health of military personnel. ■</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/42c34299f9ce4b5280b46e5b0a8c6bd6/c.html</guid>
     </item>
     <item>
-      <title>Xi urges G20 to foster global growth through openness, cooperation and shared development</title>
-      <link>https://english.news.cn/20261215/58d251ca2b7a4ab3bf25cbc7fd15b588/c.html</link>
-      <description>Published: 2026-12-15
+      <title>Xi Focus: Xi calls for solid steps to advance all-around rural revitalization</title>
+      <link>https://english.news.cn/20261218/fca4b5e680db48ceba577b774127e6db/c.html</link>
+      <description>Published: 2026-12-18
 
-Chinese President Xi Jinping delivers a speech at the first session of the 21st G20 Summit under the title "Building a Cooperative Partnership to Promote Global Growth" in Miami, the United States, Dec. 14, 2026. Xi attended on Monday the 21st G20 Summit in Miami, the U.S. state of Florida. (Xinhua/Xie Huanchi)
-MIAMI, United States, Dec. 14 (Xinhua) -- Chinese President Xi Jinping on Monday called on G20 members to demonstrate their due responsibility, pursue growth for the world economy, generate momentum for global governance, and deliver benefits to the people of all countries.
-In his remarks at the 21st G20 Summit in Miami, Xi said that the G20 plays an important role as a stabilizer of the world economy and a catalyst for international cooperation, noting that the world economy is currently facing many challenges.
-The G20 members should cement steady and resilient foundation for global growth, Xi said, calling for continuing to strengthen policy coordination in areas such as fiscal and monetary policies and regulatory modernization on the basis of respecting each other's sovereignty in economic policymaking.
-Xi urged G20 members to mitigate risks in finance and emerging technologies, harness technological innovation to empower various sectors of the economy, and foster new drivers of economic growth.
-He also called on them to keep global industrial and supply chains stable and smooth, and support developing countries in better integrating into green mineral value chains.
-Xi also urged G20 members to foster an open and inclusive environment for global growth, calling for supporting the multilateral trading system, strengthening connectivity, and promoting trade and investment liberalization and facilitation in line with the policy goal of building an open world economy.
-He noted that protectionism cannot create new industries, jobs or competitiveness, stressing that smooth trade flows are vital to the health of the global economy.
-Xi said that the right way to address trade imbalances is not to restrict trade, but to expand mutually beneficial cooperation and promote upward balance and higher-quality growth.
-G20 members should also expand pathways to global growth built on mutually beneficial cooperation, Xi said.
-Humanity is a community with a shared future that shares weal and woe, in which countries should support each other and enable each other to succeed, see others' development as an opportunity rather than a challenge, and avoid politicizing economic issues or framing them indiscriminately as security issues, he said.
-Last month, the 33rd Asia-Pacific Economic Cooperation Economic Leaders' Meeting was successfully held in Shenzhen, China, opening up new prospects for Asia-Pacific cooperation, Xi said.
-Noting that China is committed to realizing the great rejuvenation of the Chinese nation, and that other G20 members also have their own development blueprints, Xi said these can be aligned and are compatible with each other, enabling all to succeed together through mutually beneficial cooperation.
-Xi noted that the Chinese economy is advancing toward innovation-driven, high-quality and sound development, and the 15th Five-Year Plan for economic and social development has achieved a good start, providing the world with growing opportunities for investment, market and cooperation.
-A China that is committed to the vision of building a community with a shared future for humanity and works hand in hand with all countries for development, and a China that follows a win-win strategy of opening up and keeps opening itself wider with a higher standard, will always be a long-term, reliable cooperation partner for all countries and keep making positive contributions to the development and prosperity of the world, Xi said. ■
-Chinese President Xi Jinping poses for a group photo with other leaders attending the 21st G20 Summit prior to the summit in Miami, the United States, Dec. 14, 2026. Xi attended on Monday the 21st G20 Summit in Miami, the U.S. state of Florida. (Xinhua/Xie Huanchi)</description>
-      <guid isPermaLink="false">https://english.news.cn/20261215/58d251ca2b7a4ab3bf25cbc7fd15b588/c.html</guid>
+BEIJING, Dec. 18 (Xinhua) -- The annual central rural work conference was held from Thursday to Friday in Beijing, mapping out priorities for the country's rural work in 2027.
+Prior to the conference, a meeting of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee put forward requirements for the conference and work related to agriculture, rural areas and farmers.
+Xi Jinping, general secretary of the CPC Central Committee, Chinese president and chairman of the Central Military Commission, made an important instruction on the work.
+Efforts should be made to cement the foundation of agricultural and rural development and take solid steps to advance all-around rural revitalization, Xi said in the instruction.
+It is imperative to ensure stable production and supply of grain and other major agricultural products and enhance the capacity for agricultural disaster prevention, mitigation and relief, he said.
+He also stressed the need to consolidate and expand achievements in poverty alleviation and make regular assistance more effective, as well as to expand channels for rural residents to steadily increase their incomes.
+Xi also underlined efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in.
+Xi's instruction was delivered and studied at the conference, which also discussed a draft guideline on continuously cementing the foundation for agricultural and rural development and taking solid steps to advance all-around rural revitalization.
+Chinese Premier Li Qiang, also a member of the Standing Committee of the Political Bureau of the CPC Central Committee, attended and addressed the conference.
+The conference stressed the need to ensure a stable supply of grain and other major agricultural products, and to strengthen oversight of agricultural product quality and safety.
+Efforts must be sustained to consolidate and expand achievements in poverty alleviation and prevent any large-scale lapse or relapse into poverty, according to the conference.
+The conference called for developing modern agriculture, revitalizing the seed industry, strictly safeguarding the red line of 1.8 billion mu (120 million hectares) of arable land, upgrading aging reservoirs, and improving farmland irrigation and water conservancy infrastructure.
+China will advance the pilot work of extending rural land contracts by an additional 30 years upon the expiration of the second-round contracts in a prudent and orderly manner, said the conference.
+More efforts should be made to increase farmers' incomes and tap the potential for income growth across the entire agricultural value chain. Rural development should be advanced with a focus on urban-rural integration, according to the conference.
+The conference also called for strengthening and improving rural governance, steadily advancing rural reforms, and encouraging more talent, capital and technology to flow into rural areas. ■
+Chinese Premier Li Qiang, also a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, speaks during the annual central rural work conference held in Beijing, capital of China. The conference was held from Thursday to Friday. (Xinhua/Huang Jingwen)</description>
+      <guid isPermaLink="false">https://english.news.cn/20261218/fca4b5e680db48ceba577b774127e6db/c.html</guid>
     </item>
   </channel>
 </rss>

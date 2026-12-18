@@ -1,0 +1,47 @@
+TITLE:
+How China's dialects find new voice in AI age
+
+PUBLISHED:
+2026-12-18
+
+SOURCE:
+Xinhua English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.news.cn/20261218/95d06955d6e34ee9827cd6af9fa60145/c.html
+
+ARTICLE TEXT:
+BEIJING, Dec. 18 (Xinhua) -- Picture this: you're at a pub, surrounded by chatter, when a one-minute voice message from your grandma pops up on your phone. You tap the transcribe button, only to find the text makes little sense because the app can't recognize her dialect.
+For millions of people in China, this scene is all too common. The hassle is minor, the nuisance nagging. But there is a fix now.
+WeChat, one of China's most widely used messaging platforms, has recently introduced a feature that allows users to transcribe voice messages sent in local dialects, in response to the demand for better dialect recognition.
+The new feature supports 14 types of dialects, including Cantonese and Hakka, covering 171 cities and other localities across 24 provincial-level regions in China, according to a statement from WeChat.
+The statement noted that the service is still being refined and users are encouraged to provide feedback when they encounter errors in dialect recognition in everyday use.
+After trying out the feature, many users were quick to share their experiences online. "It can accurately transcribe what I say in Sichuan dialect," a user named "Ting Feng" commented, calling the feature "impressive" given the considerable variations in local speech across southwest China's Sichuan Province.
+Some noted that recognition fell short on certain dialects, and called for broader coverage of those spoken in their hometowns.
+The much-discussed feature reflects broader efforts to meet the needs of dialect speakers and preserve the diversity of dialects in China through technological advances.
+SERVING PRACTICAL NEEDS
+China is one of the world's most linguistically diverse countries, with more than 130 languages belonging to five major language families. Chinese is the country's most widely used language.
+Modern Chinese comprises Putonghua, or Mandarin, the standard spoken form of Chinese, and dialects that are generally classified into 10 major groups, each encompassing several subdialects and numerous local varieties.
+By 2025, Putonghua had reached 87.72 percent of the population nationwide. As Putonghua becomes more prevalent in public settings, some dialect speakers, particularly older adults, may find it difficult to navigate an increasingly digital world and access public services with ease.
+Against this backdrop, AI is opening up new possibilities for overcoming dialect barriers. "It makes no sense that AI can understand foreign languages such as English, French and Japanese while failing to understand the dialects spoken by people in our own country," said the WeChat product team in an earlier report.
+Developing AI's capability to understand dialects begins with data collection. In Wenzhou, east China's Zhejiang Province, a project to collect Wenzhou dialect data has been underway since March, aiming to build a digital archive of the dialect, which is known for its complexity but has a limited online presence.
+To date, 15,000 residents have taken part in recording speech samples, contributing over 6,400 hours of valid audio data to the database. The alignment rate between speech and text exceeded 97 percent, setting a new quality benchmark for large-scale dialect data collection in China, data from the project team showed.
+"The continuous accumulation of high-quality, annotated speech data has provided essential support for training AI speech models," said Jiang Shuzhen, the project's chief expert.
+The city has already seen growing use of AI in dialect-related services. In a recent case, local police managed to communicate with a 73-year-old dialect speaker and prevent the resident from falling victim to telecom fraud, with the help of an AI-powered tool that enables real-time translation between Putonghua and the Wenzhou dialect.
+The tool has been introduced at police service counters and other public service centers, with plans to extend its use to community services and tourism services, according to local authorities.
+UNLOCKING CULTURAL POTENTIAL
+The value of dialects, experts believe, transcends their role as a tool for communication. "Dialects are powerful expressions of cultural identity and vital carriers of cultural heritage," said Jiang.
+Earlier this year, "Dear You," a low-budget film shot entirely in the Chaoshan (Teochew) dialect of south China's Guangdong Province, won both critical acclaim and commercial success. Its rating on Douban, a Chinese review platform, rose to 9.3, the highest score for a Chinese film in the past decade, while its box office revenue exceeded 2 billion yuan (about 298 million U.S. dollars).
+Zhang Jingfen, a linguistics researcher at Peking University, observed that the use of dialect, rather than hindering the film's storytelling or limiting its appeal to wider audiences, has lent the story a stronger sense of authenticity, deepened its emotional resonance and offered viewers a more immersive experience of local culture.
+The film's success shows how cinema can bring out the cultural richness of dialects and give them new life. Technology is handing regional speech a louder microphone, keeping it alive and putting it in front of wider audiences.
+In August, an exhibition hall dedicated to preserving China's diverse language resources opened in Changsha, the capital of central China's Hunan Province. Through a range of digital exhibits, visitors can explore the country's linguistic diversity and experience the distinctive sounds of its many languages and dialects.
+At an interactive station, visitors can record themselves speaking in their own dialects, while AI transforms their voices into dynamic sound-wave visualizations in real time, making intangible sounds of speech visible.
+"Digital technologies are helping bring the findings of language preservation research out of databases and into public cultural spaces," said Chen Xuliang, deputy Party secretary of the Hunan Museum, which hosts the exhibition hall.
+Technology, however, is doing more than making dialects accessible to the public. It is also putting creative tools into people's hands, giving them a more active role in sharing and revitalizing their local language.
+A shining example is the growing popularity of AI-generated micro-dramas featuring regional dialects. By lowering barriers to video production, AI tools have made it easier for creators to develop content in the dialects they know best, bringing more regional voices into the digital spotlight.
+Some have even gone further. Li Chenhao, a Wenzhou native, developed an AI assistant in the Wenzhou dialect on his own, handling the process from building the underlying technical framework to designing the user interface.
+"I expect this product to bring family members closer and preserve the Wenzhou dialect as part of our local cultural heritage," he said.
+Looking ahead, Li sees cultural tourism as a promising area for his product. He hopes to see it integrated into tourist attractions and museums, adding a distinctly local flavor to the visitor experience. ■
