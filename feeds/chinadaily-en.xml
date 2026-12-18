@@ -7,44 +7,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:24:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:24:17 +0000</lastBuildDate>
     <item>
-      <title>Advanced tech driving healthcare for elderly</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b247cf2e4b03ebf851a2fb9.html</link>
+      <title>Chinese advances selected for Science's 2026 breakthroughs</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24a383e4b03ebf851a3183.html</link>
       <description>Published: 2026-12-18
 
-Advanced technologies, including artificial intelligence and wearable devices, are transforming how China's elderly access health information and services, helping to alleviate structural shortages in elderly healthcare as the country undergoes a demographic transition.
-A new report released by the China Research Center on Aging on Thursday highlights the potential of AI to improve elderly healthcare. It notes that older people face long-term, complex and dynamic health issues that require continuous monitoring and management, while AI can enhance elderly care through advanced data collection and analysis.
-The report said AI-driven "silver healthcare" has gradually moved from concept to practice, with products now available and applications being used in real-world scenarios. AI technology has significantly changed how older people access health information and consultation services, providing strong support for the country in proactively addressing population aging.
-According to an online survey conducted from August to October this year, 44.33 percent of respondents chose AI applications for preliminary consultations before visiting a hospital, while roughly 58 percent still preferred to seek hospital treatment when they felt unwell.
-The report cited Ant Afu, an AI-powered health consultation application developed by technology company Ant Group, as an example. The application had about 150 million users as of September this year, with daily visits reaching 20 million. About a quarter of its users are elderly people.
-According to the report, older people who are relatively younger, have higher levels of education or possess greater digital literacy are more likely to accept and prefer health information provided by AI.
-"Elderly people with lower levels of education face 'technical' barriers, such as not knowing how to download AI health applications or use them. Those with higher levels of education, however, are more concerned about the credibility of AI, such as whether it can provide accurate answers," the report said.
-The report also found that AI health applications have helped alleviate health-related anxiety and reduce hospital visits among older people. Those with higher levels of education are also better equipped to use these tools to manage their emotions and acquire health knowledge.
-Wang Xinguo, a 58-year-old resident of Hangzhou, Zhejiang province, is proficient in using AI tools and applications to address his back pain and seek advice on raising his granddaughter.
-"It's very convenient. AI can help analyze my medical test results and health checkup reports and provide quick suggestions," he said.
-However, the digital divide remains a challenge for disadvantaged elderly groups as AI becomes increasingly integrated into healthcare, the report said. It called for greater efforts by authorities to improve older people's digital literacy, including through regular training sessions and lectures on how to use AI applications.
-The report also recommended that authorities take proactive steps to establish a dedicated "silver healthcare" database, with strict safeguards for personal information. Such a database could enable AI applications to provide health warnings and recommendations based on accurate data while preventing privacy breaches.
-Cui Wei, an associate professor at the School of Government and Public Affairs of the Communication University of China, said at a conference in Beijing on Thursday that he hoped AI-powered health products and services would become more elder-friendly by better addressing the actual needs of older people.
-He also stressed the importance of narrowing the digital divide among the elderly and strengthening oversight of high-tech products through the establishment of relevant standards and regulations.
-chengsi@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b247cf2e4b03ebf851a2fb9.html</guid>
-    </item>
-    <item>
-      <title>AI's revolution in math named Science's Breakthrough of Year</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html</link>
-      <description>Published: 2026-12-18
-
-LOS ANGELES -- Science magazine on Thursday named AI's transformational impact on mathematics as the 2026 Breakthrough of the Year.
-Among the nine runner-up breakthroughs, two involved advances by Chinese research teams: new evidence from China's BESIII experiment supporting the existence of the glueball, a subatomic particle made entirely of gluons; and the development of the first nuclear clocks by independent teams in Europe and China.
-AI has now arrived at the frontier of mathematical research, the magazine noted. "Although impressive results came thick and fast from the year's beginning, September marked the start of a blizzard of landmark proofs," the magazine said.
-On Nov 20, AI accomplished something "few humans thought possible": solving the Riemann hypothesis, widely considered math's greatest mystery, which had stood unproved for 167 years. The solution was announced by Anthropic in-house mathematician Levent Alpöge in a four-page post on his personal website, according to the magazine.
-Beyond the Riemann hypothesis, AI systems made a series of notable advances in mathematics this year. OpenAI claimed to have solved the Navier-Stokes problem, one of seven Millennium Prize Problems, and dumped 722 AI-generated mathematical manuscripts onto the internet in a single evening.
-OpenAI and Anthropic also independently reported a refutation of the exponential time hypothesis, a 27-year-old pillar of theoretical computer science, among other advances.
-The magazine noted, however, that it remains unclear how many of these results will withstand scrutiny. OpenAI withdrew three manuscripts within one day of its paper dump. With Riemann, the AI's world-changing insight was buried in 17 million lines of a programming language known as Lean, requiring time for mathematicians to digest and scrutinize.
-"AI seems poised to change the future of science in far-reaching and unpredictable ways," the magazine said.
-Other runner-up breakthroughs named by Science this year covered a wide range of fields, including medicine, neuroscience, physics, climate science, astronomy and human evolution.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html</guid>
+Two scientific achievements by Chinese research teams have been selected for Science's 2026 breakthroughs, as the magazine announced its annual list of the top 10 scientific breakthroughs on Thursday. AI's revolution in mathematical research was named as the 2026 Breakthrough of the Year.
+The Chinese entries are recognized for breakthroughs in glueball research and nuclear optical clocks.
+In July, the Chinese-led BESIII Collaboration discovered that the decay pattern of the candidate particle X (2370) deviates from what is expected of particles containing quarks. The finding provides crucial evidence that X (2370) is a glueball — a subatomic particle made entirely of gluons — which deepens scientists' understanding of strong interactions.
+Also recognized, was the development of the world's first two operating nuclear clocks by independent teams in Beijing and Vienna, marking a major milestone in timekeeping. The clock, built by a Chinese team led by Ding Shiqian at Tsinghua University and relying on thorium-229 nuclear energy level transitions, is about six times as stable as the one in Vienna, according to papers published in Nature. Because atomic nuclei are less susceptible to external disturbances, nuclear optical clocks are expected to surpass conventional atomic clocks in precision while offering a simpler structure.
+For its Breakthrough of the Year, Science highlighted a flurry of landmark AI claims in mathematics, including reported solutions to the Riemann hypothesis and the Navier-Stokes problem, as well as a refutation of the exponential time hypothesis. In a short span of time, AI has driven substantial progress in solving long-standing research challenges.
+However, the magazine noted that it remains unclear how many of these results will withstand scrutiny. "AI seems poised to change the future of science in far-reaching and unpredictable ways," the magazine said.
+Other runner-up breakthroughs this year spanned medicine, neuroscience, physics, climate science, astronomy, and human evolution.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24a383e4b03ebf851a3183.html</guid>
     </item>
     <item>
       <title>Making China easier to explore and experience</title>
@@ -94,31 +70,123 @@ For Zhang, the idea is to take the appeal of a permanent theme park beyond its o
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b248211e4b03ebf851a2fca.html</guid>
     </item>
     <item>
-      <title>Quake-hit residents moving into prefab units</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b2482bce4b03ebf851a2fd6.html</link>
+      <title>Galactic Energy carries out flight test of reusable rocket model</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24e22ae4b03ebf851a328b.html</link>
       <description>Published: 2026-12-18
 
-With nighttime temperatures falling below -10 C in the mountainous areas of Huining, Gansu province, residents displaced by a magnitude-5.8 earthquake are moving from tents into prefabricated shelters as construction teams work around the clock to provide safer and warmer accommodation.
-The earthquake struck Huining at 5:13 am on Monday, killing 60 people in Gansu and two in the neighboring Ningxia Hui autonomous region.
-"Everything was ready when my wife and I moved in at 7 pm on Wednesday. The water and electricity were connected, and the house and stove were sturdy," said Wang Zhi, a resident of Xiejiacha village.
-Wearing a light sweater indoors, he added: "The bedding and quilts are good, too. It's warm inside. We can stay here comfortably."
-By 9 pm on Wednesday, all 103 shelters at the site had been erected, with safety inspections and finishing work underway, local authorities said. Coal stoves had been lit, and daily necessities were being delivered.
-In Liujiacha village, another quake-hit area, 95 prefabricated shelters had been installed by noon on Thursday, providing accommodation for 32 people from 14 households, said Wang Nan, deputy head of Laojunpo township.
-The estimated demand currently stands at about 200 units, she said, adding that more might be needed if residents require additional space for relatives visiting during the upcoming Spring Festival.
-Construction has been progressing rapidly. Lyu Ningyang, head of the general affairs department at China Anneng Construction Group's Nanchang base, said his team was assembling 62 folding shelters at the site.
-Each unit, measuring 3 by 6 meters, takes about six to 10 minutes to assemble, provided all components are on site. A crane unfolds the sides, and workers then secure the structure with bolts, he said.
-Wu Xiaojun, Communist Party of China secretary of Gansu province, called for construction to be accelerated without compromising quality. He said the shelters should meet residents' immediate needs for warmth and protection through the winter while also taking their potential longer-term use into consideration.
-Efforts are also being made to improve living conditions. The construction team has brought prefabricated portable toilets from its factory, said Qi Xiang, a staff member of Gansu Road and Bridge Construction Group.
-Electricity connections are being installed alongside shelter construction, with each unit connected as soon as it is completed. State Grid Gansu Electric Power Co said it had also equipped all eight centralized resettlement sites with generators and emergency lighting to support heating and other essential needs.
-Following the earthquake, central authorities allocated more than 14,000 relief items to Gansu and Ningxia and coordinated the provision of more than 2,400 prefabricated shelters. On Wednesday, another 500 shelters were allocated to Gansu by central authorities, while charitable organizations pledged a further 500.
-The safety of temporary resettlement sites is also a key concern. Wu stressed that sites should be carefully selected to minimize geological disaster risks.
-Li Wenbo, director of the science and technology and public services department of the Gansu Earthquake Agency, said site planning should take into account the geological conditions in Huining, where loess terrain is vulnerable to slope instability. Heavy rain or melting snow can saturate loess soil, increasing the risk of slope failure.
-He also stressed the importance of reserving emergency access and evacuation routes to ensure that fire engines, ambulances and construction cranes can reach the sites.
-As reconstruction progresses, the earthquake agency will provide technical support for site safety assessments and seismic design requirements for rebuilt homes, Li said.
-An elderly resident surnamed Li, who has moved into a shelter in Liujiacha village, said the accommodation was warmer than a tent. His family plans to stay in the temporary shelter through the winter and rebuild their home when spring arrives.
-Wu Yuexuan contributed to this story.
-Contact the writers at huyumeng@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b2482bce4b03ebf851a2fd6.html</guid>
+Galactic Energy, a Beijing-based private rocket maker, conducted a successful flight test of the technology demonstrator of its Pallas 1 liquid-propellant reusable rocket model on Friday morning.
+The 15.17-meter booster, named HN-6, lifted off at 11:03 am from the company's launch site in the Inner Mongolia autonomous region.
+After liftoff, the test vehicle executed a series of pre-programmed maneuvers in sequence: program turn, low-thrust deceleration, grid fin deployment, engine shutdown and unpowered coasting.
+After climbing to an altitude of about 5 kilometers, it reached the apex of its trajectory and began free fall.
+The engine then re-ignited with continuous thrust modulation. Seconds before touchdown, the landing legs were deployed, and reverse thrust from the engine enabled a steady constant-speed descent.
+The vehicle landed precisely and smoothly on Galactic Energy's recovery landing pad, registering a landing accuracy of 1.72 meters.
+All preset technical verification targets were fulfilled, marking a complete success for the mission, according to the company.
+Galactic Energy said that the HN-6 serves as the flight test platform for validating key vertical recovery technologies for the Pallas 1's first-stage booster.
+Measuring 3.35 meters in diameter, the vehicle has a liftoff weight of 46 metric tons. Its main propulsion system is a single 50-ton-thrust CQ-50T deep-throttling engine burning with liquid oxygen and kerosene. The engine is capable of multiple restarts, two-dimensional nozzle gimballing and wide-range thrust adjustment.
+Since the beginning of this year, China has notched pivotal milestones in reusable rocket technology, with State-backed and commercial programs advancing parallel recovery pathways to meet surging demand for rockets to deploy large-scale satellite networks.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24e22ae4b03ebf851a328b.html</guid>
+    </item>
+    <item>
+      <title>Can AI-assisted design bring fresh ideas to rural industries?</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24f429e4b03ebf851a32ea.html</link>
+      <description>Published: 2026-12-18
+
+As AI develops at an unprecedented pace, some worry that traditional rural industries may struggle to keep up with the digital transformation. But can AI also open up new opportunities for rural development?
+In this interview, Wang Xiaoxin, the deputy Party secretary of the Academy of Arts &amp; Design at Tsinghua University, shares insights from rural practices in Beijing's Pinggu district. AI can expand the creative possibilities of rural industries, but it cannot replace the human and cultural values rooted in local traditions. Good design should respond to the real needs of rural communities and industries, while making thoughtful use of AI to explore new ways of bringing art and creativity into rural development.
+What do you think about the role of AI in advancing rural vitalization? Share your thoughts in the comments.
+(Reporter: Fu Xiaoya; Interns: Tang Shi and Jiang Linkun; Coordinator: Du Juan)</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24f429e4b03ebf851a32ea.html</guid>
+    </item>
+    <item>
+      <title>Xi calls for solid steps to advance all-around rural vitalization</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24b0b3e4b03ebf851a31bc.html</link>
+      <description>Published: 2026-12-18
+
+BEIJING -- The annual central rural work conference was held from Thursday to Friday in Beijing, mapping out priorities for the country's rural work in 2027.
+Prior to the conference, a meeting of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee put forward requirements for the conference and work related to agriculture, rural areas and farmers.
+Xi Jinping, general secretary of the CPC Central Committee, Chinese president and chairman of the Central Military Commission, made an important instruction on the work.
+Efforts should be made to cement the foundation of agricultural and rural development and take solid steps to advance all-around rural vitalization, Xi said in the instruction.
+It is imperative to ensure stable production and supply of grain and other major agricultural products and enhance the capacity for agricultural disaster prevention, mitigation and relief, he said.
+He also stressed the need to consolidate and expand achievements in poverty alleviation and make regular assistance more effective, as well as to expand channels for rural residents to steadily increase their incomes.
+Xi also underlined efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in.
+Xi's instruction was delivered and studied at the conference, which also discussed a draft guideline on continuously cementing the foundation for agricultural and rural development and taking solid steps to advance all-around rural vitalization.
+Chinese Premier Li Qiang, also a member of the Standing Committee of the Political Bureau of the CPC Central Committee, attended and addressed the conference.
+The conference stressed the need to ensure a stable supply of grain and other major agricultural products, and to strengthen oversight of agricultural product quality and safety.
+Efforts must be sustained to consolidate and expand achievements in poverty alleviation and prevent any large-scale lapse or relapse into poverty, according to the conference.
+The conference called for developing modern agriculture, revitalizing the seed industry, strictly safeguarding the red line of 1.8 billion mu (120 million hectares) of arable land, upgrading aging reservoirs, and improving farmland irrigation and water conservancy infrastructure.
+China will advance the pilot work of extending rural land contracts by an additional 30 years upon the expiration of the second-round contracts in a prudent and orderly manner, said the conference.
+More efforts should be made to increase farmers' incomes and tap the potential for income growth across the entire agricultural value chain. Rural development should be advanced with a focus on urban-rural integration, according to the conference.
+The conference also called for strengthening and improving rural governance, steadily advancing rural reforms, and encouraging more talent, capital and technology to flow into rural areas.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24b0b3e4b03ebf851a31bc.html</guid>
+    </item>
+    <item>
+      <title>Reshaping the Yangtze River — Moving mountains for ships?</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b2485b4e4b03ebf851a3022.html</link>
+      <description>Published: 2026-12-18
+
+Reshaping the Yangtze River — Moving mountains for ships?
+By Li Siyue | China Daily
+Updated: 2026-12-18 09:00
+Share - WeChat
+Where mountains stand today, massive ships will sail tomorrow. At the Three Gorges, China is carving a new waterway out of solid rock. What does it take to turn mountains into a shipping route?</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b2485b4e4b03ebf851a3022.html</guid>
+    </item>
+    <item>
+      <title>Test your knowledge of Chinese cuisine and win prizes in online quiz</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b2512c9e4b03ebf851a335c.html</link>
+      <description>Published: 2026-12-18
+
+How well do you know Chinese food? From regional specialties and seasonal food customs to dining etiquette and the stories of Chinese cuisine overseas, are you ready to put your knowledge to the test?
+Chinese Culturepedia, an English-language knowledge platform for Chinese culture, has launched an online quiz titled "Chinese Cuisine &amp; Food Culture Quiz" to celebrate the successful inscription of Chinese cuisine on UNESCO's intangible cultural heritage list and to promote Chinese food culture.
+The quiz is available through WeChat mini-program, where participants can log in with just one click and start answering questions.
+Featuring 200 questions in both Chinese and English, the quiz covers a wide range of topics. Questions explore everything from seasonal food traditions associated with the 24 solar terms and distinctive regional flavors to traditional dining etiquette and the global spread of Chinese cuisine. Each round randomly selects five bilingual questions, allowing participants to expand their knowledge of Chinese food culture while practicing English.
+How to take part?
+Participation is simple and involves three steps:
+1. Scan the QR code or click the link to log in and enter the quiz page.
+2. Each participant gets three rounds per day as a baseline. Additional rounds can be earned by sharing the quiz on WeChat and inviting friends to take part.
+3. Participants who answer at least three questions correctly get an instant chance to win prizes, including gift vouchers. They can also earn points through answering questions, daily log-ins, sharing the quiz, and inviting friends to join. Accumulated points can be used to unlock three tiers of mystery prize boxes.
+What can you win?
+Prizes include smartphones, tablet computers, headphones, and China Daily cultural and creative products, among others.
+The top 10 participants on the points leaderboard will also have a chance to compete for prizes worth up to 10,000 yuan (roughly $1,500).
+The activity runs until midnight on Jan 1, 2027. Scan the QR code now and put your Chinese food knowledge to the test. Invite your friends to join the challenge and find out who among you is the ultimate Chinese food expert!</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b2512c9e4b03ebf851a335c.html</guid>
+    </item>
+    <item>
+      <title>Musk's posts show China's green surge</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24aaa9e4b03ebf851a31a6.html</link>
+      <description>Published: 2026-12-18
+
+Elon Musk just pushed back on the "China runs on coal" narrative with several posts on X.
+He reposted a chart showing China's new power generation is overwhelmingly solar and predicted China's solar output will surpass coal within three to four years.
+China's green energy doesn't just power China, it also contributes to providing clean, reliable, and affordable energy for the entire world. China has expressed a readiness to work with everyone to build a cleaner, greener planet.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24aaa9e4b03ebf851a31a6.html</guid>
+    </item>
+    <item>
+      <title>Experts laud Xi's economic message at G20</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html</link>
+      <description>Published: 2026-12-18
+
+Economists, policy experts and business figures have welcomed President Xi Jinping's call at the G20 Miami Summit for greater international cooperation and economic growth that improves people's lives.
+They see stronger partnerships, particularly between China and the United States, as beneficial to the world.
+While addressing the first session of the summit on Monday, Xi called on G20 members to build an open world economy, support the multilateral trading system, strengthen connectivity, and promote trade and investment liberalization and facilitation.
+David Firestein, president of the George H. W. Bush Foundation for US-China Relations, said Xi's emphasis on improving people's well-being would resonate particularly with US citizens and others coping with rising consumer prices.
+"In the end, governments should be focused on improving people's lives; that has to be the bottom-line metric of success of any government or multilateral group," he said.
+Drawing on his experience of working on international trade for the US, including within the Asia-Pacific Economic Cooperation framework, Firestein said Xi's vision of an open and inclusive environment for global growth was the right direction for the world economy.
+He said it is important to move away from protectionist policies and return to a rules-based trading system, and that governments must do more to help vulnerable workers adjust to changing economic conditions.
+Sourabh Gupta, a senior fellow at the Institute for China-America Studies in Washington, DC, said the global economy faces multiple risks, ranging from economic imbalances and unilateral tariffs to export controls, restrictions on talent mobility and safety risks associated with artificial intelligence.
+"There is no silver bullet as such to resolve these challenges," he said. "Each has to be worked through systematically and in concert by the G20 countries."
+Jorge Arbache, a professor of economics at the University of Brasilia and former vice-minister and former chief economist at Brazil's Ministry of Planning, said that cooperation between the world's two largest economies could benefit not only the two countries but also the wider world.
+China's contribution to expanding productive capacity, employment and incomes in developing countries could generate new sources of global demand, including for Chinese goods, technologies and services, he said.
+Jack Midgley, principal consultant at Midgley &amp; Co and an adjunct associate professor in the Security Studies Program at Georgetown University, said Xi's focus on long-term global cooperation distinguished his remarks from those of other leaders.
+"Xi's remarks invited the leaders to elevate their dialogue and address the mechanisms and processes for building sustainable growth and peace," he said.
+Midgley said that building institutions and sustaining dialogue could facilitate cooperation in stimulating demand, developing energy infrastructure, applying AI and conducting joint sci-tech projects.
+Philip Hagan, a retired professor at Georgetown University and founder and principal of International Risk Management LLC, said that energy development and emerging technologies are promising areas for international cooperation.
+Hagan said China's achievements in clean energy development have placed the country in a position to help others, although the extent of that progress remains underappreciated in the US.
+He also pointed to China's open-source AI models as an example of how technological advances could be shared more widely.
+Given the rapid pace of technological change, Hagan said international cooperation on AI governance was particularly urgent. He also called for greater collective efforts to address climate change.
+May Zhou in Houston, Yifan Xu in Washington and Yang Gao in Toronto contributed to this story.
+liazhu@chinadailyusa.com</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html</guid>
     </item>
     <item>
       <title>China's pivotal global role in spotlight again</title>
@@ -151,134 +219,6 @@ Wang said China's diplomatic practice has shown that the country seeks internati
 Yifan Xu in Washington and Yang Gao in Toronto contributed to this story.
 mojingxi@chinadaily.com.cn</description>
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b246fdde4b03ebf851a2f75.html</guid>
-    </item>
-    <item>
-      <title>Yunnan's traditional, seasonal pork ribs stand the test of time</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b245ef0e4b03ebf851a2f56.html</link>
-      <description>Published: 2026-12-18
-
-For 36-year-old Yao Jianxin, winter in Lijiang, Yunnan province, does not begin with snow. It begins with a rack of cured pork ribs hanging in the mountain wind. The cold air draws out the ribs' moisture, deepening their fragrance as they slowly darken.
-Yao, who owns two cured pork rib hotpot restaurants in the city, said the tradition began as a way to preserve meat.
-Yunnan cured ribs, like Hungarian smoked ribs, are delicious in soups and stews. The Yunnan ribs, however, are winter salt-cured and air-dried, not usually smoked.
-Pork left over from the New Year's pig is salted and air-dried. Salt was once the only seasoning agent used, but today Yao also uses tsaoko, also known as Chinese black cardamom, and huajiao, or Sichuan peppercorn, to give the dish a fuller flavor.
-The ribs are cleaned with strong liquor, then rubbed with salt and seasonings and left to cure for about a week, depending on the weight of the meat. After that, the ribs are hung up to dry. In Lijiang, the whole process usually takes three to six months, depending on the weather, before the ribs are fully cured, Yao said.
-Even after drying, the work is not rushed. At Yao's restaurants, the ribs are chopped by hand with a cleaver rather than an electric saw.
-Before cooking, the ribs are soaked for almost 10 hours and then washed about five times. Next, they are brought to a boil and simmered over low heat for two hours.
-Yao's approach reflects her family background. Her father is from the Bai ethnic group, and her mother is from the Naxi ethnic group. Her parents started the family restaurant, where Yao has worked for about 13 years. Today, her goal is to carry on the tradition. "This is a local flavor rooted in local life," Yao said.
-She added that because Lijiang is located at a high altitude with strong sunlight, people there need more salt and oil than those in the plains, as they lose salt more quickly, especially in winter.
-Some customers find the dish too salty, or think that it takes too long to prepare. Many restaurants adjust the flavor to suit a wider market, but Yao refuses to do so.
-In Yunnan, the tradition of cured pork ribs is said to have been passed down for hundreds of years.
-In Lijiang, families make baba, a flatbread. When torn open and dipped into the broth, it soaks up the essence of the cured ribs. The simplest dip is chili powder. Many local tables go further, adding scallions and vinegar so that each bite of rib has a sharp, sour-spicy kick, and the flavor comes alive.
-Yao's restaurants have experimented with dry-pot and stir-fried versions, but she said she believes the hotpot is irreplaceable.
-"Cured pork ribs are the taste of time," she said. "If you make them quickly, they are no longer cured pork ribs. They are just something else with the same name."</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b245ef0e4b03ebf851a2f56.html</guid>
-    </item>
-    <item>
-      <title>Toymakers expand sector beyond children</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b248553e4b03ebf851a3017.html</link>
-      <description>Published: 2026-12-18
-
-Toymakers are stepping up competition for adult consumers in China, expanding beyond traditional playthings into home decoration, fashion accessories and lifestyle products, as they seek to tap growing demand for emotional fulfillment and personal expression.
-From Lego Group's buildable flower arrangements to Pop Mart International Group's preserved flowers collection featuring its popular characters, companies are increasingly targeting consumers who buy toys for themselves rather than children.
-The shift is opening new growth opportunities for an industry traditionally reliant on children and holiday spending.
-Global toy sales rose 8 percent to $123 billion in 2025, according to market researcher Circana's 2026 Global Toy Report in June. Toys for consumers aged 15 and older accounted for nearly 20 percent of the sales, with spending by this segment more than doubling since 2020.
-"Play has expanded beyond childhood into a form of entertainment, creativity, and connection for all ages," said Frederique Tutt, global toys industry adviser at Circana.
-In China, adult consumers are also helping drive toy market growth, particularly in categories such as arts and crafts, and action figures, according to separate research from Circana in August.
-Beyond traditional play
-Collectibles and hobby-related products are driving growth in the toy industry globally, according to Circana. Consumers aged 12 and older accounted for the majority of the industry's sales growth. Sales of games and puzzles climbed 45 percent, fueled by demand for trading cards, while sales of building sets rose 17 percent, led by Lego's botanicals collection.
-Lego is expanding its portfolio of products targeting adults across categories, including art, motorsports, architecture, sports and nature, betting consumers will spend more on activities matching their personal interests.
-The Danish toymaker staged its Lego Bloom Exhibition at Shanghai's Tank Shanghai art center in October, showcasing its botanicals collection through large-scale installations, collaborations with artists and interactive building experiences.
-The exhibition, which attracted more than 250,000 visitors, forms part of a broader effort to position Lego products as both a creative activity and an element of everyday living.
-Julia Goldin, chief product and marketing officer of Lego Group, said the company has seen growing interest among adults in building products that reflect their passion, from cars and sports to flower arrangements.
-"Children will continue to be our priority, but we also have tremendous potential to unlock powerful moments of magical creation," Goldin said.
-Young adults, particularly in China, are increasingly looking for ways to make their everyday lives more joyful and purposeful, she said, creating opportunities for products that offer more than conventional entertainment.
-According to the Lego Group's 2026 Play Well Report, 72 percent of adults surveyed said creative activities made them feel calmer. The proportion rose to 91 percent when those activities were connected to their personal interests or hobbies.
-The company is adapting its retail formats to reach these consumers. In November, Lego opened a pop-up store at the TX Huaihai shopping center in Shanghai, featuring themed areas inspired by adult interests, lifestyle-oriented product displays and personalized building experiences.
-For Lego, which has more than 400 stores in over 120 Chinese cities, such initiatives offer a way to broaden its customer base while creating additional reasons for existing consumers to purchase its products.
-Vying for spending
-Chinese toymakers are pursuing similar opportunities, although their strategies rely more heavily on the emotional connections consumers develop with fictional characters.
-In November, Pop Mart launched its first preserved-flower collection, combining popular characters such as Labubu and Molly with floral arrangements, plush figures and jewelry-storage designs.
-The move takes the Beijing-based company into a category traditionally driven by occasions such as Valentine's Day, birthdays and anniversaries. By combining flowers with collectible characters, Pop Mart is seeking to extend demand beyond seasonal gifting into everyday decoration and self-purchases.
-The expansion reflects a broader shift in Chinese consumption, particularly among young adults, who are increasingly willing to spend on products that provide emotional comfort, companionship or a sense of identity.
-The country's so-called emotional economy exceeded 2.7 trillion yuan ($402.57 billion) in 2025 and is projected to reach 4.6 trillion yuan by 2029, according to market researcher iiMedia Research.
-Toymakers are competing for discretionary spending that might otherwise go toward fashion, home furnishings, entertainment or other lifestyle purchases.
-The convergence is also blurring the boundaries between toys and other consumer goods, allowing companies to develop new product categories around existing brands and intellectual property without necessarily having to acquire entirely new customers.
-Limits of collectible fever
-Despite the growing adult market, recent earnings suggest that demand for designer toys can be volatile, particularly for companies whose growth depends heavily on the popularity of individual characters.
-Pop Mart reported in October that its third-quarter group revenue fell between 45 and 50 percent from a year earlier, following growth of between 245 and 250 percent in the corresponding period of 2025.
-Revenue in China declined by between 25 and 30 percent, with online sales falling by between 45 and 50 percent, compared with a decline of between 5 and 10 percent in offline channels.
-The divergence suggests that physical retail has proved relatively resilient as online demand has cooled, highlighting the potential importance of in-store experiences in sustaining consumer engagement beyond short-lived purchasing trends.
-Overseas markets recorded steeper declines. Revenue in the Americas fell between 70 and 75 percent, while Asia-Pacific markets outside China recorded declines of between 65 and 70 percent.
-Nevertheless, Pop Mart is continuing to invest in its international retail network. The company announced on Dec 12 that it would open its first global flagship store in the United States on New York's Fifth Avenue on Dec 18.
-Rival Miniso Group Holding Ltd has also encountered challenges in its designer-toy business despite stronger performance in its broader retail operations.
-Revenue from the Miniso brand on the Chinese mainland increased 27.4 percent in the third quarter, while revenue at its designer-toy subsidiary Top Toy fell 12.5 percent to 503 million yuan.
-Chinese building-block toymaker Bloks Group, meanwhile, recorded growth in both revenue and profit in the first half of 2026, but its gross margin narrowed to 44.3 percent from 48.4 percent a year earlier. Its adjusted net profit margin also declined.
-The contrasting performances underscore the distinction between growing consumer interest in emotionally rewarding products and the ability of individual companies to consistently profit from that demand.
-For toymakers, expanding into lifestyle categories could help diversify revenue, reduce reliance on blockbuster products and encourage more frequent purchases. But it also brings them into competition with a much wider range of consumer brands.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b248553e4b03ebf851a3017.html</guid>
-    </item>
-    <item>
-      <title>Reshaping the Yangtze River — Moving mountains for ships?</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b2485b4e4b03ebf851a3022.html</link>
-      <description>Published: 2026-12-18
-
-Reshaping the Yangtze River — Moving mountains for ships?
-By Li Siyue | China Daily
-Updated: 2026-12-18 09:00
-Share - WeChat
-Where mountains stand today, massive ships will sail tomorrow. At the Three Gorges, China is carving a new waterway out of solid rock. What does it take to turn mountains into a shipping route?</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b2485b4e4b03ebf851a3022.html</guid>
-    </item>
-    <item>
-      <title>Hainan FTP achieves year of strong growth</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b247847e4b03ebf851a2fa1.html</link>
-      <description>Published: 2026-12-18
-
-Hainan has recorded strong growth in trade, business registrations and international passenger traffic since the launch of island-wide special customs operations a year ago, as the free trade port moves to further ease market access and expand its global business links.
-In the first 11 months of 2026, Hainan's goods trade rose 40.5 percent year-on-year to 343.5 billion yuan ($51.2 billion), while services trade grew 12.8 percent to 70.22 billion yuan. New business registrations and foreign-funded enterprise registrations increased by 46.4 percent and 22.3 percent, respectively, from the launch of customs operations through Nov 30.
-"Hainan FTP has entered a new stage of reform and opening-up," Wang Bin, head of the provincial Party committee's publicity department, said at a news conference on Thursday.
-At the heart of the changes is a more liberal tariff regime. The proportion of tariff lines eligible for zero-tariff treatment has expanded from 21 percent to 74 percent, with more than 12,000 entities qualified to benefit.
-Goods covered by zero-tariff policies totaled 38.64 billion yuan through Nov 30, up 34.2 percent year-on-year. Tariff exemptions for goods processed in Hainan and sold to the mainland have been applied across industries including food processing, medical devices and jewelry, with domestic sales of 1.03 billion yuan and tariff savings exceeding 61 million yuan.
-Hainan's policy and geographical advantages are also attracting manufacturers with international supply chains. The Hainan production subsidiary of Canada-based company Green Chocolate Works sources cocoa raw materials from Spain and Belgium, processes them further in Canada, and manufactures its products in Hainan.
-"Coming to Hainan, we are optimistic about the policy and locational advantages of the FTP, and we also hope to create products with local cultural characteristics," said Meng Xinli, the subsidiary's chairman.
-Efforts to ease market access extend beyond manufacturing. International beauty products could soon hit the shelves in Hainan at the same time as elsewhere in the world.
-Simplified entry
-Starting from Jan 1, a two-year pilot program approved by China's National Medical Products Administration will simplify the registration and filing requirements for imported cosmetics sold exclusively in Hainan's offshore duty-free stores.
-The program removes the requirement for proof that products have already been marketed in their country or region of origin, while maintaining product traceability and post-market supervision.
-Chang Xuezhen, head of logistics and customs clearance at Global Consumer Boutique (Hainan) Trading Co, said the company is already in talks with beauty brands to secure products for simultaneous global launches and exclusive duty-free debuts.
-The program targets a growing market. Offshore duty-free sales reached 31.59 billion yuan through Nov 30, up 9.9 percent year-on-year. Cosmetics sales increased 8.7 percent to 8.11 billion yuan in the first 10 months.
-Chen Hong, a tourist from Beijing, said that duty-free discounts combined with government coupons allowed her to purchase high-end products at affordable prices during a trip to Hainan in April.
-Alongside expanding trade and consumption, Hainan is strengthening its international transport links. The island has opened 103 international passenger and cargo air routes and 79 domestic and foreign trade container shipping routes. Meanwhile, its first China-Europe freight train departed on Tuesday.
-Zheng Jinran contributed to this story.
-chenbowen@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b247847e4b03ebf851a2fa1.html</guid>
-    </item>
-    <item>
-      <title>Experts laud Xi's economic message at G20</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html</link>
-      <description>Published: 2026-12-18
-
-Economists, policy experts and business figures have welcomed President Xi Jinping's call at the G20 Miami Summit for greater international cooperation and economic growth that improves people's lives.
-They see stronger partnerships, particularly between China and the United States, as beneficial to the world.
-While addressing the first session of the summit on Monday, Xi called on G20 members to build an open world economy, support the multilateral trading system, strengthen connectivity, and promote trade and investment liberalization and facilitation.
-David Firestein, president of the George H. W. Bush Foundation for US-China Relations, said Xi's emphasis on improving people's well-being would resonate particularly with US citizens and others coping with rising consumer prices.
-"In the end, governments should be focused on improving people's lives; that has to be the bottom-line metric of success of any government or multilateral group," he said.
-Drawing on his experience of working on international trade for the US, including within the Asia-Pacific Economic Cooperation framework, Firestein said Xi's vision of an open and inclusive environment for global growth was the right direction for the world economy.
-He said it is important to move away from protectionist policies and return to a rules-based trading system, and that governments must do more to help vulnerable workers adjust to changing economic conditions.
-Sourabh Gupta, a senior fellow at the Institute for China-America Studies in Washington, DC, said the global economy faces multiple risks, ranging from economic imbalances and unilateral tariffs to export controls, restrictions on talent mobility and safety risks associated with artificial intelligence.
-"There is no silver bullet as such to resolve these challenges," he said. "Each has to be worked through systematically and in concert by the G20 countries."
-Jorge Arbache, a professor of economics at the University of Brasilia and former vice-minister and former chief economist at Brazil's Ministry of Planning, said that cooperation between the world's two largest economies could benefit not only the two countries but also the wider world.
-China's contribution to expanding productive capacity, employment and incomes in developing countries could generate new sources of global demand, including for Chinese goods, technologies and services, he said.
-Jack Midgley, principal consultant at Midgley &amp; Co and an adjunct associate professor in the Security Studies Program at Georgetown University, said Xi's focus on long-term global cooperation distinguished his remarks from those of other leaders.
-"Xi's remarks invited the leaders to elevate their dialogue and address the mechanisms and processes for building sustainable growth and peace," he said.
-Midgley said that building institutions and sustaining dialogue could facilitate cooperation in stimulating demand, developing energy infrastructure, applying AI and conducting joint sci-tech projects.
-Philip Hagan, a retired professor at Georgetown University and founder and principal of International Risk Management LLC, said that energy development and emerging technologies are promising areas for international cooperation.
-Hagan said China's achievements in clean energy development have placed the country in a position to help others, although the extent of that progress remains underappreciated in the US.
-He also pointed to China's open-source AI models as an example of how technological advances could be shared more widely.
-Given the rapid pace of technological change, Hagan said international cooperation on AI governance was particularly urgent. He also called for greater collective efforts to address climate change.
-May Zhou in Houston, Yifan Xu in Washington and Yang Gao in Toronto contributed to this story.
-liazhu@chinadailyusa.com</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html</guid>
     </item>
   </channel>
 </rss>

@@ -7,35 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:23:06 +0000</lastBuildDate>
-    <item>
-      <title>Chinese AI video models roll out flurry of new releases; expert credit R&amp;D, application strengths</title>
-      <link>https://en.people.cn/n3/2026/1218/c90000-20530770.html</link>
-      <description>Published: 2026-12-18
-
-Chinese AI video models roll out flurry of new releases; expert credit R&amp;D, application strengths
-AI-generated image (People's Daily Online)
-Chinese artificial intelligence (AI) video models have rolled out a wave of new versions within a month — from ByteDance's Seedance 2.6 to Alibaba's HappyWan — aimed at professional film and advertising work and competing on length, speed and cost.
-Chinese experts said that the fast development stems from China's research and development (R&amp;D) and application strengths, with the country already home to a complete chain from models to tools to content. Tech companies can also quickly master new capabilities and turn them into a new industry standard, they noted.
-ByteDance unveiled Seedance 2.6 on Wednesday, calling it a full upgrade from Seedance 2.5, with more expressive camera movement and acting, a more cinematic feel in lighting and texture, and better alignment with complex briefs and directorial intent.
-The new version beat Seedance 2.5 on all six dimensions in six internal Elo evaluations, making it the most broadly capable and best-balanced state-of-the-art model in the world today, said the company.
-Seedance 2.6 is available in two versions to match varying quality and efficiency needs: a flagship edition supporting 720P, 1080P and native 4K for higher-spec visuals and professional output, and a Flash edition supporting 720P and 1080P for lightweight, high-frequency everyday creation and fast iteration. The model API will be released soon.
-Ahead of ByteDance, four Chinese AI video model vendors released new models, with performance upgrades targeting professional film and advertising scenarios.
-On November 25, Sand.ai launched MAGI-2, a next-generation video-generation model supporting native 30-second 1080P video and audio generation, and it pledged to release the model weights as soon as possible.
-On December 8, Alibaba released HappyWan, its next-generation video-generation model, with upgrades across generation length, all-round reference, visual texture, multilingual adaptation and precise editing.
-According to Alibaba, the new model can turn out a 45-second video in one pass, versus a 30-second ceiling for previous models, and accept up to 70 inputs — 50 images, 10 videos and 10 audio clips.
-Kuaishou and AISphere released new video models back-to-back on Monday and Tuesday. Kuaishou's Kling opened a 4.5 preview to members, also touting 45-second generation, while AISphere launched PixVerse V7, highlighting speed and pushing clip length to 60 seconds.
-"This marks a concentrated cashing-in of the supply capability of Chinese AI generation models. The country already has a complete chain from models to tools to content, though a stable profit loop has yet to emerge," Tian Feng, former dean of SenseTime's Intelligence Industry Research Institute, told the Global Times on Thursday.
-Tian said that the pace of product iteration and upgrading has accelerated. For instance, Alibaba was first to hit 45 seconds on December 8. Kling matched it few days later, and AISphere opened a 60-second test mode later. "These tech companies can quickly catch up on the new capabilities, turning them into the new industry standard," Tian noted.
-Tian attributed the rapid iteration to China's advantages in R&amp;D as well as application, which include efficient use of computing power, frequent real-world scenario training, and products that actually sell.
-ByteDance CEO Liang Rubo said that Seedance uses chips designed five years ago for search and recommendation, which require no high-bandwidth memory and cost $30 each.
-"If other Chinese tech firms can copy the approach, high-end chip restrictions will weigh less on video generation than on large-language models," Tian said.
-Besides, the micro-drama boom has also provided high-intensity real-world training, the expert said.
-In the first 10 months of this year, nearly 550,000 micro-dramas went online in China, more than 94 percent of them AI-made, or about 1,800 a day on average. "These clients have short turnaround times and lots of shots, so problems surface fast and products get fixed rapidly," Tian said.
-More importantly, Chinese video models have become production tools for the world. In the latest image-to-video leaderboard from third-party evaluator Artificial Analysis, Chinese AI companies hold four of the top five spots: Alibaba's HappyWan shot to No.1 globally with an Elo score of 11686, while PixVerse V7 ranked second.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530770.html</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 11:22:42 +0000</lastBuildDate>
     <item>
       <title>When the Hongqi limousine drives onto the center of the world stage: Global Times editorial</title>
       <link>https://en.people.cn/n3/2026/1218/c90000-20530668.html</link>
@@ -61,6 +33,19 @@ Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530668.html</guid>
     </item>
     <item>
+      <title>Clued-in | Japan's rising defense spending brings growing risks</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530943.html</link>
+      <description>Published: 2026-12-18
+
+Clued-in | Japan's rising defense spending brings growing risks
+Cartoon by Ma Hongliang
+Japanese Prime Minister Sanae Takaichi said on Dec. 11 that the country's defense spending would total around 66.3 trillion yen (about $411 billion) over the five years starting in fiscal 2027 — up 54 percent from the current five-year budget of roughly 43 trillion yen.
+Japan's economic recovery is already under pressure. Pushing through a sharp rise in defense spending will squeeze funding for areas like education and health care.
+Higher military spending points to growing military ambitions. Japan is ignoring budget strain and shifting more money toward defense. In the end, the public will pay the price for military expansion and war preparations. Japan's push for remilitarization sends a dangerous signal. The international community must stay vigilant and stand firmly against such moves.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530943.html</guid>
+    </item>
+    <item>
       <title>Hainan FTP sees strong trade growth one year after island-wide customs operations</title>
       <link>https://en.people.cn/n3/2026/1218/c90000-20530658.html</link>
       <description>Published: 2026-12-18
@@ -78,6 +63,39 @@ International businesses are also stepping up their presence in Hainan. By Nov. 
 Wang Bin, director of the Publicity Department of the Communist Party of China Hainan Provincial Committee, said the province would continue working toward its strategic goal of making the Hainan FTP a major gateway for China's opening-up in the new era, contributing to the country's broader efforts to foster new development dynamic through higher-standard opening up.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530658.html</guid>
+    </item>
+    <item>
+      <title>China's top political advisor to visit Vietnam, Cambodia</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530856.html</link>
+      <description>Published: 2026-12-18
+
+Home&gt;&gt;
+		
+China's top political advisor to visit Vietnam, Cambodia
+ (Xinhua) 10:54, December 18, 2026
+BEIJING, Dec. 18 (Xinhua) -- China's top political advisor Wang Huning will visit Vietnam and Cambodia from Dec. 20 to 23, a spokesperson of the International Department of the Communist Party of China (CPC) Central Committee announced on Friday.
+Wang, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and chairman of the National Committee of the Chinese People's Political Consultative Conference, will lead a CPC delegation to Vietnam and Cambodia to pay official goodwill visits at the invitation of the Communist Party of Vietnam and Cambodian People's Party, according to the spokesperson.
+(Web editor: Zhong Wenxing, Liang Jun)
+		About People's Daily Online |  Join Us | Contact Us
+		
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530856.html</guid>
+    </item>
+    <item>
+      <title>China holds central rural work conference</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530894.html</link>
+      <description>Published: 2026-12-18
+
+China holds central rural work conference
+BEIJING, Dec. 18 (Xinhua) -- The annual central rural work conference was held from Thursday to Friday in Beijing, mapping out priorities for the country's rural work in 2027.
+Prior to the conference, a meeting of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee put forward requirements for the conference and work related to agriculture, rural areas and farmers.
+Xi Jinping, general secretary of the CPC Central Committee, Chinese president and chairman of the Central Military Commission, made an important instruction on the work.
+Efforts should be made to cement the foundation of agricultural and rural development and take solid steps to advance all-around rural revitalization, Xi said in the instruction.
+It is imperative to ensure stable production and supply of grain and other major agricultural products and enhance the capacity for agricultural disaster prevention, mitigation and relief, he said.
+He also stressed the need to consolidate and expand achievements in poverty alleviation and make regular assistance more effective, as well as to expand channels for rural residents to steadily increase their incomes.
+Xi also underlined efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530894.html</guid>
     </item>
     <item>
       <title>"China's country music" finds new audiences with renewed glamour</title>
@@ -161,76 +179,62 @@ Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530677.html</guid>
     </item>
     <item>
-      <title>Clued-in | Who does the U.S. ban on Chinese cars really protect?</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530462.html</link>
-      <description>Published: 2026-12-17
+      <title>Addressing global economic headwinds through open cooperation</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530950.html</link>
+      <description>Published: 2026-12-18
 
-Clued-in | Who does the U.S. ban on Chinese cars really protect?
-The U.S. House of Representatives passed the Connected Vehicle Security Act, which seeks to ban imports of Chinese automobiles, on Dec. 9. Though justified on the grounds of "safeguarding national security" and "protecting U.S. manufacturing," the bill is yet another protectionist move by Washington.
-Using "national security" as a pretext to suppress foreign companies is nothing new for the United States. In July, the U.S. Federal Communications Commission added foreign-made power inverters and advanced robotics to its so-called "Covered List," citing national security risks. U.S. media reports said the move was aimed at countering fierce competition from Chinese robotics manufacturers.
-Over the years, Washington has pressured Japan into a semiconductor agreement, broken up France's Alstom, placed more than 1,000 Chinese companies on sanctions lists, and imposed additional tariffs on steel and aluminum from the European Union and other countries and regions. There have been countless instances of the U.S. concocting pretexts such as "national security," "overcapacity" and "trade imbalances" to impede other countries' technological and economic development.
-In fact, tariffs exceeding 100 percent and existing restrictions on connected vehicles have already kept most Chinese cars out of the U.S. market, leaving the bill with little additional impact on vehicle imports. Its main effect is to write into law restrictions that any administration could otherwise adjust, entrenching them over the long term and making protectionism less subject to election cycles.
-Republican Sen. Bernie Moreno likened China's auto industry to "fentanyl" that is sickening the U.S. auto sector. The underlying argument is that shielding U.S. automakers from Chinese competition will give them a "safe" environment in which to transform. However, an article in Foreign Affairs said that Chinese companies are increasingly leading the world in many industries, and shutting them out would only keep U.S. companies and consumers from accessing the technological frontier.
-Politico reported on Dec. 7 that the ban is protectionism with a twist because the U.S. doesn't have much of a plan to compete in the electric vehicle market. The report quoted a senior Wall Street banker as saying that there's no economic incentive for U.S. companies to catch up.
-Meanwhile, the average price of a new car in the U.S. is approaching $50,000. A September report by Dave Cantin Group, an automotive mergers and acquisitions (M&amp;A) advisory company, found that 51 percent of U.S. consumers would consider buying a Chinese car. Among consumers under 35, the figure rose to 77 percent.
-So who does U.S. protectionism really protect? Perhaps it serves only the short-term interests of a few.
+Addressing global economic headwinds through open cooperation
+Miami, renowned for its dynamic climate and cosmopolitan character, hosted the 21st G20 Summit from Dec. 14 to 15. Delegates and observers alike hope all parties will work together to navigate prevailing economic headwinds and promote strong, sustainable, balanced, and inclusive growth.
+Currently, global economic growth remains sluggish. In its latest World Economic Outlook, the International Monetary Fund (IMF) projects global economic growth to slow from 3.5 percent in 2025 to 3.1 percent in 2026.
+Photo shows a banner for the 21st G20 Summit hung along a road near the venue of the event in Miami, the U.S. (People's Daily/Xiao Yi)
+Compounding factors such as geopolitical tensions, energy market volatility, and escalating tariff barriers continue to weigh on the global economy. Meanwhile, rapid advancements in artificial intelligence are stimulating cross-border trade and investment, even as they introduce fresh regulatory and structural challenges.
+Global challenges can only be tackled through coordinated efforts. The 33rd APEC Economic Leaders' Meeting held in November in Shenzhen, south China's Guangdong province, offered an example of working together to promote development.
+The 75 major outcomes delivered in the 2026 APEC "China Year" have built momentum for regional cooperation. Stakeholders now look to the G20 to translate this regional progress into broader global action.
+Since 2013, Chinese President Xi Jinping has attended or chaired G20 summits on multiple occasions. Always keeping the broader development of the global economy in mind, he has put forward ideas to help address major real-world issues facing global development and improve global economic governance, winning widespread recognition from the international community.
+In 2016, the G20 Hangzhou Summit put the issue of development front and center of the global macro policy framework for the first time. A Canadian scholar said the event set the direction for G20 cooperation.
+At the 2017 G20 Summit in Hamburg, Germany, President Xi delivered an important speech on the state of the global economy. A former German government official said the speech is of great practical relevance even today.
+At the 2022 G20 Summit in Bali, President Xi called for more inclusive, beneficial to all, and more resilient global development. A former speaker of the People's Representative Council of Indonesia said that China's efforts to promote practical cooperation have brought real benefits to people in many countries.
+Photo shows the Cirata floating solar plant built by a Chinese company in Indonesia. (Photo/Zhang Yizhou)
+China's proposals have resonated widely, primarily because they stem from its own development experience and match what the world needs for growth.
+China has worked with partners to make the pie of global common development even bigger. In the first 11 months of 2026, China's total imports and exports of goods reached 49.8 trillion yuan (about $7.43 trillion), up 20.8 percent year on year.
+The country has offered broad opportunities through its large consumer market. It has hosted the China International Import Expo (CIIE) for nine consecutive years and has expanded its zero-tariff treatment to cover all 53 African countries with which it has diplomatic ties.
+As AI, new energy, and the digital economy continue to grow, technological innovation and industrial upgrading are opening up new room for global economic growth.
+Embarking on the 15th Five-Year Plan period (2026-2030), China is expanding high-standard opening-up and steadily advancing high-quality development. Bringing new opportunities to the world through its own development, China is making real contributions to global growth and prosperity.
+Open cooperation aligns with the trend of history and has proven vital to the G20's success. That is especially clear in Miami.
+The Port of Miami has established friendly cooperation with Xiamen Port and Qingdao Port in China, and China is its largest source of containerized imports.
+A China-Europe freight train laden with goods departs from Xi'an International Port Station in Xi'an, northwest China's Shaanxi province, for Duisburg, Germany, Sept. 3, 2026. (Photo/Yang Jinglong)
+In October 2025, students and teachers from schools in Miami, including the Diamond Minds Transformational Leadership Academy, visited China under the "50,000 in Five Years" initiative, developing a strong interest in and genuine affection for Chinese culture.
+Busy trade exchanges and close people-to-people ties show that friendly cooperation is the shared aspiration of people in both countries.
+The "50,000 in Five Years" initiative aims to invite 50,000 young Americans to China for exchange and study programs over five years.
+The gathering in Miami offers a clear view of where the global economy is headed. The international community hopes the G20 will stay true to its original aspiration of unity and cooperation, ensure that its policies and actions are mutually reinforcing, and bring real benefits and confidence to the world through open cooperation.
+Related Stories
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530462.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530950.html</guid>
     </item>
     <item>
-      <title>China adds 20 countries to visa-free program for Hainan</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530633.html</link>
-      <description>Published: 2026-12-17
+      <title>Xi calls for solid steps to advance all-around rural revitalization</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530983.html</link>
+      <description>Published: 2026-12-18
 
-Home&gt;&gt;
-		
-China adds 20 countries to visa-free program for Hainan
- (Xinhua) 16:43, December 17, 2026
-BEIJING, Dec. 17 (Xinhua) -- China on Thursday announced the addition of 20 countries, including Moldova and Laos, to its visa-free program for Hainan, home to the world's largest free trade port by area.
-The move came ahead of the first anniversary of the launch of island-wide special customs operations in Hainan Free Trade Port in the southern province.
-(Web editor: Xue Yanyan, Liang Jun)
-		About People's Daily Online |  Join Us | Contact Us
-		
+Xi calls for solid steps to advance all-around rural revitalization
+BEIJING, Dec. 18 (Xinhua) -- The annual central rural work conference was held from Thursday to Friday in Beijing, mapping out priorities for the country's rural work in 2027.
+Prior to the conference, a meeting of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee put forward requirements for the conference and work related to agriculture, rural areas and farmers.
+Xi Jinping, general secretary of the CPC Central Committee, Chinese president and chairman of the Central Military Commission, made an important instruction on the work.
+Efforts should be made to cement the foundation of agricultural and rural development and take solid steps to advance all-around rural revitalization, Xi said in the instruction.
+It is imperative to ensure stable production and supply of grain and other major agricultural products and enhance the capacity for agricultural disaster prevention, mitigation and relief, he said.
+He also stressed the need to consolidate and expand achievements in poverty alleviation and make regular assistance more effective, as well as to expand channels for rural residents to steadily increase their incomes.
+Xi also underlined efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in.
+Xi's instruction was delivered and studied at the conference, which also discussed a draft guideline on continuously cementing the foundation for agricultural and rural development and taking solid steps to advance all-around rural revitalization.
+Chinese Premier Li Qiang, also a member of the Standing Committee of the Political Bureau of the CPC Central Committee, attended and addressed the conference.
+The conference stressed the need to ensure a stable supply of grain and other major agricultural products, and to strengthen oversight of agricultural product quality and safety.
+Efforts must be sustained to consolidate and expand achievements in poverty alleviation and prevent any large-scale lapse or relapse into poverty, according to the conference.
+The conference called for developing modern agriculture, revitalizing the seed industry, strictly safeguarding the red line of 1.8 billion mu (120 million hectares) of arable land, upgrading aging reservoirs, and improving farmland irrigation and water conservancy infrastructure.
+China will advance the pilot work of extending rural land contracts by an additional 30 years upon the expiration of the second-round contracts in a prudent and orderly manner, said the conference.
+More efforts should be made to increase farmers' incomes and tap the potential for income growth across the entire agricultural value chain. Rural development should be advanced with a focus on urban-rural integration, according to the conference.
+The conference also called for strengthening and improving rural governance, steadily advancing rural reforms, and encouraging more talent, capital and technology to flow into rural areas.
+Chinese Premier Li Qiang, also a member of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee, speaks during the annual central rural work conference held in Beijing, capital of China. The conference was held from Thursday to Friday. (Xinhua/Huang Jingwen)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530633.html</guid>
-    </item>
-    <item>
-      <title>Orbital experiments advance China's space ecosystem research</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530632.html</link>
-      <description>Published: 2026-12-17
-
-Orbital experiments advance China's space ecosystem research
-A Kuaizhou-11 Y10 carrier rocket with a space experiment complex onboard blasts off from the Jiuquan Satellite Launch Center in northwest China, Dec. 2, 2026. The rocket lifted off at 7:56 p.m. (Beijing Time) from the Jiuquan Satellite Launch Center, successfully placing the space experiment complex, consisting of DEAR-6 and DEAR-11, into its planned orbit. The launch mission was a complete success. (Photo by Wang Jiangbo/Xinhua)
-CHONGQING, Dec. 17 (Xinhua) -- A miniature space ecosystem housing fish and shrimp is functioning well in orbit, and its first set of in-orbit experimental data has been received, according to researchers with Chongqing University.
-The payload, developed by a research team of the university and launched aboard a Kuaizhou-11 Y10 carrier rocket on Dec. 2, has spent over a dozen days in orbit and about seven weeks in fully sealed, unattended operation.
-It consists of aquatic and terrestrial modules that share air and lighting conditions but maintain largely independent nutrient cycles. Its aquatic module contains about 3.5 liters of sealed water, with fish, shrimp, aquatic plants and microorganisms forming an ecological cycle spanning multiple trophic levels.
-Downlinked data and video footage show that the fish and shrimp are active, the aquatic plants and microbial community are stable, and water quality remains good, the researchers said. Further scientific experiments and data analysis are underway.
-In the meantime, researchers have been monitoring dissolved oxygen, temperature, pH levels and animal behavior to assess the system's material cycles and ecological stability.
-The team puts priority in verifying the aquatic ecosystem's in-orbit operation and stability. Experiments involving the terrestrial module have yet to begin and will start once the aquatic module has operated for a period and suitable experimental conditions are in place.
-"Sending fish and shrimp into space is not about keeping 'space pets'," said Xie Gengxin, dean of Chongqing University's College of Aerospace Engineering and the payload's chief designer and commander.
-"It is about testing whether a miniature aquatic ecosystem can sustain itself under complex space conditions such as microgravity and intense radiation," he said.
-Data collected from the payload will support research into how fish and aquatic plants adapt to space and how closed ecosystems operate over extended periods. The payload will also help build engineering expertise for controlled ecological life-support technologies at future bases beyond Earth, Xie said.
-Xie said the experiments extend China's space ecosystem research from observing a butterfly emerge from its pupa in orbit to studying fish and shrimp coexisting in a closed aquatic system, with a focus on respiration, excretion and behavioral adaptation.
-On Dec. 13, 2025, a butterfly pupa was sent into space aboard the Kuaizhou-11 Y8 carrier rocket inside an experimental space ecosystem payload also developed by the university, where an adult butterfly later emerged from the pupa in orbit.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530632.html</guid>
-    </item>
-    <item>
-      <title>Xi returns to Beijing after G20 summit</title>
-      <link>https://en.people.cn/n3/2026/1217/c90000-20530512.html</link>
-      <description>Published: 2026-12-17
-
-Home&gt;&gt;
-		
-Xi returns to Beijing after G20 summit
- (Xinhua) 14:40, December 17, 2026
-BEIJING, Dec. 17 (Xinhua) -- Chinese President Xi Jinping returned to Beijing on Thursday afternoon after attending the 21st G20 Summit in Miami.
-Xi's entourage, including Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and director of the General Office of the CPC Central Committee, Wang Yi, a member of the Political Bureau of the CPC Central Committee and foreign minister, and He Lifeng, a member of the Political Bureau of the CPC Central Committee and vice premier, returned on the same flight.
-(Web editor: Xue Yanyan, Liang Jun)
-		About People's Daily Online |  Join Us | Contact Us
-		
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1217/c90000-20530512.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530983.html</guid>
     </item>
   </channel>
 </rss>

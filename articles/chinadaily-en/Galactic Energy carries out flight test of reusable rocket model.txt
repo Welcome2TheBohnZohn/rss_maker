@@ -1,0 +1,26 @@
+TITLE:
+Galactic Energy carries out flight test of reusable rocket model
+
+PUBLISHED:
+2026-12-18
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/18/WS6b24e22ae4b03ebf851a328b.html
+
+ARTICLE TEXT:
+Galactic Energy, a Beijing-based private rocket maker, conducted a successful flight test of the technology demonstrator of its Pallas 1 liquid-propellant reusable rocket model on Friday morning.
+The 15.17-meter booster, named HN-6, lifted off at 11:03 am from the company's launch site in the Inner Mongolia autonomous region.
+After liftoff, the test vehicle executed a series of pre-programmed maneuvers in sequence: program turn, low-thrust deceleration, grid fin deployment, engine shutdown and unpowered coasting.
+After climbing to an altitude of about 5 kilometers, it reached the apex of its trajectory and began free fall.
+The engine then re-ignited with continuous thrust modulation. Seconds before touchdown, the landing legs were deployed, and reverse thrust from the engine enabled a steady constant-speed descent.
+The vehicle landed precisely and smoothly on Galactic Energy's recovery landing pad, registering a landing accuracy of 1.72 meters.
+All preset technical verification targets were fulfilled, marking a complete success for the mission, according to the company.
+Galactic Energy said that the HN-6 serves as the flight test platform for validating key vertical recovery technologies for the Pallas 1's first-stage booster.
+Measuring 3.35 meters in diameter, the vehicle has a liftoff weight of 46 metric tons. Its main propulsion system is a single 50-ton-thrust CQ-50T deep-throttling engine burning with liquid oxygen and kerosene. The engine is capable of multiple restarts, two-dimensional nozzle gimballing and wide-range thrust adjustment.
+Since the beginning of this year, China has notched pivotal milestones in reusable rocket technology, with State-backed and commercial programs advancing parallel recovery pathways to meet surging demand for rockets to deploy large-scale satellite networks.

@@ -11,7 +11,7 @@ CATEGORY:
 Authoritative PRC Media
 
 URL:
-https://www.news.cn/politics/20261218/56b21fe27e2148328075f8b75fc69ff1/c.html
+https://www.news.cn/fortune/20261218/2dbb2d7a090343efb35190ac4f0ab4dc/c.html
 
 ARTICLE TEXT:
 气温降一度，人气火一分。
@@ -67,4 +67,5 @@ ARTICLE TEXT:
 立足冰雪优势，深耕冰雪经济，实现生态价值，激发振兴活力……中国东北角，冰天雪地变身红火忙碌的热土，冰雪经济新高地加速崛起。
 （题图照片：“中国雪乡”景区景色 。）
 文字记者：强勇、刘赫垚、王帆
+视频记者：何山
 海报设计：盛瑞丽
