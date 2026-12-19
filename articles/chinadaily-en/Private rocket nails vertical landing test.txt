@@ -1,0 +1,34 @@
+TITLE:
+Private rocket nails vertical landing test
+
+PUBLISHED:
+2026-12-19
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/19/WS6b25bb88e4b03ebf851a33fa.html
+
+ARTICLE TEXT:
+Galactic Energy, a Beijing-based private rocket maker, has moved closer to its longstanding goal of building reusable carrier rockets following a key test on Friday.
+The commercial space company conducted a successful flight test of the technology demonstrator of its Pallas 1 liquid-propellant reusable rocket model, showcasing the reliability of its rocket reusability technology.
+The 15.17-meter booster, named HN-6, lifted off at 11:03 am from the company's launch site in the Inner Mongolia autonomous region.
+After liftoff, the test vehicle executed a series of pre-programmed maneuvers in sequence: program turn, low-thrust deceleration, grid fin deployment, engine shutdown and unpowered coasting.
+After climbing to an altitude of approximately 5 kilometers, it reached the apex of its trajectory and began free fall.
+The engine then re-ignited with continuous thrust modulation. Seconds before touchdown, the landing legs were deployed, and reverse thrust from the engine enabled a steady constant-speed descent.
+The vehicle ultimately landed precisely and smoothly on Galactic Energy's recovery landing pad, registering a landing accuracy of 1.72 meters.
+All preset technical verification targets were fulfilled, marking a complete success for the mission, according to the company.
+Galactic Energy said that the HN-6 serves as the flight test platform for validating key vertical recovery technologies for the Pallas 1's first-stage booster.
+Measuring 3.35 meters in diameter, the vehicle has a liftoff weight of 46 metric tons. Its main propulsion system is a single 50-ton-thrust CQ-50T deep-throttling engine burning liquid oxygen and kerosene. The engine is capable of multiple restarts, two-dimensional nozzle gimballing and wide-range thrust adjustment.
+Zhang Shaodan, a senior designer at Galactic Energy, said that Friday's flight test comprehensively validated a host of key reusable launch vehicle technologies, including deep engine thrust modulation, engine re-ignition, grid fin and landing leg deployment, decimeter-level high-precision integrated navigation, and landing mechanism buffering.
+"We collected full flight data throughout the mission. The test's data will support the follow-up orbital recovery and reuse of the Pallas 1 rocket, and will lay a solid foundation for the routine launch operations of the reusable rocket," she said.
+The Pallas 1 is the 50th type of carrier rocket China has developed and flown, and the 12th private rocket to be built and used in the country.
+The model has a two-stage configuration with an optional upper stage. It has a core-stage diameter of 3.35 meters, a liftoff weight of about 283 tons and a liftoff thrust of 350 tons.
+China has achieved landmark breakthroughs in reusable rocket technology this year, verifying two distinct recovery approaches.
+In July, the Long March 10B, a model developed by State-owned conglomerate China Aerospace Science and Technology Corp, performed the world's first sea-based net recovery of an orbital-class booster on its maiden flight, catching the first stage on an offshore platform via a net arrestment system.
+In August, private rocket maker LandSpace's ZQ 3 achieved China's first land-based vertical landing of an orbital booster, touching down smoothly on a recovery site in Gansu province.
+zhaolei@chinadaily.com.cn

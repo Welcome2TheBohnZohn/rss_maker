@@ -7,7 +7,50 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:11:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:15:13 +0000</lastBuildDate>
+    <item>
+      <title>China urges vigilance against Japan's remilitarization attempt</title>
+      <link>https://en.people.cn/n3/2026/1219/c90000-20531065.html</link>
+      <description>Published: 2026-12-19
+
+China urges vigilance against Japan's remilitarization attempt
+BEIJING, Dec. 18 (Xinhua) -- The world must remain highly vigilant, resolutely thwart Japan's remilitarization attempt, jointly safeguard the outcome of World War II victory and the postwar international order, and together uphold regional and international peace and stability, a Foreign Ministry spokesperson said on Friday.
+The spokesperson made the remarks in response to a question about Japanese government's revision of the three security documents (National Security Strategy, National Defense Strategy and Defense Buildup Program) on Dec. 18.
+The revision projects a postwar all-time high rise in defense expenditure and goals to beef up offensive military capabilities. Such a plan to rearm Japan in the name of "security" is a flagrant violation of Japan's commitment to the exclusively defense-oriented policy, a blatant breach of its international obligations, a grave challenge to the postwar international order, and a serious threat to regional peace and stability, said the spokesperson.
+The documents distort facts and peddle the so-called "China threat," portraying China as the "greatest strategic challenge," brazenly interfering in China's internal affairs on the Taiwan question, and making outrageous assertions on issues related to the East China Sea and the South China Sea, said the spokesperson, adding that China strongly deplores and firmly opposes this, and has lodged serious protests with the Japanese side.
+Japanese militarism once inflicted untold suffering on China, Asia and the wider world. As the aggressor and defeated country, Japan is duty-bound to earnestly abide by the Cairo Declaration, the Potsdam Proclamation and other institutional and legal arrangements, Japan's own Constitution, and the exclusively defense-oriented principle, the spokesperson said.
+Regrettably, more than 80 years on, those running the Japanese government are still bent on denying and whitewashing the history of aggression and seeking to revive militarism and break free from the postwar system. The revision this time sounds yet another alarm to the international community. The world must remain highly vigilant, resolutely thwart Japan's remilitarization attempt, jointly safeguard the outcome of World War II victory and the postwar international order, and together uphold regional and international peace and stability, said the spokesperson.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1219/c90000-20531065.html</guid>
+    </item>
+    <item>
+      <title>Chinese AI video models roll out flurry of new releases; expert credit R&amp;D, application strengths</title>
+      <link>https://en.people.cn/n3/2026/1218/c90000-20530770.html</link>
+      <description>Published: 2026-12-18
+
+Chinese AI video models roll out flurry of new releases; expert credit R&amp;D, application strengths
+AI-generated image (People's Daily Online)
+Chinese artificial intelligence (AI) video models have rolled out a wave of new versions within a month — from ByteDance's Seedance 2.6 to Alibaba's HappyWan — aimed at professional film and advertising work and competing on length, speed and cost.
+Chinese experts said that the fast development stems from China's research and development (R&amp;D) and application strengths, with the country already home to a complete chain from models to tools to content. Tech companies can also quickly master new capabilities and turn them into a new industry standard, they noted.
+ByteDance unveiled Seedance 2.6 on Wednesday, calling it a full upgrade from Seedance 2.5, with more expressive camera movement and acting, a more cinematic feel in lighting and texture, and better alignment with complex briefs and directorial intent.
+The new version beat Seedance 2.5 on all six dimensions in six internal Elo evaluations, making it the most broadly capable and best-balanced state-of-the-art model in the world today, said the company.
+Seedance 2.6 is available in two versions to match varying quality and efficiency needs: a flagship edition supporting 720P, 1080P and native 4K for higher-spec visuals and professional output, and a Flash edition supporting 720P and 1080P for lightweight, high-frequency everyday creation and fast iteration. The model API will be released soon.
+Ahead of ByteDance, four Chinese AI video model vendors released new models, with performance upgrades targeting professional film and advertising scenarios.
+On November 25, Sand.ai launched MAGI-2, a next-generation video-generation model supporting native 30-second 1080P video and audio generation, and it pledged to release the model weights as soon as possible.
+On December 8, Alibaba released HappyWan, its next-generation video-generation model, with upgrades across generation length, all-round reference, visual texture, multilingual adaptation and precise editing.
+According to Alibaba, the new model can turn out a 45-second video in one pass, versus a 30-second ceiling for previous models, and accept up to 70 inputs — 50 images, 10 videos and 10 audio clips.
+Kuaishou and AISphere released new video models back-to-back on Monday and Tuesday. Kuaishou's Kling opened a 4.5 preview to members, also touting 45-second generation, while AISphere launched PixVerse V7, highlighting speed and pushing clip length to 60 seconds.
+"This marks a concentrated cashing-in of the supply capability of Chinese AI generation models. The country already has a complete chain from models to tools to content, though a stable profit loop has yet to emerge," Tian Feng, former dean of SenseTime's Intelligence Industry Research Institute, told the Global Times on Thursday.
+Tian said that the pace of product iteration and upgrading has accelerated. For instance, Alibaba was first to hit 45 seconds on December 8. Kling matched it few days later, and AISphere opened a 60-second test mode later. "These tech companies can quickly catch up on the new capabilities, turning them into the new industry standard," Tian noted.
+Tian attributed the rapid iteration to China's advantages in R&amp;D as well as application, which include efficient use of computing power, frequent real-world scenario training, and products that actually sell.
+ByteDance CEO Liang Rubo said that Seedance uses chips designed five years ago for search and recommendation, which require no high-bandwidth memory and cost $30 each.
+"If other Chinese tech firms can copy the approach, high-end chip restrictions will weigh less on video generation than on large-language models," Tian said.
+Besides, the micro-drama boom has also provided high-intensity real-world training, the expert said.
+In the first 10 months of this year, nearly 550,000 micro-dramas went online in China, more than 94 percent of them AI-made, or about 1,800 a day on average. "These clients have short turnaround times and lots of shots, so problems surface fast and products get fixed rapidly," Tian said.
+More importantly, Chinese video models have become production tools for the world. In the latest image-to-video leaderboard from third-party evaluator Artificial Analysis, Chinese AI companies hold four of the top five spots: Alibaba's HappyWan shot to No.1 globally with an Elo score of 11686, while PixVerse V7 ranked second.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530770.html</guid>
+    </item>
     <item>
       <title>When the Hongqi limousine drives onto the center of the world stage: Global Times editorial</title>
       <link>https://en.people.cn/n3/2026/1218/c90000-20530668.html</link>
@@ -46,25 +89,6 @@ Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530943.html</guid>
     </item>
     <item>
-      <title>Hainan FTP sees strong trade growth one year after island-wide customs operations</title>
-      <link>https://en.people.cn/n3/2026/1218/c90000-20530658.html</link>
-      <description>Published: 2026-12-18
-
-Hainan FTP sees strong trade growth one year after island-wide customs operations
-This photo shows a corner of an itinerant exhibition marking the first anniversary of the launch of island-wide special customs operations at Hainan Free Trade Port (FTP), in Haikou, south China's Hainan Province, Dec. 15, 2026. The itinerant exhibition opened here on Tuesday. A total of 11 legs have been planned for the exhibition across the island province. (Xinhua/Pu Xiaoxu)
-HAIKOU, Dec. 17 (Xinhua) -- China's Hainan Free Trade Port (FTP) has recorded strong growth in both goods and services trade one year after the launch of island-wide special customs operations, as preferential policies such as zero tariffs deliver tangible benefits and further advance high-standard opening-up.
-Hainan's foreign trade in goods reached 343.5 billion yuan (about 51.2 billion U.S. dollars) in the first 11 months of this year, up 40.5 percent year on year, while foreign trade in services rose 12.8 percent to 70.22 billion yuan, according to a press conference held in Haikou, the provincial capital, on Thursday.
-China launched island-wide special customs operations in the Hainan FTP, the world's largest free trade port by area, on Dec. 18 last year, allowing freer entry of overseas goods, expanding zero-tariff coverage and introducing more business-friendly measures.
-The move is widely seen as a landmark in China's efforts to promote free trade and expand high-standard opening-up amid rising protectionism worldwide.
-The benefits of the zero-tariff policy have continued to expand. By November, 127 enterprises had benefited from the policy in the first year of island-wide special customs operations, importing goods worth 5 billion yuan and enjoying tariff exemptions of about 860 million yuan.
-The FTP has also made cross-border travel and financial transactions more convenient. From the launch of the special customs operations through Nov. 30, the port recorded over 2.72 million inbound and outbound passenger trips, up 19.8 percent year on year. Visa-free arrivals reached 735,000, up 32.9 percent.
-Over the first year of island-wide special customs operations, Hainan's cross-border receipts and payments exceeded 120 billion U.S. dollars, up more than 20 percent year on year, according to the Hainan Provincial Branch of the People's Bank of China.
-International businesses are also stepping up their presence in Hainan. By Nov. 30, the number of newly established enterprises and foreign-invested enterprises had increased 46.4 percent and 22.3 percent, respectively, year on year. Twenty-two foreign companies from Fortune Global 500 have settled on the island.
-Wang Bin, director of the Publicity Department of the Communist Party of China Hainan Provincial Committee, said the province would continue working toward its strategic goal of making the Hainan FTP a major gateway for China's opening-up in the new era, contributing to the country's broader efforts to foster new development dynamic through higher-standard opening up.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530658.html</guid>
-    </item>
-    <item>
       <title>China's top political advisor to visit Vietnam, Cambodia</title>
       <link>https://en.people.cn/n3/2026/1218/c90000-20530856.html</link>
       <description>Published: 2026-12-18
@@ -96,46 +120,6 @@ He also stressed the need to consolidate and expand achievements in poverty alle
 Xi also underlined efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530894.html</guid>
-    </item>
-    <item>
-      <title>"China's country music" finds new audiences with renewed glamour</title>
-      <link>https://en.people.cn/n3/2026/1218/c90000-20530698.html</link>
-      <description>Published: 2026-12-18
-
-"China's country music" finds new audiences with renewed glamour
-* Inscribed on the national intangible cultural heritage list in 2006, Huangmei Opera grew out of folk ballads sung by locals along the middle and lower reaches of the Yangtze River, and took shape in Anqing after their fusion with local vocal traditions.
-* In recent years, as China has placed greater emphasis on safeguarding and revitalizing its cultural heritage, a raft of supportive policies have been launched to breathe new life into Huangmei Opera.
-* New momentum at home is also fueling Huangmei Opera's global journey. In recent times, Anhui Zaifen Huangmei Xiqu Art Theatre has taken performances to countries including France, the United States and Germany.
-HEFEI, Dec. 17 (Xinhua) -- Xie Huihui puts on flowing water sleeves and traditional hair ornaments, but she is not stepping onto a conventional theatre stage. Instead, the young Huangmei Opera performer starts singing before a camera, with her mellow melodies streaming live to thousands of online viewers across the country.
-"It was tough at the start," Xie recalled of her very first livestream six years ago. She was so nervous and flustered that she could barely speak smoothly. "After a 90-minute stream, I gained only six followers."
-Xie is with the Huaining Huangmei Opera troupe in the city of Anqing, east China's Anhui Province. During the past few years, this 70-year-old troupe has been expanding its presence from the traditional stage into the digital world. The troupe runs 12 livestreams a month, and its Douyin account boasts more than 1.45 million followers, with cumulative views topping 200 million.
-Artists perform Huangmei Opera via livestream in Huaining County of Anqing City, east China's Anhui Province, Dec. 11, 2026. (Xinhua/Zhou Mu)
-This new mode of communication has drawn younger audiences to the time-honored art form. "Some young people assume Huangmei Opera is for the older generation. But after hearing our singing in the livestreams, many become fascinated and even ask where they can take lessons," she said.
-This online surge is just one example of how Huangmei Opera, one of China's major traditional operas, or xiqu, keeps its heritage alive.
-Inscribed on the national intangible cultural heritage list in 2006, Huangmei Opera grew out of folk ballads sung by locals along the middle and lower reaches of the Yangtze River, and took shape in Anqing after their fusion with local vocal traditions. It is often called "China's country music," featuring bright, lyrical melodies and compelling storytelling rooted in everyday life.
-Just like many other traditional xiqu, Huangmei Opera once struggled with dwindling audiences, financial strain and the loss of performers, as drastic social changes have given rise to a wealth of modern entertainment options that have drawn audiences away from opera.
-In recent years, as China has placed greater emphasis on safeguarding and revitalizing its cultural heritage, a raft of supportive policies have been launched to breathe new life into this art.
-In 2022, Anqing, the heartland of Huangmei Opera, enacted the country's first local legislation dedicated to its protection, backed by special funds and coordinated institutional mechanisms. Earlier this year, China rolled out a three-year action plan, stipulating measures to support opera troupes, build up talent pools, and strengthen preservation, inheritance and popularization.
-Artists perform Huangmei Opera at the Anhui Zaifen Huangmei Xiqu Art Theatre in Anqing City, east China's Anhui Province, Dec. 10, 2026. (Xinhua/Zhou Mu)
-This policy support has been joined by a surge of youthful cultural enthusiasm. A growing number of young people are rediscovering the charm of traditional aesthetics, with opera costumes, stage makeup and operatic vocal styles gaining popularity.
-Against this backdrop, young artists are pushing creative boundaries. Wang Chenchen, a 25-year-old performer with Anhui Zaifen Huangmei Xiqu Art Theatre in Anqing, stands among these trailblazers.
-While respecting the classics, she experiments with cross-genre fusions, blending Huangmei Opera with folk tunes, pop music, rap and other art forms. She has also accompanied her singing on acoustic guitar and created pop songs infused with operatic flair, injecting fresh musical elements into traditional vocal lines.
-"Huangmei Opera is natural, approachable and highly adaptable. It can blend with many other art forms and take on varied expressions," she said, adding that all experimentation must preserve the art's down-to-earth nature and capacity to convey goodness, beauty and sincere human emotion.
-New technology opens still more doors. Earlier this year, China's first AIGC Huangmei Opera micro-drama "Picking Pigweed" was released. Produced by Anhui Broadcasting Corporation, it leverages AIGC digital humans, motion capture and AI rendering to reimagine the classic for digital-native audiences.
-On Wednesday, the Xinhua Institute, a national high-level think tank affiliated with Xinhua News Agency, released a think tank report about the inheritance and development of Huangmei Opera, framing the opera as a "distinctive model for the living inheritance of traditional xiqu."
-Chinese Huangmei Opera artist Han Zaifen applies makeup before going on stage at Queen's Hall in Edinburgh, Britain, Aug. 12, 2026. (Xinhua/Zhao Jiasong)
-New momentum at home is also fueling Huangmei Opera's global journey. In recent times, Anhui Zaifen Huangmei Xiqu Art Theatre has taken performances to countries including France, the United States and Germany.
-This August, the troupe staged "The Lady Consort Prince" at the Edinburgh Festival Fringe. This tale of a young woman, who disguises herself as a man and sits for the imperial examination in an effort to save the man she loves, resonated with international audiences.
-Monika Owczarek, a Polish resident of Edinburgh, said the story reminded her of Hua Mulan: "Both women disguise themselves as men and emerge as strong female protagonists who refuse to accept the limits placed on them."
-Huangmei Opera's overseas outreach is not new. As early as the 1950s and 1960s, some Huangmei Opera films such as "The Butterfly Lovers" won popularity across Southeast Asia.
-Jiang Yuanyuan, with Anhui Zaifen Huangmei Xiqu Art Theatre, who has engaged in overseas promotion for years, noted that early overseas shows drew mostly local Chinese communities. Today, non‑Chinese audiences make up the majority at some performances overseas.
-Cross-cultural engagement has, notably, evolved from one-way performances to shared creation. German scholar Thomas Wilkinson, an opera lover, encountered Huangmei Opera in a documentary more than a decade ago. He traveled to Anqing in 2024 and has since collaborated with local artists to craft an English-language Huangmei Opera script, striving to adapt the xiqu rhythm for English lyrics.
-A German guest (R) experiences Huangmei Opera performance at the Anhui Zaifen Huangmei Xiqu Art Theatre in Anqing City, east China's Anhui Province, Dec. 17, 2025. (Xinhua)
-"An English-language Huangmei Opera would make this art form more accessible outside China to all the different audiences who respond to English lyrics," he said.
-"If Huangmei Opera were an Eastern woman, she would be lively and quick-witted, pure and down-to-earth," said Han Zaifen, head of Anhui Zaifen Huangmei Xiqu Art Theatre and a two-time winner of the Plum Blossom Award, the highest award for Chinese theatrical art.
-"Its melodies spring from folk roots, capturing the love and joy found in ordinary people's lives," she said. "And love and joy can cross borders and transcend time."
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1218/c90000-20530698.html</guid>
     </item>
     <item>
       <title>About 120 units of new temporary shelters established in earthquake hit village of Huining County</title>

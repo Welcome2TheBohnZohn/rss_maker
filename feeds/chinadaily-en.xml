@@ -7,84 +7,52 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:13:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:16:17 +0000</lastBuildDate>
     <item>
-      <title>Chinese advances selected for Science's 2026 breakthroughs</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24a383e4b03ebf851a3183.html</link>
-      <description>Published: 2026-12-18
+      <title>Private rocket nails vertical landing test</title>
+      <link>https://www.chinadaily.com.cn/a/202612/19/WS6b25bb88e4b03ebf851a33fa.html</link>
+      <description>Published: 2026-12-19
 
-Two scientific achievements by Chinese research teams have been selected for Science's 2026 breakthroughs, as the magazine announced its annual list of the top 10 scientific breakthroughs on Thursday. AI's revolution in mathematical research was named as the 2026 Breakthrough of the Year.
-The Chinese entries are recognized for breakthroughs in glueball research and nuclear optical clocks.
-In July, the Chinese-led BESIII Collaboration discovered that the decay pattern of the candidate particle X (2370) deviates from what is expected of particles containing quarks. The finding provides crucial evidence that X (2370) is a glueball — a subatomic particle made entirely of gluons — which deepens scientists' understanding of strong interactions.
-Also recognized, was the development of the world's first two operating nuclear clocks by independent teams in Beijing and Vienna, marking a major milestone in timekeeping. The clock, built by a Chinese team led by Ding Shiqian at Tsinghua University and relying on thorium-229 nuclear energy level transitions, is about six times as stable as the one in Vienna, according to papers published in Nature. Because atomic nuclei are less susceptible to external disturbances, nuclear optical clocks are expected to surpass conventional atomic clocks in precision while offering a simpler structure.
-For its Breakthrough of the Year, Science highlighted a flurry of landmark AI claims in mathematics, including reported solutions to the Riemann hypothesis and the Navier-Stokes problem, as well as a refutation of the exponential time hypothesis. In a short span of time, AI has driven substantial progress in solving long-standing research challenges.
-However, the magazine noted that it remains unclear how many of these results will withstand scrutiny. "AI seems poised to change the future of science in far-reaching and unpredictable ways," the magazine said.
-Other runner-up breakthroughs this year spanned medicine, neuroscience, physics, climate science, astronomy, and human evolution.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24a383e4b03ebf851a3183.html</guid>
-    </item>
-    <item>
-      <title>Making China easier to explore and experience</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b248211e4b03ebf851a2fca.html</link>
-      <description>Published: 2026-12-18
-
-Multilingual digital services, AI-powered travel recommendations and global payment networks are reshaping the visitor experience, while new mobile attractions are bringing fresh life to destinations.
-When Yu Yuelin arrived in the southern island province of Hainan in mid-December, she found bilingual mini programs on her WeChat ready to help her navigate the island, from finding local services to making travel arrangements.
-More than the convenience of the technology, it was the way it eased the uncertainty of visiting an unfamiliar place that impressed her, says Yu, international partnership manager with WeChat Mini Programs.
-"Travel is all about experience, and the first impression matters," she adds.
-For China's tourism industry, that first impression increasingly begins on a mobile phone. International visitors need to find reliable information, understand local services, book transport and accommodation, and pay for what they use. Yet many services designed for domestic consumers can still be difficult for overseas travelers to access, experts say.
-At the Culture and Tourism Innovations Debut during the China International Travel Mart in the provincial capital Haikou from Dec 12 to 14, companies and industry representatives presented a range of approaches to addressing these barriers.
-For WeChat Mini Programs, the task is to help visitors find, understand and use Chinese services without having to download a separate application for every destination or business, according to Yu.
-She says the platform was working to make official local services more visible in overseas search results and AI-generated recommendations. For example, a traveler searching for ticket information for Zhangjiajie, a popular destination in Hunan province known for its grand mountain landscapes, could find the destination's official mini program alongside international booking platforms.
-She adds that WeChat's translation functions could translate mini program interfaces and menus into 26 languages. More than 400,000 mini programs have recorded translation use this year, she notes. Businesses can also use managed glossaries to ensure that brand names, products and services are translated consistently.
-Payment is another point at which a seemingly small inconvenience can disrupt a trip. Ant International's Alipay+ is seeking to address that problem by allowing travelers to use mobile wallets they already rely on at home, rather than requiring them to download a new payment application after arriving in China.
-Zhang Yechi, head of Alipay+ travel marketing at Ant International, says the company's network has integrated with more than 90 mobile payment partners and covered more than 300 payment methods. Travelers using wallets such as Malaysia's Touch 'n Go and Thailand's True-Money can make payments in China through their familiar applications.
-The company is also seeking to make those wallets an entry point to a wider range of travel services. Through partner wallets, visitors can access AI-powered travel assistance in their own languages, receive personalized recommendations and book flights, hotels and attraction tickets, according to Zhang.
-"Once in China, they can use the network for services, including transport, ticket purchases, shopping and tax refunds," she says, adding that Alipay+ is also working with local governments and business partners to develop more than 1,000 inbound-friendly business districts and scenic areas across the country.
-"We are creating a welcoming, consumer-friendly environment where international visitors feel safe and confident," she adds.
-David Mann, chief economist for Asia Pacific at the Mastercard Economics Institute, says businesses should offer a range of payment options.
-His research also points to the role of technology in influencing not only how inbound travelers to China travel, but where they choose to go.
-AI is becoming an increasingly important tool in travel discovery, Mann says. Travelers who make greater use of AI tools tend to find less familiar destinations, including places that may not be prominent in conventional travel searches.
-"They go to the more interesting hidden-gem locations," he notes.
-Mastercard has observed similar patterns among travelers in Europe and Thailand, he says.
-"It is not just the old-fashioned pattern of one thing going viral on social media and everyone being pushed in that direction," Mann says. "It is very tailored to you because you're using AI."
-That could create opportunities for destinations beyond China's best-known tourism cities. While Beijing, Shanghai and Shenzhen continue to account for a large share of inbound spending, tier-two and tier-three cities have recorded some of the fastest growth, Mann says.
-China's inbound tourism market still has considerable room to expand, he adds.
-Mastercard's research shows that visitors from South Korea, Thailand and Malaysia account for relatively stronger retail spending, while travelers from the United States, the United Kingdom and Germany have a greater share of spending on hotels. Dining is particularly important for visitors from South Korea and Singapore, according to the research.
-For AI recommendations to translate into actual visits and spending, China Digital Culture Group is working on a multilingual high-quality dataset project for inbound tourism. The project received approval from the National Development and Reform Commission this year and is intended to address gaps in information about Chinese destinations and services.
-"We are not simply building a database, but digital infrastructure to serve inbound tourism," says Yige Miaozi, director of the group's general office.
-The project will bring together information on tourism, transport, accommodation, dining and shopping, while adding cultural annotations and knowledge links to help AI systems interpret Chinese cultural references more accurately, she says.
-Its two main components are the development of a multilingual dataset and cooperation with partners to create at least 20 practical applications. These are intended to cover different stages of a trip, from searching for information before departure to arriving in China, traveling between cities and spending locally, she says.
-"The value of data ultimately has to be realized through real-world application scenarios," she adds.
-Shanghai has been an early testing ground. Since September 2025, the group has worked with Shanghai's culture and tourism authorities to develop an inbound tourism service initiative. Tests at hotels, restaurants, attractions, transport hubs and cultural venues have covered multilingual searches, product displays, reservations, food ordering, payments and service verification.
-The group is now seeking cooperation with more cities, scenic areas and companies across the inbound tourism supply chain, with the aim of extending the data and service solutions.
-While digital services and data are helping visitors navigate China, tourism businesses are also looking at ways to make destinations more attractive through new experiences.
-Pop Mart, the Chinese designer-toy company, is trying to give visitors more reasons to explore, spend time and return to Chinese destinations by bringing elements of its immersive theme park experience to cities across the country through a mobile carnival.
-"The tourism market today does not lack good spaces. What it lacks is high-quality IP content that is youth-oriented, mobile, asset-light and highly shareable," says Zhang Xiaoyun, government-enterprise cooperation manager at Pop Mart International Group.
-After Pop Mart City Park, also known as Pop Land, opened in Beijing's Chaoyang Park in September 2023, the company received inquiries from fans, government officials and tourism partners in other cities about bringing the experience to their locations.
-The resulting city park and carnival combines themed installations and photo spots with interactive games, character appearances, food and exclusive merchandise. Its storyline follows Labubu on an adventure to different cities, allowing the company to adapt the experience to local settings.
-The first stop was Shanghai, where the event ran for two months this year at the Oriental Pearl Tower area in Pudong and Shanghai No 1 Department Store in Huangpu district. The two locations formed a citywide attraction, linking themed installations and activities with surrounding commercial districts.
-Pop Mart reported that the Shanghai event generated more than 2,000 related social media posts within a week and millions of online views. The company also reported sustained increases in foot traffic and consumer spending in nearby commercial areas and attractions.
-The next stop is scheduled to be Sanya, Hainan, with the event running from December to February. The event will adapt its adventure theme to the coastal setting and work with local tourism resources, including the city's duty-free shopping and island attractions.
-For Zhang, the idea is to take the appeal of a permanent theme park beyond its original location and make it accessible to more cities.
-"Instead of building a theme park, we asked ourselves whether we could take its most popular elements apart, load them onto vehicles and take them to different cities," she says.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b248211e4b03ebf851a2fca.html</guid>
-    </item>
-    <item>
-      <title>Galactic Energy carries out flight test of reusable rocket model</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24e22ae4b03ebf851a328b.html</link>
-      <description>Published: 2026-12-18
-
-Galactic Energy, a Beijing-based private rocket maker, conducted a successful flight test of the technology demonstrator of its Pallas 1 liquid-propellant reusable rocket model on Friday morning.
+Galactic Energy, a Beijing-based private rocket maker, has moved closer to its longstanding goal of building reusable carrier rockets following a key test on Friday.
+The commercial space company conducted a successful flight test of the technology demonstrator of its Pallas 1 liquid-propellant reusable rocket model, showcasing the reliability of its rocket reusability technology.
 The 15.17-meter booster, named HN-6, lifted off at 11:03 am from the company's launch site in the Inner Mongolia autonomous region.
 After liftoff, the test vehicle executed a series of pre-programmed maneuvers in sequence: program turn, low-thrust deceleration, grid fin deployment, engine shutdown and unpowered coasting.
-After climbing to an altitude of about 5 kilometers, it reached the apex of its trajectory and began free fall.
+After climbing to an altitude of approximately 5 kilometers, it reached the apex of its trajectory and began free fall.
 The engine then re-ignited with continuous thrust modulation. Seconds before touchdown, the landing legs were deployed, and reverse thrust from the engine enabled a steady constant-speed descent.
-The vehicle landed precisely and smoothly on Galactic Energy's recovery landing pad, registering a landing accuracy of 1.72 meters.
+The vehicle ultimately landed precisely and smoothly on Galactic Energy's recovery landing pad, registering a landing accuracy of 1.72 meters.
 All preset technical verification targets were fulfilled, marking a complete success for the mission, according to the company.
 Galactic Energy said that the HN-6 serves as the flight test platform for validating key vertical recovery technologies for the Pallas 1's first-stage booster.
-Measuring 3.35 meters in diameter, the vehicle has a liftoff weight of 46 metric tons. Its main propulsion system is a single 50-ton-thrust CQ-50T deep-throttling engine burning with liquid oxygen and kerosene. The engine is capable of multiple restarts, two-dimensional nozzle gimballing and wide-range thrust adjustment.
-Since the beginning of this year, China has notched pivotal milestones in reusable rocket technology, with State-backed and commercial programs advancing parallel recovery pathways to meet surging demand for rockets to deploy large-scale satellite networks.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24e22ae4b03ebf851a328b.html</guid>
+Measuring 3.35 meters in diameter, the vehicle has a liftoff weight of 46 metric tons. Its main propulsion system is a single 50-ton-thrust CQ-50T deep-throttling engine burning liquid oxygen and kerosene. The engine is capable of multiple restarts, two-dimensional nozzle gimballing and wide-range thrust adjustment.
+Zhang Shaodan, a senior designer at Galactic Energy, said that Friday's flight test comprehensively validated a host of key reusable launch vehicle technologies, including deep engine thrust modulation, engine re-ignition, grid fin and landing leg deployment, decimeter-level high-precision integrated navigation, and landing mechanism buffering.
+"We collected full flight data throughout the mission. The test's data will support the follow-up orbital recovery and reuse of the Pallas 1 rocket, and will lay a solid foundation for the routine launch operations of the reusable rocket," she said.
+The Pallas 1 is the 50th type of carrier rocket China has developed and flown, and the 12th private rocket to be built and used in the country.
+The model has a two-stage configuration with an optional upper stage. It has a core-stage diameter of 3.35 meters, a liftoff weight of about 283 tons and a liftoff thrust of 350 tons.
+China has achieved landmark breakthroughs in reusable rocket technology this year, verifying two distinct recovery approaches.
+In July, the Long March 10B, a model developed by State-owned conglomerate China Aerospace Science and Technology Corp, performed the world's first sea-based net recovery of an orbital-class booster on its maiden flight, catching the first stage on an offshore platform via a net arrestment system.
+In August, private rocket maker LandSpace's ZQ 3 achieved China's first land-based vertical landing of an orbital booster, touching down smoothly on a recovery site in Gansu province.
+zhaolei@chinadaily.com.cn</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/19/WS6b25bb88e4b03ebf851a33fa.html</guid>
+    </item>
+    <item>
+      <title>One year on, Hainan FTP opens its doors wider</title>
+      <link>https://www.chinadaily.com.cn/a/202612/19/WS6b25de65e4b03ebf851a3498.html</link>
+      <description>Published: 2026-12-19
+
+On Dec 18, 2025, China's Hainan Free Trade Port (FTP) officially launched an island-wide independent customs operation. It has recorded strong growth in both goods and services trade one year after the launch of this operation, as preferential policies such as zero tariffs deliver tangible benefits and further advance high-standard opening-up.
+From the launch of the new customs arrangements through Nov 30, the number of new enterprises in Hainan increased by 46.4 percent year-on-year, with that of new foreign-invested enterprises rising by 22.3 percent, according to official data. The total value of goods benefiting from zero-tariff policies reached 38.64 billion yuan (about $5.76 billion), up 34.2 percent year-on-year.
+Meanwhile, the value of goods processed in the Hainan FTP and sold to the Chinese mainland free of import duties amounted to 1.03 billion yuan, with 61.36 million yuan in import duties waived.
+The Hainan FTP is opening its doors wider not only to goods and investment, but also to people.
+From the launch of the special customs operations through Nov 30, Hainan recorded over 2.72 million inbound and outbound passenger trips, up 19.8 percent year-on-year. Visa-free arrivals reached 735,000, up 32.9 percent year-on-year.
+Hainan is emerging as a new frontier of China's opening-up, a new hub for mutually beneficial regional cooperation, and a new engine for economic globalization.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/19/WS6b25de65e4b03ebf851a3498.html</guid>
+    </item>
+    <item>
+      <title>Xi's key moments at G20 Miami Summit</title>
+      <link>https://www.chinadaily.com.cn/a/202612/19/WS6b25df0de4b03ebf851a34a0.html</link>
+      <description>Published: 2026-12-19
+
+A quick look back at President Xi Jinping's busy schedule during the G20 Miami Summit, including his fourth meeting with US President Donald Trump in 2026.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/19/WS6b25df0de4b03ebf851a34a0.html</guid>
     </item>
     <item>
       <title>Can AI-assisted design bring fresh ideas to rural industries?</title>
@@ -98,26 +66,71 @@ What do you think about the role of AI in advancing rural vitalization? Share yo
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24f429e4b03ebf851a32ea.html</guid>
     </item>
     <item>
-      <title>Xi calls for solid steps to advance all-around rural vitalization</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b24b0b3e4b03ebf851a31bc.html</link>
+      <title>Japan's move sparks remilitarization fears</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b2542cde4b03ebf851a33c6.html</link>
       <description>Published: 2026-12-18
 
-BEIJING -- The annual central rural work conference was held from Thursday to Friday in Beijing, mapping out priorities for the country's rural work in 2027.
-Prior to the conference, a meeting of the Standing Committee of the Political Bureau of the Communist Party of China Central Committee put forward requirements for the conference and work related to agriculture, rural areas and farmers.
-Xi Jinping, general secretary of the CPC Central Committee, Chinese president and chairman of the Central Military Commission, made an important instruction on the work.
-Efforts should be made to cement the foundation of agricultural and rural development and take solid steps to advance all-around rural vitalization, Xi said in the instruction.
-It is imperative to ensure stable production and supply of grain and other major agricultural products and enhance the capacity for agricultural disaster prevention, mitigation and relief, he said.
-He also stressed the need to consolidate and expand achievements in poverty alleviation and make regular assistance more effective, as well as to expand channels for rural residents to steadily increase their incomes.
-Xi also underlined efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in.
-Xi's instruction was delivered and studied at the conference, which also discussed a draft guideline on continuously cementing the foundation for agricultural and rural development and taking solid steps to advance all-around rural vitalization.
-Chinese Premier Li Qiang, also a member of the Standing Committee of the Political Bureau of the CPC Central Committee, attended and addressed the conference.
-The conference stressed the need to ensure a stable supply of grain and other major agricultural products, and to strengthen oversight of agricultural product quality and safety.
-Efforts must be sustained to consolidate and expand achievements in poverty alleviation and prevent any large-scale lapse or relapse into poverty, according to the conference.
-The conference called for developing modern agriculture, revitalizing the seed industry, strictly safeguarding the red line of 1.8 billion mu (120 million hectares) of arable land, upgrading aging reservoirs, and improving farmland irrigation and water conservancy infrastructure.
-China will advance the pilot work of extending rural land contracts by an additional 30 years upon the expiration of the second-round contracts in a prudent and orderly manner, said the conference.
-More efforts should be made to increase farmers' incomes and tap the potential for income growth across the entire agricultural value chain. Rural development should be advanced with a focus on urban-rural integration, according to the conference.
-The conference also called for strengthening and improving rural governance, steadily advancing rural reforms, and encouraging more talent, capital and technology to flow into rural areas.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24b0b3e4b03ebf851a31bc.html</guid>
+The Japanese government has cleared revisions to three security documents aimed at advancing a so-called transformation of its defense capabilities and enhancing its ability to sustain military operations, sparking widespread concern over what is seen as the country's latest attempt to accelerate remilitarization.
+Japan's revised National Security Strategy, National Defense Strategy, and Defense Buildup Program were formally approved at a Cabinet meeting in Tokyo on Friday.
+Under its revised National Security Strategy, Japan will study whether to acquire nuclear-powered submarines, with a decision targeted by the end of fiscal 2027. The revised Defense Buildup Program also calls for building a new-type submarine equipped with a vertical launching system for long-range missiles, with deployment targeted for around fiscal 2036.
+Responding to the development, China said the international community will closely watch Japan's next steps. As a party to the Treaty on the Non-Proliferation of Nuclear Weapons, Japan has an unequivocal obligation under international law to refrain from receiving, manufacturing, acquiring, or transferring nuclear weapons, an obligation that it cannot dispute or evade, Foreign Ministry spokesman Guo Jiakun said on Friday at a regular news briefing in Beijing.
+Japanese scholars warned that the revisions pose new risks to China-Japan relations and to peace and stability in East Asia.
+Atsushi Koketsu, professor emeritus at Yamaguchi University, described the revisions as a major turning point in Japan's postwar security policy, marking an accelerated shift from a peace-oriented nation to a military power.
+The revisions come just four years after Japan overhauled its security strategy in 2022, when the government formally embraced the acquisition of so-called counterstrike capabilities, breaking free from several postwar security policy constraints. Koketsu said that as Japan strengthens its long-range strike capabilities, its military development is increasingly departing from its exclusively defense-oriented policy and taking on an offensive character.
+According to Kyodo News, the revised documents retain wording adopted in 2022 that describes China's activities as Japan's "greatest strategic challenge". The revisions also come amid strained China-Japan relations over Japanese Prime Minister Sanae Takaichi's erroneous remarks on Taiwan.
+Koketsu said that further reinforcing a hostile stance toward China in Japan's national security strategy would essentially signal to the international community that Japan intends to treat China as a long-term adversary and completely abandon its identity as a peace-oriented nation.
+In recent years, Japan has repeatedly cited a deteriorating regional security environment as the main justification for strengthening its military capabilities.
+The revised Defense Buildup Program sets core defense spending for fiscal 2027 through 2031 at about 66.3 trillion yen ($410 billion), a more than 50 percent increase from the amount allocated under the current five-year plan.
+Yoshiko Kurita, professor emeritus at Chiba University, said the Japanese government has contributed to rising regional tensions, and that the purportedly deteriorating security environment is largely being used as a pretext for military expansion. She cited Japan's continued hostile policies toward China and provocative actions toward its Asian neighbors, spanning from the second Shinzo Abe administration to the current Takaichi administration.
+Hiroshi Shiratori, a professor of political science at Hosei University, said that amid strained ties with China, the Takaichi administration is deepening Japan's reliance on the United States and seeking to turn Japan into a "normal country" capable of using military force — a policy he described as marked by dangerous adventurism.
+Shiratori expressed deep concern over earlier discussions about revising Japan's Three Non-Nuclear Principles, warning that any move toward nuclear armament would alter the status quo in East Asia and further destabilize the region.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b2542cde4b03ebf851a33c6.html</guid>
+    </item>
+    <item>
+      <title>Joint bid to host BBNJ Secretariat questioned</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b254745e4b03ebf851a33ca.html</link>
+      <description>Published: 2026-12-18
+
+Chinese experts questioned on Friday whether Belgium and Chile's joint bid to host the Secretariat of the BBNJ Agreement complies with the treaty's provisions and multilateral decision-making procedures, warning that splitting operations between two continents could delay the secretariat's launch and place a heavier burden on developing countries.
+They spoke in Beijing at the release of a report titled "Ten Questions on Belgium and Chile's Joint Bid to Host the Secretariat of the BBNJ Agreement".
+The BBNJ Agreement, formally known as the Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction, took effect on Jan 17.
+Under the joint bid announced on Nov 6, the secretariat would be based in Valparaiso, Chile, while Brussels would house the physical and technical infrastructure of the Clearing-House Mechanism and seek to host some meetings of subsidiary bodies.
+China has nominated Xiamen, Fujian province, as the host city. A decision on the secretariat's location is expected at the first meeting of the Conference of the Parties in New York in January.
+Drawing on the rules of treaty interpretation and the operational practices of multilateral international organizations, the report examined the joint bid in a question-and-answer format.
+The report identifies significant gaps between the proposal and both the provisions of the agreement and the consensus reached among the parties. It warns that the arrangement could undermine the common interests of all parties and even create an impression of politicization and bloc alignment.
+The report emphasizes that the choice of host city should serve the long-term effective implementation of the agreement, and that the decision should be made through consultations on an equal footing and in accordance with multilateral procedures.
+Xu Heyun, deputy director of the Ministry of Natural Resources' China Institute for Marine Affairs, said the 10 questions were intended neither to cast doubt on Belgium's and Chile's willingness to contribute to the implementation of the agreement, nor to oppose cooperation between countries.
+"The two countries can propose ways to cooperate, but they have no authority to decide in advance what the bodies established under the agreement will do or where they will be based," she said.
+Tang Yi, a professor at Shanghai Ocean University, noted that Belgium had highlighted its marine data and technical resources and Brussels' diplomatic ties, while Chile had emphasized its status as a developing country and its capacity to host the secretariat.
+The two countries have yet to demonstrate why combining these strengths requires splitting operations or whether the benefits would outweigh the costs, he said.
+Yang Jing, director of the marine ecology and environment research center at the Ministry of Ecology and Environment's South China Institute of Environmental Sciences, said the proposal could perpetuate the long-standing North-South imbalance in resources for ocean governance.
+Keeping key technical facilities and expert meetings in Europe could leave developing countries facing high travel costs, visa hurdles and staffing constraints, she said.
+Yang said the bidders should consult developing countries and clarify their commitments on funding for participation in meetings, capacity-building, technology transfer and training.
+Ju Hailong, a professor at Jinan University in Guangdong province, pointed to practical challenges arising from the proposed arrangement. Differences in legal and administrative systems could complicate staffing and cost sharing, while time differences could slow responses to technical failures, he said.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b254745e4b03ebf851a33ca.html</guid>
+    </item>
+    <item>
+      <title>Conference sets priorities for rural work</title>
+      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b2549c5e4b03ebf851a33cc.html</link>
+      <description>Published: 2026-12-18
+
+President Xi Jinping has called for consistent efforts to cement the foundation of agricultural and rural development and take solid steps to advance rural vitalization across the board.
+Xi, who is also general secretary of the Communist Party of China Central Committee and chairman of the Central Military Commission, made the remarks in an instruction on the work related to agriculture, rural areas and farmers.
+The instruction was conveyed at the two-day central rural work conference, which concluded in Beijing on Friday. The conference was convened to analyze the current situation and challenges facing the country's rural work and to map out policy priorities for 2027.
+Xi urged efforts to ensure stable production and supply of grain and other major agricultural products, ensure the quality of high-standard farmland, and enhance the capacity for agricultural disaster prevention, mitigation and relief.
+He stressed the need to consolidate and expand achievements in poverty alleviation and make regular assistance more effective.
+It is important to implement policies that strengthen agriculture, benefit farmers and enrich rural areas, and expand channels for rural residents to steadily increase their incomes, Xi said.
+He also called for efforts to advance the building of a beautiful and harmonious countryside that is desirable to live and work in, and gradually improve the modern standard of living in rural areas.
+Furthermore, Xi emphasized the need to build and strengthen primary-level Party organizations in rural communities, and allow them to play a greater role in guiding rural governance to maintain harmony and stability in the countryside.
+While highlighting the importance of upholding and intensifying the Party leadership over the work related to agriculture, rural areas and farmers, Xi urged Party secretaries at various levels to take their due responsibility to ensure that solid progress is made in promoting agricultural and rural modernization.
+Prior to the conference, a meeting of the Standing Committee of the Political Bureau of the CPC Central Committee put forward requirements for work related to agriculture, rural areas and farmers.
+A draft document regarding the opinions of the CPC Central Committee and the State Council, China's Cabinet, on continuously cementing the foundation for agricultural and rural development and taking solid steps to promote all-around rural vitalization was discussed at the conference.
+Premier Li Qiang attended the conference and delivered a speech.
+The conference emphasized the need to consistently prioritize work related to agriculture, rural areas and farmers within the overall framework of Chinese modernization, make efforts to build China into a country strong in agriculture, and steadily advance rural vitalization across the board.
+It is essential to vigorously develop modern agriculture and enhance the overall production capacity, quality and efficiency of agriculture, according to the conference.
+The conference also stressed the need to steadily advance pilot programs in an orderly manner to extend rural land contracts by another 30 years upon the expiration of second-round contracts, develop agribusiness in various forms and scales, and support the development of agricultural socialized services with a broader scope to better assist and serve smallholder farmers.
+It is also necessary to actively and prudently advance rural reforms in response to the changes in agricultural and rural development, promote the flow of more talent, capital, technology and other resources to rural areas, and continuously boost the momentum and vitality of the development of agriculture, rural areas and farmers, the conference said.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b2549c5e4b03ebf851a33cc.html</guid>
     </item>
     <item>
       <title>Reshaping the Yangtze River — Moving mountains for ships?</title>
@@ -160,65 +173,6 @@ Elon Musk just pushed back on the "China runs on coal" narrative with several po
 He reposted a chart showing China's new power generation is overwhelmingly solar and predicted China's solar output will surpass coal within three to four years.
 China's green energy doesn't just power China, it also contributes to providing clean, reliable, and affordable energy for the entire world. China has expressed a readiness to work with everyone to build a cleaner, greener planet.</description>
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b24aaa9e4b03ebf851a31a6.html</guid>
-    </item>
-    <item>
-      <title>Experts laud Xi's economic message at G20</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html</link>
-      <description>Published: 2026-12-18
-
-Economists, policy experts and business figures have welcomed President Xi Jinping's call at the G20 Miami Summit for greater international cooperation and economic growth that improves people's lives.
-They see stronger partnerships, particularly between China and the United States, as beneficial to the world.
-While addressing the first session of the summit on Monday, Xi called on G20 members to build an open world economy, support the multilateral trading system, strengthen connectivity, and promote trade and investment liberalization and facilitation.
-David Firestein, president of the George H. W. Bush Foundation for US-China Relations, said Xi's emphasis on improving people's well-being would resonate particularly with US citizens and others coping with rising consumer prices.
-"In the end, governments should be focused on improving people's lives; that has to be the bottom-line metric of success of any government or multilateral group," he said.
-Drawing on his experience of working on international trade for the US, including within the Asia-Pacific Economic Cooperation framework, Firestein said Xi's vision of an open and inclusive environment for global growth was the right direction for the world economy.
-He said it is important to move away from protectionist policies and return to a rules-based trading system, and that governments must do more to help vulnerable workers adjust to changing economic conditions.
-Sourabh Gupta, a senior fellow at the Institute for China-America Studies in Washington, DC, said the global economy faces multiple risks, ranging from economic imbalances and unilateral tariffs to export controls, restrictions on talent mobility and safety risks associated with artificial intelligence.
-"There is no silver bullet as such to resolve these challenges," he said. "Each has to be worked through systematically and in concert by the G20 countries."
-Jorge Arbache, a professor of economics at the University of Brasilia and former vice-minister and former chief economist at Brazil's Ministry of Planning, said that cooperation between the world's two largest economies could benefit not only the two countries but also the wider world.
-China's contribution to expanding productive capacity, employment and incomes in developing countries could generate new sources of global demand, including for Chinese goods, technologies and services, he said.
-Jack Midgley, principal consultant at Midgley &amp; Co and an adjunct associate professor in the Security Studies Program at Georgetown University, said Xi's focus on long-term global cooperation distinguished his remarks from those of other leaders.
-"Xi's remarks invited the leaders to elevate their dialogue and address the mechanisms and processes for building sustainable growth and peace," he said.
-Midgley said that building institutions and sustaining dialogue could facilitate cooperation in stimulating demand, developing energy infrastructure, applying AI and conducting joint sci-tech projects.
-Philip Hagan, a retired professor at Georgetown University and founder and principal of International Risk Management LLC, said that energy development and emerging technologies are promising areas for international cooperation.
-Hagan said China's achievements in clean energy development have placed the country in a position to help others, although the extent of that progress remains underappreciated in the US.
-He also pointed to China's open-source AI models as an example of how technological advances could be shared more widely.
-Given the rapid pace of technological change, Hagan said international cooperation on AI governance was particularly urgent. He also called for greater collective efforts to address climate change.
-May Zhou in Houston, Yifan Xu in Washington and Yang Gao in Toronto contributed to this story.
-liazhu@chinadailyusa.com</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html</guid>
-    </item>
-    <item>
-      <title>China's pivotal global role in spotlight again</title>
-      <link>https://www.chinadaily.com.cn/a/202612/18/WS6b246fdde4b03ebf851a2f75.html</link>
-      <description>Published: 2026-12-18
-
-President Xi Jinping returned to Beijing on Thursday after wrapping up a four-day trip to the United States that highlighted China's pivotal role in tackling global challenges and safeguarding world stability and prosperity.
-Over three days in Miami, Xi attended the 21st G20 Summit and held a series of bilateral meetings — including his fourth face-to-face meeting this year with US President Donald Trump — to discuss global governance and promote cooperation for development.
-Speaking to reporters at the conclusion of the trip, Foreign Minister Wang Yi said the visit marked another successful endeavor in major-country diplomacy with Chinese characteristics, bringing an eventful year of China's head-of-state diplomacy to a fruitful close in the first year of the country's 15th Five-Year Plan (2026-30).
-At a time when the international community is looking to the G20 to bolster international cooperation and stabilize the world economy, Xi put forward a series of proposals at all three sessions of the summit on promoting global growth, strengthening global energy cooperation and building an innovative world economy.
-From last month's Asia-Pacific Economic Cooperation Economic Leaders' Meeting in Shenzhen, Guangdong province, to the G20 Summit in Miami, a consistent message has run through Xi's proposals, Wang said.
-That message is to champion openness over isolation and cooperation over confrontation, advance a more just and equitable system of global governance, and promote shared prosperity, solidarity and progress, he said.
-Participating leaders responded positively to Xi's proposals, recognizing that China's steady growth is creating opportunities for the world amid economic headwinds and is bolstering confidence in the pursuit of shared development, Wang said.
-Sourabh Gupta, a senior fellow at the Institute for China-America Studies in Washington, DC, said what stood out in Xi's remarks was his call for sustained, coordinated efforts based on long-established rules to address global challenges.
-Such challenges require global solutions because, at the end of the day, "prosperity is indivisible," Gupta said, adding that both the benefits of global growth and the burdens of adjustment must be shared for growth to be sustainable.
-Wang described 2026 as a historic and landmark year for China-US relations, with the two presidents meeting four times — in Beijing, Washington, Shenzhen and Miami.
-Through face-to-face communication, the two leaders have kept bilateral relations generally stable, earning the approval of both peoples and the support of the international community, Wang said.
-Trump hosted Xi for the only bilateral dinner he held during the summit, reflecting his respect for Xi and the importance he attaches to China-US relations, Wang said.
-In a friendly and pragmatic atmosphere, the two heads of state reviewed progress in bilateral ties over the past year, exchanged in-depth views on issues of mutual concern, and reached new consensus on cooperation, he said.
-The Miami meeting capped a successful year of head-of-state diplomacy between the two countries and laid a solid foundation for bilateral ties in the coming year, Wang said.
-It sent a positive signal of continued overall stability in China-US relations and also brought greater confidence and hope to a turbulent world, he added.
-Relations among major countries have drawn worldwide attention this year, with Xi meeting the US and Russian presidents four times each and the heads of state of the three countries holding their historic first gathering, Wang said.
-China attaches great importance to major-country diplomacy because major countries bear special responsibilities in addressing global challenges and safeguarding world peace and stability, Wang said.
-At the same time, he emphasized China's long-standing commitment to the equality of all countries, big or small, and to building an equal and orderly multipolar world.
-In separate meetings with the leaders of France, the United Kingdom, Germany and the European Union, Xi reaffirmed that China has always viewed Europe as a partner, and that cooperation outweighs competition and common ground outweighs differences.
-In a meeting with Brazilian President Luiz Inacio Lula da Silva, Xi and Lula agreed that stronger bilateral ties meet the aspirations of both peoples, serve the development needs of both countries and reflect the expectations of the Global South.
-Jorge Arbache, a professor of economics at the University of Brasilia, said Xi's G20 remarks highlighted how increasingly interdependent the prosperity of nations has become.
-"For an economy of China's scale, future growth opportunities lie not only in expanding its share of existing markets but, perhaps more importantly, in helping create new and more prosperous markets," he said.
-Wang said China's diplomatic practice has shown that the country seeks international coordination rather than "great-power co-governance," partnerships rather than spheres of influence, and mutual benefit rather than zero-sum outcomes.
-Yifan Xu in Washington and Yang Gao in Toronto contributed to this story.
-mojingxi@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/18/WS6b246fdde4b03ebf851a2f75.html</guid>
     </item>
   </channel>
 </rss>
