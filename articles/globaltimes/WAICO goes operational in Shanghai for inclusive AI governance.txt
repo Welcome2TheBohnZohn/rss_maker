@@ -1,0 +1,48 @@
+TITLE:
+WAICO goes operational in Shanghai for inclusive AI governance
+
+PUBLISHED:
+2026-12-20 22:07:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376595.shtml
+
+ARTICLE TEXT:
+Officials pose during a group photo op for a ceremony to sign an agreement on establishing the World AI Cooperation Organization on July 16, 2026. Photo: VCG
+The World Artificial Intelligence Cooperation Organization (WAICO), the first intergovernmental international organization established in the field of AI, began physical operations on Saturday in Shanghai, representing a significant step by China to advance global governance characterized by extensive consultation and joint contribution for shared benefit, as well as a concrete action in response to the call of the Global South and to bridge the AI divide.
+In July 2025, the Chinese government proposed the establishment of WAICO, and a year later, the signing ceremony for the agreement on the establishment of the organization was held in Shanghai. In less than two years, China has translated its vision into a physical mechanism, backed by a full-chain toolkit spanning governance rules, computing infrastructure, and applications. 
+Chinese experts noted that, against the backdrop of fragmented global AI governance rules and geopolitical divides, China has consistently advocated, from vision to practice, for multilateral AI cooperation. The country has also promoted inclusive AI development, as well as sovereign and autonomous development.
+Multifaceted support
+The first plenary meeting of the WAICO Council was held in Shanghai on Saturday. Following the adoption of key internal regulations and the appointment of its first secretary-general, the meeting reviewed and adopted the WAICO Council's rules of procedure and regulations on the work of the secretariat, among other documents.
+During the meeting, Chinese Foreign Minister Wang Yi said that China always advocates that AI must remain people-centered, keep making advances, be used for good and for all, and stay safe, secure and reliable, noting that WAICO and the AI governance process at the UN should be mutually reinforcing, with the aim of building an open, fair, just and nondiscriminatory environment for AI development, and keeping the global industrial and supply chains resilient and stable.
+China has consistently advanced AI governance cooperation within the UN multilateral framework. WAICO is pursuing exactly this path: translating existing UN consensus into mechanisms that are operational, verifiable, and scalable, Tian Feng, former dean of SenseTime's Intelligence Industry Research Institute, told the Global Times on Sunday.
+"China's efforts have added a pathway to global AI governance that advances rule implementation through capacity building," Chen Jing, a vice president of the Technology and Strategy Research Institute, said on Sunday. 
+The organization can serve as a platform for policy coordination, alignment of rules and standards, capacity building, and security cooperation, complementing multilateral governance and advancing inclusive AI development as well as sovereign and autonomous development, Chen told the Global Times.
+During the meeting, Wang noted that as the host country, China will give full support to WAICO in its work.
+China will assist member states in carrying out experience sharing in AI development strategies, policies, laws and regulations; support member states in deploying and training sovereign large models, building high-quality corpora and jointly fostering an open-source AI ecosystem; and provide member states with financing support and assistance for their AI development.
+China will also provide AI training opportunities for member states on a priority basis; deliver to member states, on a priority basis, the AI-powered meteorological warning system, or MAZU; and help member states address security risks brought by AI and provide support, Wang said.
+Chen said the six support measures are all targeted and cover policy coordination, the development of sovereign models and datasets, and the open-source ecosystem, along with funding, talent, livelihood applications, and security.
+According to Wang, 38 countries have become founding members of the WAICO.
+"Its membership is primarily composed of developing countries. The organization provides these countries with a dedicated standing platform for cooperation," Tian said.
+"The measures address the common constraints facing developing countries - limited computing power, data, talent, and funding - while respecting technological sovereignty and upholding the principles of narrowing gaps and open sharing," Chen noted.
+Noting the importance of building high-quality datasets, Tian said that a large language model's knowledge and values come from its training data. By training their own models on their own languages and indigenous knowledge, member countries can ensure that the requirements for diversity and inclusiveness are met.
+Moreover, helping member countries build their security capabilities will effectively raise the global security floor, Tian added.
+Open path
+The main challenges in global AI governance today are fragmented rules, geopolitical divides, and insufficient mutual recognition of standards. The concentration of computing power, data, funding, and talent in a handful of countries has also created a divide, Chen said.
+What is worse, some developed countries, represented by the US and its Western allies, have become preoccupied with controls over computing power and closed technology alliances. 
+For instance, in November, the US Commerce Department released an interim rule saying that data center operators in Singapore, Malaysia, Thailand and Indonesia will need a US government license to purchase advanced AI chips from Nvidia and other American manufacturers. At the same time, the US seeks to bolster cooperation with allies on advanced technology and infrastructure as part of its so-called Pax Silica initiative to compete with Beijing, Bloomberg reported.
+Southeast Asia risks facing tighter US regulations on the export and use of high-powered chips, threatening to stall the region's AI-fueled economic boom, Bloomberg warned. 
+"Some countries have broadened the scope of computing-power controls and used closed alliances to preserve their technological edge. This is not security management at all - it is hegemonic behavior. As the boundaries of controls keep expanding, they will drive up the cost of global innovation, entrench technological monopolies, and deepen the trust deficit in AI governance," Chen noted.
+In contrast to this closed approach, China pursues a path of openness, cooperation, and mutual benefit in AI.
+In 2023, China launched the Global AI Governance Initiative, which presents a constructive approach to addressing universal concerns over AI development and governance and drew up blueprints for relevant international discussions and rule-making.
+In 2024, the 78th UN General Assembly reached a historic consensus by adopting a resolution spearheaded by China on enhancing international cooperation for AI capacity building, with over 140 countries saying yes. In 2025, China proposed the AI+ International Cooperation Initiative, which urges promotional efforts to deeply integrate AI into economic and social development to benefit all countries, including the Global South.
+Chen noted that China's expanded opening-up treats AI more as a global public good rather than a strategic asset reserved for a handful of countries - a vision that China has translated into concrete action.
+According to a report by the Independent International Scientific Panel on Artificial Intelligence under the UN, the US holds 75 percent of the computing power among the top 500 AI supercomputers, while China holds 15 percent. However, Chinese open-weight AI models captured 41 percent of Hugging Face downloads from February 2025 to February 2026, exceeding the 36.5 percent share of US models.
+China and the US differ by roughly a factor of five in computing power, yet China leads in open-source usage, Tian said, noting that by opening up its models, tools, and ecosystem, China is making them accessible and affordable to more countries - the shortest path to turning technological achievements into international public goods. 
+"Openness is not about giving away one's edge; it is about turning that edge into shared infrastructure. China's open AI practices are providing the world, especially developing countries, with a practical technological pathway," Tian noted.
