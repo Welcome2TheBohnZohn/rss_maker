@@ -1,0 +1,30 @@
+TITLE:
+Human-robot badminton match hailed as 'AlphaGo Moment' for embodied AI
+
+PUBLISHED:
+2026-12-20 16:30:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376572.shtml
+
+ARTICLE TEXT:
+Chinese badminton player Shi Yuqi plays against badminton robot Yulong No. 1 in an exhibition match in Nanjiang, East China's Jiangsu Province on December 19, 2026. Photo: Screenshot of the internet
+China's badminton star Shi Yuqi came from a game down to defeat an AI-powered badminton robot in an exhibition match in Nanjing, East China's Jiangsu Province on Saturday. The exhibition offers a glimpse of artificial intelligence (AI) and robotics' growing role in sports and marks a key commercialization milestone for Chinese robots, moving from laboratory prototype to market-ready product, according to analysts.
+Shi, 30, lost the opening game 4-21 before recovering to win the next two 21-13, 23-21, securing a 2-1 victory, Shanghai-based Thepaper.cn and Guangzhou-based Yangcheng Evening News reported on Sunday.
+Developed by Zhejiang Shenchen Kai Dong Technology Co, the Yulong No. 1 (also known as XA1) drew attention for its rapid movement, precise shots and court coverage, media reported. 
+The AI-powered machine reportedly relies on high-speed visual tracking to predict the shuttlecock's trajectory and counter its opponent's shots. Match videos circulated on Chinese social media show the robot challenging the world-class shuttler and pushing him to a closely contested final game. 
+The robot stands 1.85 meters tall with a 2.1-meter wingspan and uses a sensing system combining dual-vision and millimeter-wave radar to track shuttlecock trajectories and respond to shots, according to its maker's website.
+Designed as a commercial badminton sparring robot, the machine integrates mobile receiving, incoming-ball recognition and racket striking, and has demonstrated long-term returns in sustained human-machine rallies. It holds the Guinness World Record for the most consecutive badminton counter hits with a mobile robot - 1,452, dry in Shaoxing, East China's Zhejiang Province, on December 22, 2025.
+After the match, Shi said that the pressure was "huge" and praised the machine's strength, saying it had exceeded expectations with few obvious weaknesses, according to Yangcheng Evening News. Shi said the robot moved quickly, hit hard, and was at the highest difficulty for the exhibition -  ordinary badminton fans would likely struggle against it.
+Videos of the match spread widely across Chinese social media on Saturday: The hashtag #ShiYuqiVsRobot trended on Sina Weibo, and related clips drew more than 820 million views on Douyin, according to media reports.
+One internet user said the robot's line calls were "too precise to believe," marveling at its speed and 2.1-meter wingspan. Another offered a cooler take: With computing power far outstripping the human brain, routine feints rarely deceive the machine, and winning comes down to shot consistency, pace and placement - though with current hardware still imperfect, "Shi should win if he plays seriously."
+Some analysts and foreign media framed the exhibition as part of China's broader push to bring AI and robotics into elite sports training, likening it to the famous 2016 match between South Korean Go champion Lee Sedol and Google's AlphaGo. South Korean outlet Xportsnews reported on Saturday that just as the Lee-AlphaGo contest drew global attention in 2016, the badminton world was now writing its own fascinating chapter.
+Despite those strengths, Shi said the robot's physical structure still imposed limits: Fixed mechanical arm movement created response delays against very fast attacking shots. He added that human stop-start pace changes, feints and rhythm shifts remained effective ways to challenge such systems.
+Despite those limits, Shi said the technology could become a valuable training aid for badminton, calling it stable, defensively precise and highly accurate in shot placement.  
+The Nanjing exhibition match is the latest sign that robots are moving beyond novelty demos into sports settings, from running and football to training and rehabilitation. As AI and robotics advance, whether machines can become more sophisticated practice partners — or even compete more regularly against humans — is emerging as a new frontier in sport.
