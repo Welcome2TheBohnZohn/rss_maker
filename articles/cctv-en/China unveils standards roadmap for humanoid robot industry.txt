@@ -1,0 +1,33 @@
+TITLE:
+China unveils standards roadmap for humanoid robot industry
+
+PUBLISHED:
+2026-12-19
+
+SOURCE:
+CCTV English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.cctv.com/2026/12/19/ARTIS7H0n2CWXS1EBeqJIlPW261219.shtml
+
+ARTICLE TEXT:
+People watch a humanoid robot carrying a box at an AI innovation and education base in Fangchenggang, south China's Guangxi Zhuang Autonomous Region, Oct. 17, 2026. (Xinhua/Lu Peng)
+
+BEIJING, Dec. 18 (Xinhua) -- China unveiled guidelines on developing a national standards system for the humanoid robot industry on Friday, setting a target to formulate at least 100 key standards by 2028 to support the industry's high-quality development.
+
+The guidelines, jointly issued by the Ministry of Industry and Information Technology (MIIT) and eight other government departments, call for building a systematic, science-based and coordinated standards system by 2028, with more than 200 enterprises and public institutions participating in its implementation.
+
+The standards framework set out in the guidelines covers six areas: common foundational standards, brain-inspired technologies and intelligent computing, robot limbs and components, complete robots and systems, applications, and safety and ethics.
+
+Humanoid robots are a new generation of AI-powered intelligent terminals with human-like forms and capabilities, designed to perform complex tasks autonomously. Their industrial ecosystem spans a wide range of fields, including AI-powered "brains," motion-control technologies, joints, sensors, computing systems and data.
+
+Liang Liang, an official with the MIIT, said the industry is at a critical stage, transitioning from breakthroughs in individual technologies to large-scale deployment, making the formulation of standards essential to the sector's growth.
+
+Priorities in standards-setting will be given to areas with urgent industrial needs and higher risks, Liang said, adding that the standards will be updated in response to technological advances and new application scenarios, and businesses, research institutes, universities and end users are welcome to participate in the formulation work.
+
+The push for standards comes as China steps up efforts to promote the development and application of humanoid robots. In the first half of 2026, the country developed more than 400 humanoid robot models and produced over 40,000 units, with full-year output expected to exceed 100,000 units, according to the MIIT.
+
+Humanoid robots and embodied AI products are being broadly tested and applied in more than 300 scenarios, including warehousing, logistics, catering, retail and household services.
