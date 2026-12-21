@@ -1,0 +1,37 @@
+TITLE:
+China tests world's first in-orbit remote laser cutting for space maintenance
+
+PUBLISHED:
+2026-12-21 22:03:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376661.shtml
+
+ARTICLE TEXT:
+A view of the Earth captured from China's space station Photo: China Manned Space Agency
+Monday marked the third anniversary of China's first experimental extravehicular maintenance operation on its space station. Among the latest advances in the field, China successfully conducted the world's first remotely operated precision laser cutting experiment in the extreme conditions of space, hundreds of kilometers above the Earth, CCTV News reported on Monday.
+The experiment, along with a series of extravehicular activities over the past three years, has placed China among the world's leaders in extravehicular maintenance and in-orbit operations, a Chinese researcher specializing in spacecraft control told the Global Times on Monday, noting that China has established a mature system coordinating the work of taikonauts, robotic arms and ground support teams.
+CCTV News likened the laser cutting experiment to performing "minimally invasive surgery" on space equipment, describing it as a major breakthrough in China's in-orbit maintenance and equipment manufacturing technologies.
+Devices used in the experiment integrate a multistage visual guidance system, an "8+2" axis fine-positioning mechanism, a precision capture mechanism with three degrees of freedom and a laser.
+Researchers incorporated the various processes involved in precision laser machining on the Earth into a compact device capable of operating in orbit, with the entire system designed to achieve millimeter-level positioning and micrometer-level cutting precision, according to CCTV News.
+A major challenge was how to accurately locate and cut a target under the difficult viewing conditions in space. By adapting industrial-grade laser equipment to meet the stringent reliability requirements of space operations, researchers overcame a key technical obstacle to the wider application of precision cutting in spacecraft maintenance, the report said.
+The experience gained from the experiment will help China develop the capacity to carry out routine repairs outside the space station and significantly extend the service lives of both the station and future large spacecraft, according to the report.
+The experiment marks a further expansion of China's extravehicular operations from equipment installation and assembly to complex repairs of damage sustained in orbit, Kang Guohua, a senior member of the Chinese Society of Astronautics and a professor of aerospace engineering at Nanjing University of Aeronautics and Astronautics, told the Global Times on Monday.
+Through coordination among taikonauts, the space station's robotic arms and ground support teams, China is now capable of conducting detailed inspections, repairing damage and replacing components in the vacuum of space and amid extreme temperature fluctuations, Kang said.
+The range of maintenance operations has also expanded beyond tasks performed directly by taikonauts to include remote operation of robotic arms and experiments in machining materials in orbit. China has independent control over the core equipment involved and continues to gain experience in handling complex equipment failures, according to Kang.
+Huang Yu, a professor at Huazhong University of Science and Technology whose team jointly developed the laser maintenance device with the Shanghai Institute of Space Power-Sources, said that regular maintenance and precision repairs of external equipment are essential to the safe operation of a space station over an extended period, the Science and Technology Daily reported.
+Despite the technical challenges posed by the harsh space environment, the team took just one year to complete the entire development process, from the initial design and proof-of-concept prototype to flight-ready equipment, according to the report.
+For large space facilities to remain in service over the long term, the ability to carry out external repairs is indispensable, Kang said. On the space station, such repairs help maintain the stability of its systems against the risks of damage from space debris and aging equipment, he added.
+The technology and experience could also be applied to manned lunar exploration and the construction of a lunar research station, supporting equipment inspections, component replacement and emergency operations on the lunar surface, he said.
+For the commercial space industry, wider application of these technologies could usher in an era in which "virtually anything in space can be repaired," allowing faulty equipment that would otherwise be discarded to be serviced in orbit, Kang said.
+China has completed several missions to repair and protect equipment outside the space station.
+On March 2, 2024, the Shenzhou-17 crew completed repairs to the solar arrays of the Tianhe core module, whose power cables had been damaged by space debris. On December 17 that year, the Shenzhou-19 crew installed space debris protection devices and inspected and serviced external equipment during a nine-hour operation, setting a new duration record for Chinese taikonauts' extravehicular activities.
+On August 28 this year, the Shenzhou-23 crew completed another round of repairs to the solar arrays and installed additional protection against space debris. It was the second time Chinese taikonauts had carried out extravehicular repairs to the solar arrays, helping ensure a safe and stable power supply for the station, according to the China Manned Space Agency.
+Although China began developing extravehicular maintenance capabilities later than the US and Russia, it has moved fast, Kang said, crediting in part the emphasis Chinese engineers placed on making components to repair and replace from the early stages of the space station's design.
+"China will keep expanding its repair tool kit and refining contingency plans for different operating conditions, laying a solid technical foundation for major space missions such as manned lunar landings and deep-space exploration," Kang said.

@@ -1,0 +1,30 @@
+TITLE:
+'AI for me, not for thee,' Anthropic is turning the AI world against itself
+
+PUBLISHED:
+2026-12-21 20:21:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376649.shtml
+
+ARTICLE TEXT:
+Anthropic File photo: VCG
+Humans invented AI. Now US AI company Anthropic wants to decide who gets to push it forward.
+Over the weekend, Anthropic managed to unite tech giants, the open-source community, academics, and investors - against itself. The backlash quickly snowballed into a movement dubbed "DeClaude." US entrepreneur Elon Musk, AI pioneer and AMI Labs (a frontier AI research lab) founder and chairman Yann LeCun, open-source AI community and collaboration platform Hugging Face CEO Clément Delangue, Nvidia, as well as more leading tech companies and tech heavyweights all found themselves on the same side. That's quite a coalition - an Avengers-level team-up.
+What happened? On Friday local time, Anthropic announced that starting with its next Claude Opus model, it would block external users from using Claude for large language model pretraining research. Anthropic's own internal research models are exempt. This means that other people cannot use Claude to research how to train new models, but Anthropic can. 
+Anthropic's stated reason is that dangerous models without safeguards could spread, progress could outpace human control as models help build better models. But the double standard is hard to miss. When outside developers use Claude to study AI pretraining, it's treated as a safety risk. When Anthropic conducts its own research and pushes ahead behind closed doors, it's supposedly safe and is in the interest of humanity. In other words, Anthropic can sprint ahead in AI; everyone else better stay in the slow lane. So what's really being protected here: AI safety, or Anthropic's own throne? 
+In response, Musk said Anthropic's safeguards had a "far too large" "blast radius." Delangue called it a "very bad decision," warning it would accelerate the concentration of extraordinarily powerful authority and technological capability in the hands of a few, making the world less safe. LeCun declared it was "time to declaude." Nvidia's official X account wrote, "Trying to restrict research confuses us."
+What has particularly angered developers is what Anthropic itself has admitted about its past practices. The company said that as early as the release of Claude Fable 5.2 in November, it had already deliberately limited the model's skills during training. Even earlier, in June, it launched a safeguard that weakened Claude's responses without telling users. People were spending real money on subscriptions, only to discover that Anthropic had been secretly making the model dumber behind their backs. As a result, a wave of university groups and paying users canceled their Claude's subscriptions.
+AI was never invented by any single company. Today's achievements are built on decades of computer science research, academic papers, shared code, open-source tools, and the collective knowledge of researchers around the world.
+That's the power of an open ecosystem: no one has to start from scratch. Knowledge becomes a ladder for everyone to climb, not private property for any one company to own.
+Anthropic has surely made meaningful technical contributions and has the right to set reasonable boundaries around safety. But it should not forget that the ground it stands on was paved by many others together.
+After benefiting from open research and making enormous profits, Anthropic is now trying to pull up the ladder behind it, closing off the path to the summit for others still climbing, all in the name of safety. Wanting to stay ahead in business is understandable. But dressing up self-interest as a contribution to the safety of all humanity is sheer hypocrisy.
+Anthropic's latest announcement sounds remarkably similar to its CEO's argument that "export controls on chips, crackdowns on distillation, and rapid increases in lab security slow down China," in order to preserve US' technological lead. Seems that Anthropic wants everyone else to slow down in the name of safety while keeping the advantages for itself. That's pure greed. Global AI governance should not be left in the hands of a handful of such companies.
+What we truly need to guard against is not just AI becoming uncontrollable, but also those who control AI becoming accustomed to making decisions for everyone else. What we must protect is not just the safety of AI models, but also open knowledge, freedom of research, and everyone's right to help shape the future of technology.
+Humans created AI to open more doors - not to let the first few who get the keys lock everyone else out.
