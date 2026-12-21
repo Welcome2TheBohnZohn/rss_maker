@@ -1,0 +1,45 @@
+TITLE:
+New tech to tackle aging wind turbines
+
+PUBLISHED:
+2026-12-21
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/21/WS6b287ccbe4b03ebf851a3731.html
+
+ARTICLE TEXT:
+Editor's note: As protection of the planet's flora, fauna and resources becomes increasingly important, China Daily is publishing a series of stories to illustrate the country's commitment to safeguarding the natural world.
+Chinese companies and research institutes are accelerating efforts to commercialize recycling methods for retired wind turbine blades, bracing for a new wave of aging equipment in the world's largest wind power market.
+China's installed wind power capacity reached 700 gigawatts by the end of September, up 20.4 percent from a year earlier, according to the National Energy Administration.
+Many turbines built during the industry's early expansion are nearing their designed 20-year lifespan, turning end-of-life disposal into an urgent priority for the clean energy industry.
+China's cumulative retired wind capacity is projected to reach 5.35 GW in 2026, according to a 2025 industry report cited by Hou Xianglin, a researcher at the Chinese Academy of Sciences' Institute of Coal Chemistry. By 2030, more than 31,000 turbines — totaling 45 GW, or enough generating capacity for more than 30 million homes — are expected to be taken offline.
+Blade bottleneck
+While metal turbine parts such as towers, generators and cables already have established scrap markets, turbine blades pose a far tougher challenge.
+Blades are typically made of 60 to 70 percent fiberglass and 20 to 30 percent epoxy resin. Manufacturers prize these materials for being lightweight, strong and resistant to heat and corrosion. However, because they form a thermoset composite — plastic permanently hardened by heat during manufacturing — they cannot simply be melted down and remolded.
+"Glass fiber is like reinforcing steel, and resin is like cement," Hou said. Once cured into a cross-linked structure, the two materials are extremely difficult to separate without damaging the fibers or consuming excessive energy.
+To address this bottleneck, enterprises are advancing multiple recycling routes from laboratory research and pilot testing toward industrial-scale production.
+In northern Shanxi province, Shanxi CIG Installation Group is building the region's first demonstration plant for the physical recycling of renewable energy solid waste.
+Backed by a first-phase investment of about 155 million yuan ($23.1 million), the 5.3-hectare facility is scheduled to open by May 2027. It will process 10,000 metric tons of retired blades and 5,000 tons of solar panels annually, producing more than 20,000 tons of recycled products a year, according to the company.
+Ren Rui, the company's chairman, said the production line will initially adopt a physical recycling route equipped with automated crushing, screening, conveying and molding systems. While this mature mechanical method rapidly shrinks waste volume to make construction molds and shipping pallets, it cannot separate the resin from the fiberglass, leaving the recycled output weaker and less valuable than virgin materials.
+Economic viability remains a common stumbling block across all recycling pathways. Hou estimated that treating one ton of retired blades currently costs around 1,000 to 3,000 yuan, while dismantling and transporting a single turbine can run into hundreds of thousands of yuan. Ren added that because blades are bulky, haulage costs remain high even after they are cut into sections.
+To achieve high-value recovery, Shanxi CIG Installation Group is partnering with Hou's research team to build a parallel 1,000-ton-per-year chemical depolymerization pilot line slated to open in 2027. The process uses solvents and chemical catalysts at mild temperatures to break down the molecular bonds in the epoxy resin, cleanly releasing the fiberglass.
+Hou said that trials have achieved an epoxy resin degradation rate exceeding 99 percent and a fiber recovery rate above 96 percent, with strength loss in recovered fibers kept within 5 percent.
+The team estimates treatment costs at 1,500 to 2,000 yuan per ton. The reclaimed glass fibers can be reused to manufacture new composite materials, while resin-derived oligomers and chemical feedstocks can reenter the materials and chemical supply chains.
+In the northern port city of Tianjin, Datang Environment Industry Group and North China Electric Power University are advancing a thermal route using a continuous tunnel kiln capable of handling large blade sections.
+The process heats the waste in an oxygen-free chamber to decompose the resin without burning the glass, followed by a mild oxygen wash to strip away leftover carbon soot.
+Laboratory data shows the process recovers 95 percent of the fiberglass while boosting its maximum tensile strength — its resistance to breaking under tension — by 26 percent to 853 megapascals. Flammable gases released during heating are captured and fed back into the kiln to cut external fuel demand.
+Datang Environment has completed China's first large-material continuous pyrolysis demonstration unit and is advancing environmental and energy assessments for a demonstration base in the Tianjin Ziya Economic and Technological Development Zone. A 1,000-ton line is targeted for completion by late 2027, with annual capacity planned to expand to 20,000 tons.
+The Tianjin project aims to generate revenue from disposal fees paid by wind farm operators and blade makers, sales of reclaimed fiberglass, and savings from reused waste heat. Its team projects a 5.6 percent investment return during the demonstration stage, rising to 10 percent to 15 percent after expansion.
+Industry experts expect these recycling approaches to coexist. Physical processing offers near-term capacity and relatively low entry costs; pyrolysis can recover fiber while using part of the resin as energy; and chemical depolymerization aims to preserve both fiber and resin value.
+Their competitiveness will depend on blade composition, transport distance, plant scale, energy use and markets for recycled products.
+In 2023, six Chinese government bodies — including the State planner, the National Development and Reform Commission — called for national recycling capacity to match equipment retirements by 2030.
+Ren and Hou said that scaling up urgently requires national standards for turbine dismantling, sorting and recycled products, clearer delineation of extended producer and generator responsibilities, and more demonstration projects in wind-rich regions.
+Ren suggested setting up small-scale pretreatment stations near wind farms to avoid long-distance transport of oversize blade sections and to lower logistics expenses.
+As large numbers of wind turbines reach the end of their service lives, whether such technical solutions and business models can be replicated at scale will determine whether the wind power industry can close the final loop in its green life cycle.
+Contact the writers at houliqiang@chinadaily.com.cn

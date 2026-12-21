@@ -1,0 +1,64 @@
+TITLE:
+China's humanoid robot makers accelerate industrial deployment through open innovation, growing partnerships
+
+PUBLISHED:
+2026-12-20 22:10:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376596.shtml
+
+ARTICLE TEXT:
+A TianGong 3.0 robot demonstrates electrical equipment maintenance at the 2026 X-Humanoid Ecosystem Day in Beijing on December 19, 2026. Photo: Li Hao/Global Times
+When Tang Jian, CTO of Beijing-based humanoid robot developer X-Humanoid, took the stage at a conference in Beijing on Saturday, he handed part of his presentation over to an unusual "colleague" - a humanoid robot developed by his own team.
+Standing alongside Tang, the TianGong 3.0 humanoid walked the audience through a PowerPoint slide explaining the technology behind its ability to coordinate speech and gestures, demonstrating the very capabilities it was describing. And, the robot knew when to wrap up the presentation.
+"After all, Mr. Tang only asked me to present one slide. He didn't ask me to host the whole event," it quipped, handing the stage back to Tang.
+Later that morning, a video shown at X-Humanoid's global partner conference offered another glimpse into the rapidly advancing capabilities of Chinese robots. On a pilot production line, robots were assembling components for other humanoids.
+From giving presentations and running half-marathons to performing precision assembly tasks, China's humanoid robots have demonstrated marked progress. Now, manufacturers are turning their attention to how these capabilities can translate into productivity gains.
+"In a competition, you only have to get it right once. In the physical world, you have to get it right 10,000 times," said Li Chunzhi, chief operating officer of X-Humanoid.
+China had more than 400 models of humanoid robots in the first half of 2026. Full-year production is expected to surpass 100,000 units, according to the Ministry of Industry and Information Technology (MIIT). 
+As production expands, leading Chinese robot makers, including X-Humanoid, Galbot, EngineAI and AgiBot, have stepped up efforts to open their technologies to developers, universities and industrial partners, seeking to accelerate the development of applications across industries.
+Beyond speed
+Among the products unveiled by X-Humanoid on Saturday was TianYi 3.0, a wheeled humanoid robot designed for industrial applications. With a maximum payload of 11 kilograms per arm, the robot can work at heights of up to 2 meters and supports autonomous charging and battery replacement without shutting down.
+The company also introduced two upgraded AI models, Pelican-Unify 2.0 and Pelican-VL 3.0, aimed at improving robots' ability to understand their surroundings, anticipate the consequences of their movement and adjust their actions when conditions change.
+Tang said that one of the challenges facing the industry is bridging the gap between AI models' increasingly sophisticated reasoning capabilities and their ability to execute tasks in the physical world.
+A robot preparing a steak, for instance, may have to complete 10 to 20 steps, making decisions and adjusting its movements throughout the process, he said. "When you're cooking a steak or baking a cake, you generally have to think as you proceed." 
+At X-Humanoid's pilot production facility, wheeled robots have undertaken seven precision assembly tasks in manufacturing the TianGong 3.0 humanoid, including installing chips, fitting bearings and connecting electrical plugs, according to the company.
+In the video shown at the conference, a robot carefully picked up a tiny screw, positioned it and used an electric screwdriver to secure a handle onto the back of another humanoid. At a nearby workstation, another machine aligned a bearing with a robotic arm joint before pressing it into place.
+The robots must continuously adjust their movements based on changes in contact and force, a company worker explained.
+"Even a deviation of one millimeter could cause the installation to fail or even damage the component," the worker said, referring to the installation of a lightweight plastic bushing inside the robot's head.
+Some of the technological advances supporting industrial applications have come from an unlikely testing ground - the half-marathon course.
+X-Humanoid's TianGong
+ won Beijing's inaugural humanoid robot half-marathon in 2025. In April this year, Chinese smartphone maker HONOR's Lightning claimed the title in 50 minutes and 26 seconds. 
+Four months later, X-Humanoid secured 15 gold, 12 silver and 18 bronze medals at the second 
+World Humanoid Robot Games
+, topping the overall medal count, according to the company. Its TianGong Ultra completed the 100-meter sprint in just 8.64 seconds. 
+Xiong Youjun, CEO of X-Humanoid, said that preparations for a single half-marathon led to more than 1,000 technical improvements. Vibrations during running exposed problems with electrical connections, while prolonged exercise helped engineers address overheating in robotic joints, Xiong told the Global Times on Saturday. 
+The next race, scheduled on April 18, 2027, will raise the bar further, with remote control set to be eliminated in the racing category, according to the organizers. X-Humanoid launched a global recruitment drive for teams to compete in the 2027 Beijing humanoid robot half-marathon using its hardware, algorithms and technical expertise.
+"University research teams can use our championship-winning robots free of charge. Even developers without the backing of a major company can form teams and compete," Xiong said.
+Growing together
+X-Humanoid on Saturday announced a five-year plan to commit 3 billion yuan ($447.36 million) worth of resources to supporting the development of an embodied AI ecosystem.
+In the first year, the company plans to provide 1,000 robots to selected universities worldwide, offer developers 100,000 hours of computing time on graphics processing units and allocate 100 million yuan in incentives for 10 demonstration projects.
+"The industry has no shortage of individual technological breakthroughs. What we lack is a common technological foundation and mechanisms for collaboration," Xiong said.
+Other Chinese robot makers are pursuing similar strategies.
+Earlier this month, Beijing-based Galbot unveiled development tools allowing customers to design tasks, test them in simulated environments and deploy them on robots. 
+In November, 
+Shenzhen-based EngineAI
+ announced plans to work with industry funds to provide 1 billion yuan in financial support for partners developing commercial applications. Shanghai-based AgiBot has announced plans to donate its open-source operating system to the OpenAtom Foundation to help build an open-source community for the development of humanoid robotics. 
+The division of labor is already taking shape at the Jiangsu Institute of Metrology in East China, where researchers have worked with X-Humanoid and instrument manufacturer Beijing ConST Instruments Technology to automate the testing of measuring instruments.
+The institute supplied its expertise in testing procedures and accuracy requirements. ConST opened up its equipment control interfaces and provided meter-reading algorithms, while X-Humanoid supplied robots.
+The resulting system can check the accuracy of about 200 infrared thermometers a day, roughly five to six times the number a human operator can handle, Gordon Li, head of 
+X-Humanoid's TianGong
+ business unit, said at an industry forum recently..
+He acknowledged that some of the company's engineers were still stationed at the institute to refine the system together with customers. Replicating that approach across numerous industries would be difficult, he said.
+For Li, the next measure of progress is whether customers are willing to place repeat orders, partners can earn sustainable returns, and new deployments can proceed without the original engineering team remaining on-site for extended periods.
+"The robots are entering a mature industrial system. What we are doing is filling in that small part of the process that has been the hardest to automate," Li said, adding that "building an ecosystem goes beyond posing for a photo. It means running a business together."
+China is stepping up efforts to establish common rules for the industry. A national guideline published this week calls for 100 key standards for the humanoid robot industry to be developed by 2028, covering areas including testing, reliability, applications and safety. 
+For Zhang Wei, vice president of Baidu AI Cloud, one sign of the industry's eventual success may be how little attention robots attract.
+Looking ahead to the next decade, Zhang said at a recent symposium that as embodied AI technology advances, the presence of robots in workplaces and homes could become so commonplace that people barely notice them.
+For an industry that has captured global attention with record-breaking sprints and spectacular demonstrations, its next milestone may well come when robots performing everyday tasks no longer make headlines.

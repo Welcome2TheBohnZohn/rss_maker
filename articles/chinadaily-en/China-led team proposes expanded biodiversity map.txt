@@ -1,0 +1,32 @@
+TITLE:
+China-led team proposes expanded biodiversity map
+
+PUBLISHED:
+2026-12-21
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/21/WS6b288041e4b03ebf851a3785.html
+
+ARTICLE TEXT:
+An international research team led by Yunnan University in Kunming, capital of Southwest China's Yunnan province, has proposed expanding the global map of biodiversity hot spots from 36 regions to 49, identifying areas that warrant conservation attention before they lose much of their natural habitat.
+Drawing on millions of plant records, the researchers identified regions with high concentrations of rare species that may have been overlooked under traditional criteria for defining biodiversity hot spots.
+The proposed map retains all 36 established hot spots, redraws the boundaries of 21 of them and adds 13 new regions across five continents, including China's Qinling-Daba Mountains and the Amazon Basin, according to the study published in Science Advances, an open-access multidisciplinary journal.
+The 49 regions cover 27.56 percent of the world's land area. Their boundaries overlap with the known distributions of about 85 percent of the vascular plant species classified by the team as rare and more than 91 percent of threatened terrestrial vertebrate species.
+Yang Yin, a co-lead author and assistant research fellow at Yunnan University's Institute of International Rivers and Eco-Security, said traditional hot spot criteria have long guided conservation priorities but may overlook biodiversity-rich regions where natural habitats remain largely intact.
+Under the traditional criteria established by Conservation International, a region must contain at least 1,500 vascular plant species found nowhere else and have lost at least 70 percent of its original natural vegetation, Yang said.
+While these criteria help direct resources toward areas where unique species are already under severe pressure, they can also exclude regions rich in biodiversity where much of the natural habitat remains intact, he said.
+Liu Xin, another co-lead author of the study, began the analysis with more than 54 million plant specimen records from the Global Biodiversity Information Facility. After standardizing species names, removing duplicates and checking geographic locations, the researchers retained more than 30 million records covering about 315,400 species.
+The team tested two definitions of rarity: species recorded at no more than three collection sites worldwide and those recorded at no more than five. The broader definition identified about 110,000 species.
+A low number of records may indicate that a plant is genuinely uncommon or simply that its habitat has not been adequately surveyed, Yang said.
+The broad geographic pattern remained consistent when the researchers adjusted the rarity threshold and accounted for differences in sampling effort, although improved data could still lead to changes in some boundaries, he added.
+Rather than simply ranking regions by the number of rare plants they contain, the researchers, guided by co-corresponding author Wu Ruidong of Yunnan University, sought to identify areas containing species that are poorly represented elsewhere.
+They also examined combinations of connected regions that could protect more species while covering less land.
+The analysis identified 42 regions. The researchers then combined these findings with the 36 established hot spots and used ecological and geographic features to determine the final boundaries of the 49 regions.
+The Qinling-Daba Mountains illustrate how the novel approach could identify previously overlooked areas of biodiversity.
+The new map does not indicate how much land is already protected. Instead, it can help countries identify habitats requiring further surveys, determine where existing nature reserves could be connected and assess where additional conservation funding could have the greatest impact, the researchers said.
