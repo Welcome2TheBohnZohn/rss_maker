@@ -1,0 +1,41 @@
+TITLE:
+US Senate passes sweeping chip export control package, raising concerns over global semiconductor supply chains
+
+PUBLISHED:
+2026-12-21 19:39:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376647.shtml
+
+ARTICLE TEXT:
+Workers operate smart equipment in the packaging and testing of power chips at a semiconductor company in Suqian, East China's Jiangsu Province on September 16, 2026. Photo: VCG
+The US Senate passed a package of export control legislation Sunday morning local time, incorporating provisions from the AI Overwatch Act, the Chip Security Act and the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act, according to a statement released by US Senator Elizabeth Warren, ranking member of the US Senate Committee on Banking, Housing, and Urban Affairs.
+The legislative push marks a further escalation of Washington's technology restrictions on China, with repercussions potentially extending beyond bilateral trade. Greater legislative intervention in chip exports and efforts to extend US restrictions to other countries could heighten regulatory uncertainty for global businesses, weaken US technology companies' competitiveness and accelerate the restructuring of global semiconductor supply chains, Chinese experts said.
+The bill passed by the US Senate is scheduled for consideration by the US House of Representatives on Monday. It would give Congress power over exports of advanced chips, impose new requirements for businesses to track their chips to combat smuggling, and require US allies to restrict more sales of chipmaking equipment to China, including ASML's DUV immersion chipmaking machines, Reuters reported on Sunday.
+The widening scope of US chip export restrictions, as reflected in the MATCH Act, could set in motion a process of reducing reliance on US technologies in certain parts of the global semiconductor sector, Ma Jihua, a veteran industry analyst, told the Global Times on Monday. Although US technologies remain indispensable in many key areas, concerns over exposure to US export controls may increasingly influence how overseas companies select suppliers, allocate investment and develop future technologies, said the industry expert.
+Domestic tensions
+The legislation was introduced by US Senator Tom Cotton and passed without amendment by unanimous consent, according to official US Senate legislative records.
+Lawmakers had hoped to include the export controls in a sweeping defense policy bill. When that legislation faltered, they acted quickly to pass the tech package on its own, the Associated Press (AP) reported on Sunday. 
+Republican Senator Jim Banks described the legislation as "the strongest package of export controls of all time" in a post on X, claiming that his overwatch bill "will stop our best chips from going to China."
+The rapid advancement of the legislation reflects a growing push among US lawmakers to institutionalize technology restrictions against China, said Ma. "By seeking to tighten export controls through legislation, US lawmakers could further politicize semiconductor trade, making it more difficult for Washington to adjust its restrictive policies in response to market realities and adding to the already substantial barriers to normal economic and technological exchanges between China and the US and beyond," Ma said.
+The potential economic repercussions of the proposed legislation have also drawn warnings from Chinese authorities.
+China urges the US to respect the laws of the market economy, stop politicizing and weaponizing economic and trade issues, and create a favorable environment for China-US economic and trade cooperation, Chinese Foreign Ministry Spokesperson Guo Jiakun said on Monday. Guo made the remarks in response to a question about the US Senate's passage of new legislation tightening export controls on advanced AI devices to further limit China's access to advanced technologies.
+China's position on US chip exports to China is consistent and clear, Guo said, noting that China has made clear its solemn position on relevant legislation and firmly opposes the US overstretching the concept of national security, abusing export controls and imposing illegal sanctions.
+China will take resolute measures to firmly safeguard its sovereignty, security and development interests and protect the legitimate rights and interests of Chinese enterprises, Guo said.
+Previously, China's Ministry of Commerce (MOFCOM) also expressed strong dissatisfaction with and firm opposition to the relevant bills. Responding to a media question on December 10 about the inclusion of provisions from the MATCH Act, the AI Overwatch Act and other bills in the US National Defense Authorization Act for Fiscal Year 2027, a MOFCOM spokesperson warned that if enacted into law, the measures would seriously disrupt the international economic and trade order and the stability of global semiconductor industrial and supply chains, while running counter to the interests of relevant US industries and companies.
+Mounting opposition
+The commercial implications of Washington's export restrictions were highlighted by Nvidia CEO Jensen Huang during a Senate Banking Committee hearing on December 3. The Nvidia CEO said the company's market share in China had fallen from 95 percent four years ago to virtually zero, arguing that such a situation was disadvantageous to the US.
+The international opposition is also evident in Europe, where Washington's efforts to extend its semiconductor export restrictions to overseas suppliers through the MATCH Act have raised concerns over both industrial competitiveness and autonomy over trade policy.
+Dutch Prime Minister Rob Jetten said on December 16 that the Netherlands, alongside France, Germany and other countries, was making considerable efforts to prevent the adoption of the MATCH Act, according to Agence Europe.
+Jetten also told the US President Donald Trump that the MATCH Act was a "bad, bad bill," Reuters reported on December 16, citing Dutch broadcaster NOS. The Netherlands opposes the bill on sovereignty grounds and argues it would ultimately harm both US and Dutch interests by accelerating China's efforts to develop rival technology, according to the report.
+The resistance from European governments has been echoed by the region's business community. The Federation of German Industries, the Movement of the Enterprises of France and the Confederation of Netherlands Industry and Employers (VNO-NCW) expressed serious concerns in a joint statement about the proposed legislation's potential impact on industries on both sides of the Atlantic, international supply chains and transatlantic economic relations.
+For European semiconductor equipment manufacturers, the potential costs could go beyond immediate revenue losses. ASML itself has warned of the potential unintended consequences of further export restrictions, including the risk of eroding its technological leadership, Reuters reported on December 9.
+The opposition from European governments and businesses highlights growing tensions between Washington's export control policy and the economic interests of its allies. Increasingly fragmented markets could weaken the industrial partnerships that underpin the competitiveness of US technology companies and disrupt global semiconductor supply chains, Ma said.
+Peng Bo, a research fellow at the Chinese Academy of International Trade and Economic Cooperation under the Ministry of Commerce, told the Global Times on Monday that while US technologies remain difficult to replace in many critical areas, overseas companies may increasingly diversify their suppliers and pursue regionalized production to mitigate regulatory risks.
+Over time, Washington's reliance on export controls to preserve its technological advantage could increasingly prove counterproductive, raising questions about the sustainability of a seemingly "shrewd strategy" that seeks to turn technological leadership into geopolitical leverage, said Peng.

@@ -1,0 +1,33 @@
+TITLE:
+China's Qianfan satellites constellation likely to take initial shape in 2027: Shanghai official
+
+PUBLISHED:
+2026-12-21 18:36:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376641.shtml
+
+ARTICLE TEXT:
+Long March-6 carrier rocket carrying a new group of Qianfan satellites blasts off from the Taiyuan Satellite Launch Center in North China's Shanxi Province on December 5, 2024. Photo: VCG
+China's Qianfan satellites-borne internet constellation is expected to take initial shape in the first half of 2027, a Shanghai official said, as the country makes fresh progress in expanding satellite applications across multiple sectors, from broadband communications to meteorological monitoring.
+A total of 274 satellites have been successfully launched for the constellation, Li Lei, an official with Shanghai's Songjiang district government, said at the inauguration of satellite manufacturer Orbital Voyager's headquarters located in the district, media outlet Jiemian News reported on Monday.
+Developed by Spacesail, the Qianfan satellite constellation is a large-scale low-Earth-orbit satellite network designed to provide high-speed, low-latency broadband internet services to users worldwide.
+In another development, China's Fengyun-3H (FY-3H) meteorological satellite and its ground application system recently entered operation, further enhancing the country's global meteorological monitoring capabilities, the CCTV News reported on Monday.
+Launched on September 27, 2025, the satellite will replace the FY-3D satellite and work in conjunction with the FY-3E, FY-3F and FY-3G satellites, providing more comprehensive remote sensing data for global weather forecasting, climate change monitoring, ecological and environmental monitoring, and disaster prevention and mitigation, said the report.
+Equipped with nine remote sensing instruments, the satellite can combine optical and microwave observations to obtain three-dimensional profiles of typhoons, while its newly developed hyperspectral greenhouse gas monitoring instrument enhances global greenhouse gas detection capabilities, according to China Aerospace Science and Technology Corporation.
+The latest developments come as China accelerates the deployment of satellite constellations, with companies making headway in technological breakthroughs across the space industry.
+In September, Shang Lin, an executive Spacesail said that the company planned to deploy 324 satellites by the end of 2026 and begin providing regional services, Jiefang Daily reported.
+The company has been exploring commercial applications. Following the launch of its first experimental direct-to-device satellite in June, it successfully conducted satellite voice and video calls using unmodified 5G smartphones, according to a report posted on the Shanghai municipal government's website on December 4.
+The accelerated deployment of satellite constellations has fueled growing demand for reliable and cost-effective launch services, spurring efforts by Chinese commercial space companies to develop reusable rockets.
+On Friday, Chinese private space company Galactic Energy successfully completed a vertical takeoff and landing test for its Firebird-6 test vehicle, which reached an altitude of 5 kilometers before landing 1.72 meters from its target, marking an important step toward the recovery and reuse of its Pallas-1 rocket.
+The Pallas-1, designed primarily for launching large satellite constellations and heavy payloads, has a maximum payload capacity of 7 tons to low-Earth orbit and is designed for at least 25 re-uses, the Global Times learned.
+"High-frequency, highly reliable and low-cost launch capacity is essential to ensuring the steady development of satellite internet infrastructure," Yang Haoliang, chief designer and commander-in-chief of the Kinetica-2 rocket program at Chinese commercial space company CAS Space, told the Global Times in November.
+Meanwhile, local governments are stepping up efforts to develop industrial clusters to support the expansion of the commercial space sector.
+The core area of Beijing Satellite Town in the capital's Haidian district is scheduled to begin operations in 2027, according to a report released by Zhongguancun Science City on December 11.
+The project aims to bring together companies engaged in satellite manufacturing, constellation operations, testing and verification, space-based computing and satellite data applications. Plans also include a 20,000-square-meter comprehensive satellite testing facility capable of handling more than 100 satellites annually.

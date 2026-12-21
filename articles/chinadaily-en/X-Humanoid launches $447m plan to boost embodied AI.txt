@@ -1,0 +1,28 @@
+TITLE:
+X-Humanoid launches $447m plan to boost embodied AI
+
+PUBLISHED:
+2026-12-21
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/21/WS6b290737e4b03ebf851a399b.html
+
+ARTICLE TEXT:
+The Beijing Innovation Center of Humanoid Robotics, or X-Humanoid, has unveiled a five-year plan to commit 3 billion yuan ($447 million) in resources to support embodied AI research, industrial applications, developer training and standards development.
+Unveiled at the center's Ecosystem Day event in Beijing on Saturday, the initiative includes plans to provide 1,000 robots to selected universities worldwide in 2027, offer developers 100,000 GPU-hours of computing resources, and allocate 100 million yuan in incentives for 10 demonstration projects.
+The center also launched a global recruitment program inviting companies, universities, and developers to form joint teams for humanoid robot marathon events in 2027.
+Xiong Youjun, general manager at the center, said the embodied AI industry faces challenges including fragmented technology systems, limited openness, weak links between research and industry, and a lack of common standards.
+"What the industry lacks is not individual technological breakthroughs, but a shared technological foundation and mechanisms for collaboration," Xiong said.
+He said that the ultimate value of embodied AI lies in solving real-world problems beyond the laboratory.
+The center has been exploring robot applications in five areas: power inspection, metrology, electronics manufacturing, logistics sorting, and commercial services, with a particular focus on dangerous, dirty, and dull tasks.
+Working with the Jiangsu Institute of Metrology, the center has developed robots to conduct metrological verification of infrared thermometers, temperature and humidity meters, and pressure gauges.
+Fu Xiaoming, deputy director of the institute, said robots could help improve testing consistency and build datasets for future reuse.
+"With robots working in the laboratory, we can record the data in full, giving our customers greater confidence in our testing services," Fu said.
+Tang Jian, the center's chief technology officer, said embodied AI could reach its own "ChatGPT moment" in 2027, as robots become better at adapting to unfamiliar tasks and environments, although uncertainty remains over which technological approach will deliver the breakthrough.
+He identified large-scale deployment and routine operation in industrial settings as key priorities. What matters is not putting on demonstrations for visitors, but having robots work around the clock and create real value for customers, Tang said.
