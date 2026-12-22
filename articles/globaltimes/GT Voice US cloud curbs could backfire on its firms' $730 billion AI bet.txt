@@ -1,0 +1,31 @@
+TITLE:
+GT Voice: US cloud curbs could backfire on its firms' $730 billion AI bet
+
+PUBLISHED:
+2026-12-22 23:11:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376729.shtml
+
+ARTICLE TEXT:
+Aerial photo shows the developing Cloud valley data and intelligent computing center cluster in Ulanqab. Photo: VCG
+Washington's technological restrictions against China are moving from physical chips to the computing power they generate. The US Commerce Department is finalizing a rule aimed at preventing Chinese companies from remotely accessing artificial intelligence (AI) computing power housed in US data centers, Bloomberg reported on Tuesday. 
+The reported push for AI computing restrictions coincides with the passage of the so-called Export Controls Modernization Act of 2026 by the US Congress. The legislation incorporates measures ranging from chip security requirements to tighter restrictions on remote access to advanced chips. Together, they represent an escalation in Washington's AI-related restrictions against China. Together, they mark a significant expansion in the scope of Washington's technology containment. 
+The irony is that Washington is increasingly targeting the very industry underpinning America's AI investment boom. The four major AI hyperscalers, including Alphabet, Amazon, and Microsoft, planned to spend roughly $730 billion on AI infrastructure in 2026, up about 78 percent from 2025, according to an October report by US financial services firm LPL Financial. The sheer scale of these investment commitments underscores the importance of sustained demand for AI infrastructure.
+The financial consequences are becoming tangible. In a regulatory filing last week, US cloud computing giant Oracle disclosed that it would have to return $13.3 billion in customer prepayments following regulatory requirements introduced by Washington in November. The case illustrates how Washington's technology restrictions could disrupt existing commercial contracts and force American companies to rearrange their financial commitments.
+Although Oracle subsequently secured replacement contracts of equivalent combined value, not every cloud provider can count on sustained strong demand to offset regulatory disruptions. Forcing American cloud providers to act as Washington's "cloud police" could saddle them with additional compliance costs, complicate customer acquisition and introduce unnecessary political uncertainty into their long-term investment calculations.
+The risks extend beyond major technology companies. US AI cloud provider CoreWeave, for example, has an $8.5 billion loan facility primarily intended to finance computing infrastructure, according to its latest quarterly filing. For companies making such costly investments, a smaller pool of potential customers could make it harder to generate sufficient revenue to repay debts and deliver returns to investors.
+The IMF warned in its October Global Financial Stability Report that weaker or less durable investment and profitability in AI could lead to a correction in AI-related asset prices, amplified by rising leverage and concentrated exposures. Against such a backdrop, Washington's willingness to inject additional uncertainty into the commercial prospects of its AI industry appears particularly shortsighted.
+Multinational companies and research institutions elsewhere may also have reason to reconsider their reliance on American computing infrastructure. Under US regulations introduced in November, data centers, foreign foundries and chip exporters are required to conduct due diligence on their customers, including examining their ownership and control. 
+If access to advanced computing power increasingly depends on corporate ownership, the location of headquarters and Washington's shifting geopolitical priorities, who can guarantee that today's eligible customers will not become tomorrow's restricted entities? Such uncertainty could erode the commercial appeal of US cloud services globally.
+Washington's seemingly endless game of whack-a-mole risks accelerating the development of the very technological capabilities it seeks to suppress. According to IDC data reported by Reuters in October, Nvidia's share of China's data center AI chip market fell to 34 percent in the first half of 2026, while Huawei's share reached 28 percent. Nine of the 11 Chinese chipmakers tracked by IDC recorded shipment growth.
+China's broader computing infrastructure is also expanding rapidly. As of the end of June, China's intelligent computing capacity had risen 177 percent year-on-year to reach 2,185 EFLOPS. 
+China's "East Data, West Computing" project and cross-regional computing power scheduling help match green electricity resources in the country's western regions with computing power demand in the eastern regions, lowering computing costs and promoting green energy consumption.
+While technological challenges remain, denying Chinese enterprises access to American cloud computing would only strengthen the commercial incentives to develop domestic alternatives. Each additional restriction could accelerate the development of a more self-reliant Chinese AI ecosystem while narrowing the market opportunities for American businesses.
+Washington may believe it is locking China out of the future of AI, but it could instead be locking American companies out of one of the world's most dynamic technology markets. For America's $730 billion AI investment bet, that is hardly a winning strategy.
