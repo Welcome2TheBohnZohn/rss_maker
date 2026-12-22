@@ -1,0 +1,28 @@
+TITLE:
+China's first 'Token-free island' lands in Zhejiang, offering free AI services to visitors, residents
+
+PUBLISHED:
+2026-12-22 15:02:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376693.shtml
+
+ARTICLE TEXT:
+A view of the "Token Free island" in Shengsi county, East China's Zhejiang Province Photo: Courtesy of Alibaba
+East China's Zhejiang Province announced on Tuesday that it will build a "Token-free Island" on Huanglong island in Shengsi county, offering free AI services to digital nomads and visiting tourists. This is the first island in China to launch a "Token-free" service.
+Unlike conventional local governments, which typically send visitors text messages listing local attractions worth visiting and the weather forecast for the coming days, tourists arriving on the island receive a welcome message that reads: "You have entered a Token-free area."
+Visitors who book their trips in accordance with the island-set rules can claim a free one-year Alibaba's QwenWork membership upon arrival, and can continue to use it after leaving the island, according to a statement the company sent to the Global Times on Tuesday. 
+Long-term resident entrepreneurs in the island can also apply for dedicated AI benefits, with individuals eligible to claim approximately 1 billion QwenWork tokens per year, said the company.
+At the same time, the island will open a continuously updated public welfare task pool to all visitors, using AI to solve practical problems on the island and participate in island development, with additional token rewards available upon completion.
+For instance, architects can use AI service to assist with surveying and mapping and to generate renovation plans for aging houses that preserve the architectural character of a traditional fishing island. Those familiar with software development can build lightweight management tools for homestays, ferry schedule queries, and waste collection.
+This year, "token" has become one of China's tech buzzwords, moving from a unit of measurement used by developers and large-model vendors to gauge the volume of information processed by models into everyday office work and daily life.
+This year's Singles' Day, also known as Double 11 Shopping Day in China, saw tokens become a hot commodity.
+On November 2, livestreaming sales host Austin Li, widely known as the "Lipstick King," sold nearly 100,000 monthly memberships for QwenWork office AI service within 30 minutes, representing about 2 trillion tokens in usage allowances, according to Chinese media reports.
+To date, major e-commerce platforms like Tmall and JD.com have rolled out sales entries for tokens, with Zhipu, MiniMax, Alibaba Cloud Bailian, QwenWork, Moonshot and StepFun among the vendors that have successively settling on the platform - a move that industry insiders that will make "topping up computing power as simple as topping up a phone plan."
+Global Times
