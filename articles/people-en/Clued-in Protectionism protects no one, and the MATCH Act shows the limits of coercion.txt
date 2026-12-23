@@ -1,0 +1,34 @@
+TITLE:
+Clued-in | Protectionism protects no one, and the MATCH Act shows the limits of coercion
+
+PUBLISHED:
+2026-12-23
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1223/c90000-20532164.html
+
+ARTICLE TEXT:
+Clued-in | Protectionism protects no one, and the MATCH Act shows the limits of coercion
+The U.S. Senate passed a package of export control legislation on Dec. 20, incorporating provisions from the AI Overwatch Act, the Chip Security Act and the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. The House approved the same text on Dec.21, and the package now awaits the president's signature. Even before the president had put pen to paper, however, Dutch officials offered a blunt assessment: the Netherlands would not negotiate with "a gun to our head."
+Passing the bill may create the appearance of resolve in the U.S., but it cannot conceal the fact that the countries whose cooperation the legislation actually requires have already rejected its premise. When allies say no, the claim that protectionism can be both unilateral and effective collapses.
+Europe has rejected the act openly. On Dec. 21, the European Commission expressed regret at the congressional votes, saying that extraterritorial export control measures "cannot be considered an appropriate approach between close partners" and reminding Washington that the EU "will continue to oppose any implementation of the bill that would harm the EU and its Member States."
+On X, Dutch Prime Minister Rob Jetten called the bill "unnecessary and unwise." Dutch Trade Minister Sjoerd Sjoerdsma was more direct. In an interview, he told Capitol Hill that "we are not interested in having a dialogue about this cooperation with a gun to our head." EU Trade Commissioner Maroš Šefčovič made the same point in more diplomatic language: controls between allies must be agreed, not imposed.
+In the European Parliament, the debate moved quickly from policy to sovereignty. According to Politico, Dutch MEP Bart Groothuis said that the United States is "entitled to its own export policy on semiconductors" but "not entitled to ours." Fellow Dutch MEP Dirk Gotink said the MATCH Act "sends an American torpedo at ASML's balance sheet and at Dutch sovereignty."
+German MEP Bernd Lange, who chairs the European Parliament's International Trade Committee, called the MATCH Act "a dictate" in a parliamentary debate and appealed to his colleagues to "please stop it, otherwise we have to take our guns out of the cellar, like the blocking statute, to defend our economic interests."
+In a joint statement on the MATCH Act in December, business associations from Germany and the Netherlands, including Germany's BDI and the Dutch technology industry association FME, urged their governments to prevent the act's adoption. They highlighted risks to global and transatlantic supply chains and warned against unilateral measures with extraterritorial effects.
+Japan's response has been quieter but no less revealing. Public statements have been restrained, but the markets have not stayed silent. According to The Japan Times, the day after the Senate vote, shares of Tokyo Electron fell 2.1 percent, Kokusai Electric 6.6 percent and Screen Holdings nearly 5 percent. These companies get at least a third of their revenue from China.
+"The Match Act could hit Japanese chip-equipment makers such as Tokyo Electron hardest, reducing their annual operating profit by 20-25 percent," Masahiro Wakasugi, a senior analyst at Bloomberg Intelligence, wrote in a Dec. 15 report cited by The Japan Times.
+Export controls also damage the country imposing them. The most systematic accounting of earlier U.S. controls comes from a 2024 Federal Reserve Bank of New York study cited by the R Street Institute, a Washington, D.C.-based think tank. According to the institute, "affected U.S. suppliers experienced a $130 billion aggregate decline in market capitalization following export control announcements, along with an 8.6 percent drop in revenue, declining profitability, and a 6.6 percent reduction in employment."
+R Street also said that in the three years after the October 2022 U.S. semiconductor export controls were announced, American firms were unable to offset lost Chinese demand with new sales in domestic or allied markets. Because semiconductor companies typically reinvest a large share of their revenue in research and development, lost sales reduce the R&D spending that sustains technological leadership. R Street's conclusion is blunt: the MATCH Act is industrial policy dressed up as national security, yet its effect is to weaken the competitiveness of the firms it claims to protect.
+Nicholas Mulder, an associate professor of history and Milstein faculty fellow at Cornell University, wrote in a post on X that enforcement through the foreign direct product rule would be like a wrecking ball swung at the global semiconductor supply chain, one that would ultimately strike the AI boom and the American economy as well. Industry analysts have reached a similar judgment: the bill is a net negative for the sector.
+There is a further irony. According to the R Street Institute, the localization rate of semiconductor manufacturing equipment in China rose from 25 percent in 2024 to 35 percent in 2025, surpassing China's own targets ahead of schedule. Domestic substitution rates for etching and thin-film deposition equipment already exceed 40 percent. Before the 2022 controls, only one Chinese firm ranked among the global top 20 semiconductor equipment manufacturers. By 2025, there were four. The controls did not slow this trend; they accelerated it.
+At the first session of the 21st G20 Summit in Miami on Dec. 14, Chinese President Xi Jinping said in his speech, "Protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive." The trajectory of the MATCH Act, from drafting to near-enactment, has shown this in practice.
+Europe has said no in public. Japan has felt the cost in its markets. American researchers have quantified the domestic damage from earlier controls in market capitalization and employment. New industries do not acquire real capability by locking competitors out. Stable jobs are not created by severing supply chains. Competitiveness cannot be sustained by trying to dictate where other countries' companies can sell.
+When a measure presented as protecting American interests is denounced as coercion by lawmakers in allied countries, judged counterproductive by a domestic think tank and unlikely to deliver the market paralysis its backers sought, it is already a long way from protecting anyone. This kind of coercive protectionism yields neither new industries, nor new jobs, nor lasting competitiveness. That is the lesson the MATCH Act is teaching.
+Copyright © 2026 People's Daily Online. All Rights Reserved.
