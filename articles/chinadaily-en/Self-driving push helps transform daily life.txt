@@ -1,0 +1,26 @@
+TITLE:
+Self-driving push helps transform daily life
+
+PUBLISHED:
+2026-12-23
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/23/WS6b2b1e7de4b03ebf851a3e04.html
+
+ARTICLE TEXT:
+GUANGZHOU — In Huangpu district of Guangzhou, South China's Guangdong province, a robotaxi is just a few clicks away on the Didi app. After booking, passengers wait only minutes before stepping into a driverless car and settling in for a smooth ride to the many shopping centers and office parks.
+What once belonged in a sci-fi movie is becoming an everyday sight in cities across China. From robotaxis and self-driving buses to unmanned delivery vehicles and mining trucks, autonomous vehicles are moving beyond closed test zones and onto public roads, into airports, ports and industrial sites. The technology is shifting from demonstration to commercial application.
+"With 33 sensors for real-time perception, the vehicle navigates complex scenarios like mixed traffic at intersections and blind spots, while predicting traffic flow and autonomously adjusting driving strategies," said Feng Yincheng, Guangzhou city manager at ride-hailing company Didi's autonomous driving unit. The L4-level vehicle, designed for urban commuting, has been carrying passengers without a driver in Guangzhou for a year.
+Apollo Go has launched a driverless "self-drive tour" service in South China's Hainan province, Pony.ai has extended its service to Shenzhen Bao'an International Airport, and self-driving buses have begun operating in cities including Hangzhou and Guiyang. What would have been regarded as a novelty just a few years ago is enjoying commercial success in multiple Chinese cities and becoming part of people's daily lives.
+As an advanced application of intelligent connected vehicles, autonomous driving is now backed by growing infrastructure in the country. A set of figures illustrates the scale of this transition. Across the country, more than 20,000 demonstration licenses for intelligent connected vehicles have been issued, with over 57,000 kilometers of roads opened for testing and demonstration. Cumulative testing has exceeded 220 million kilometers.
+Nationwide, cities like Changsha, Shanghai and Chongqing are turning themselves into testing grounds for autonomous driving, designating roads for testing robotaxis, unmanned trucks and other commercial vehicles. A clear pattern has emerged in which real-world scenarios attract companies, which then form clusters, helping to shorten the path from testing to commercial application.
+The technology is also reshaping logistics and industrial operations. Self-driving delivery vehicles, often box-shaped and without a driver's cabin, are becoming a familiar sight on city streets and rural postal routes. A first-half 2026 survey by the China Federation of Logistics and Purchasing found that the number of such vehicles nationwide had exceeded 55,000, nearly double that of the same period of 2025.
+Fueling this rapid commercialization is a maturing national policy framework. A series of supportive measures have been rolled out to accelerate the transition, including the first conditional production approvals for L3 vehicles.
+Highlighting the tangible progress made by China's intelligent connected vehicle industry, Xin Guobin, vice-minister of industry and information technology, outlined a balanced approach of prudently advancing regulatory pilots while accelerating large-scale autonomous driving demonstrations. "We will work hand in hand with the global community to steer the industry toward healthy and sustainable growth," Xin said.
+XINHUA-CHINA DAILY

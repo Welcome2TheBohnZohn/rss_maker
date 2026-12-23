@@ -1,0 +1,28 @@
+TITLE:
+SpaceX achieves first full recovery of Starship launch system in single flight
+
+PUBLISHED:
+2026-12-23
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/23/WS6b2b1221e4b03ebf851a3da9.html
+
+ARTICLE TEXT:
+LOS ANGELES -- SpaceX successfully caught the Starship spacecraft with the launch tower's mechanical arms at its Starbase facility in the US state of Texas on Tuesday, marking the first full recovery of both stages of its Starship launch system in a single flight.
+The spacecraft returned to the launch site for catch at about 1:46 pm Central Time (1946 GMT), completing the 16th flight test of Starship, which lasted about 22.5 hours.
+The rocket lifted off from Starbase at about 3:14 pm Central Time (2114 GMT) on Monday. Following stage separation, the Super Heavy booster performed a directional flip maneuver and a boostback burn to return to the launch site. It then executed a landing burn and descended into the launch tower's mechanical arms, known as the chopsticks, for a catch.
+The mission marked the first launch and successful return of a Super Heavy V3 booster, according to SpaceX.
+The Starship spacecraft continued its flight into orbit and deployed 24 Starlink V3 satellites, all of which have established contact and begun raising their orbits to join the Starlink constellation, SpaceX said.
+After spending more than 20 hours in space, the spacecraft reignited a Raptor engine for a deorbit burn and began its descent through Earth's atmosphere.
+The vehicle navigated its way back to Starbase before igniting three Raptor engines for a landing flip and descent into the launch tower's chopsticks.
+"Starship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary," SpaceX wrote on X.
+SpaceX founder and CEO Elon Musk said both the spacecraft and the booster were in good shape and would be reflown.
+SpaceX had also attempted to recover both stages during Starship's 15th flight test in November. In that mission, the Starship spacecraft returned to Starbase and was caught by the launch tower, but the Super Heavy booster was diverted from its planned return and splashed down in the Gulf of Mexico.
+The 16th flight test was originally scheduled for Sunday, but the launch was called off 20 minutes before liftoff after detecting a leak in the ground-side propellant loading system.
+SpaceX's Starship spacecraft and Super Heavy rocket, collectively referred to as Starship, represent a fully reusable transportation system designed to carry both crew and cargo to Earth orbit, the Moon, Mars and beyond.

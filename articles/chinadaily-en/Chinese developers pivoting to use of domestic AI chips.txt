@@ -1,0 +1,42 @@
+TITLE:
+Chinese developers pivoting to use of domestic AI chips
+
+PUBLISHED:
+2026-12-23
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/23/WS6b2b050ce4b03ebf851a3d63.html
+
+ARTICLE TEXT:
+Chinese developers of large language models are increasingly pivoting to domestic artificial intelligence chip companies for high-end processors, after Washington made one of its most aggressive pushes so far to curb exports of advanced US technologies to China, company executives and experts said.
+Chinese AI chip pioneers have already trained large language models with 1-trillion-level parameters, and they are working hard toward the goal of training models with 10 trillion parameters in 2027, people familiar with the matter told China Daily. In general, the more parameters a large language model has, the more advanced it is.
+The progress, coupled with China's planned big investment in building AI infrastructure including data centers this year, will provide a golden window for the country's homegrown AI chip sector, they added.
+The comments came after the US House of Representatives unanimously approved broad export-control legislation on Monday, restricting China's access to advanced US chip technology. The vote sends the bill to US President Donald Trump.
+The US Senate passed the legislation on Sunday to give Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling, and require US allies to further restrict sales of chipmaking equipment to China.
+A spokesperson for China's Ministry of Commerce said on Tuesday that the US has overstretched the concept of "national security", seriously undermining the international economic and trade order. By willfully wielding unilateral hegemony, the US has gravely impeded the inclusive development of technology and fair competition.
+Calling on the US to immediately stop its wrong practices, the spokesperson said that if the US insists on going its own way, China will resolutely take countermeasures and firmly safeguard its national sovereignty, security and development interests.
+Zhang Qin, former deputy chairman of the China Association for Science and Technology and fellow of the International Academy of Artificial Intelligence Sciences, said, "Stricter US bans will only motivate Chinese companies to seek faster and bigger tech breakthroughs in semiconductor technologies.
+"Nvidia's graphics processing units, or GPUs, are mainly about addressing parallel computing for large language models. It's not such a big deal if domestic chips are slower — that can be made up for with volume, and domestic AI chips will get faster eventually," Zhang said.
+Sources speaking on condition of anonymity told China Daily that domestic AI chips have already been used in AI inference — a relatively simple task — on a large scale, and that some chips are also being used for training, which is more demanding.
+Training domestic models on domestic chips is now a reality, the sources said, adding that although it is not a voluntary choice, it has indeed accelerated progress on domestic AI chips.
+10 trillion parameters
+The sources added that next year, frontier international and domestic large models are expected to have 10 trillion parameters. Leading Chinese AI chip companies are working hard to cooperate with large model companies in the hope of training 10-trillion-parameter models.
+The sources conceded that training a 1-trillion-parameter model and a 10-trillion-parameter model involves a substantial generational gap. To succeed, more advanced individual chips, more advanced capabilities to interconnect a large number of chips, and larger memory chips are needed.
+However, progress is underway. Huawei, for instance, is partnering with domestic large model developers such as DeepSeek, Kimi, MiniMax and China Telecom to optimize its AI chip ecosystem, so that models can be better trained on its domestically developed Ascend processors.
+Last week, China Mobile opened bids for a large-scale AI computing procurement package worth 26.6 billion yuan ($3.97 billion), with all seven short-listed bidders being partners of Huawei's Ascend chips. According to China Mobile, its 2027 investment budget for computing resources will hit 100 billion yuan.
+In addition, the sources said that ChangXin Memory Technologies, the largest memory chipmaker on the Chinese mainland, has made progress in developing its own high-bandwidth memory, or HBM, chip, one of the most sought-after products in a market dominated by foreign companies such as Samsung and Micron Technology. ChangXin Memory Technologies did not respond to requests for comment.
+Sun Xuegong, director-general of the Chinese Academy of Macroeconomic Research's Department of Policy Study and Consultation under the National Development and Reform Commission, said that 2027 will feature a "major push for China's six major networks — critical infrastructure networks covering water, energy, transportation, logistics, computing and urban infrastructure". Investment in AI computing infrastructure is expected to be substantial in 2027.
+The AI big investment plan is expected to boost China's homegrown AI chip sector, experts added.
+The annual tone-setting Central Economic Work Conference, held earlier this month in Beijing, called for efforts to strengthen original innovation and make breakthroughs in core technologies, consolidate the foundation of computing power, data and models, and deepen the "AI Plus" initiative next year.
+Roger Sheng, vice-president at US market research firm Gartner, said, "The pairing of domestic large models with domestic chips is a sign that China's wider AI ecosystem is becoming more self-reliant and better coordinated."
+Amid the US bans, the domestic AI industry has no choice but to divert from Nvidia's ecosystem to one built around domestic chips — a shift that will require coordination across the entire supply chain and will take time, Sheng said.
+"Once it bears fruit, it could not only meet domestic demand but also offer the world an independent and open AI alternative to US options," he added.
+In the first half of this year, Nvidia's share of China's data center AI chip market fell to 34 percent — a significant drop from its previous near-monopoly levels. Huawei's share rose to 28 percent, and the domestic sector as a whole now commands a clear majority, with nine of 11 domestic chipmakers posting year-on-year growth in shipments, according to data from US market research firm International Data Corp.
+Li Jun, chairman of Chinese chip company Hygon Information Technology Co, said, "Future competition will not be merely a contest over the peak performance of individual chips." The company unveiled a high-end AI chip earlier this month that has been sent to domestic large model companies for testing.
+Ouyang Shijia and Zhang Chenxu contributed to this story.
