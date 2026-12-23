@@ -1,0 +1,36 @@
+TITLE:
+GT Voice: Who will really pay for US tightening export restrictions?
+
+PUBLISHED:
+2026-12-23 22:51:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376792.shtml
+
+ARTICLE TEXT:
+US chip ban Illustration: Chen Xia/Global Times
+Major producers of chip gear including ASML, Lam Research and Tokyo Electron are facing revenue risks from tighter US curbs on China, Reuters warned on Wednesday, after the House of Representatives passed broad export-control legislation targeting China by a 331-0 vote, giving Congress power over advanced chip exports and requiring allies to restrict more chipmaking equipment sales to China.
+The report points to a notable reality. The global artificial intelligence chip race has already made semiconductor equipment makers major beneficiaries, yet the tightening US export restrictions on China are pushing this highly profitable business toward the cliff's edge.
+For instance, ASML, the sole supplier of extreme ultraviolet lithography machines that print the finest circuits on advanced chips, shipped 23 percent of its machine sales to China in the quarter ended September 27. Meanwhile, installed-base servicing generated about 28 percent of sales during the quarter. Analysts have estimated that the US export legislation passed by Congress could hit roughly half of the Dutch firm's China business, Reuters reported.
+ASML on Tuesday warned that the legislation could weaken its ability to service machines in China, putting its intellectual property and expertise at risk and accelerating the development of Chinese alternatives. It also said that the measure could disrupt global semiconductor supply chains, worsening existing shortages and affecting industries in the US, Europe and elsewhere.
+The fallout is not confined to Europe. Reuters cited the Japanese chip equipment maker Tokyo Electron, which supplies coating, etching and cleaning tools, noting that China generated 36.4 percent of total sales in the quarter ended September 30.
+US companies are not immune. California-based Lam Research builds etch and deposition tools that carve and layer chip circuits for memory giants, and China drove nearly 30 percent of its September-quarter revenue, while its customer support arm, which sells spares and services, made up about one-third of the revenue during the quarter, according to Reuters.
+These figures point to a simple fact: China is not a marginal market for these companies, but one of the core pillars of their revenue structure.
+For companies such as ASML, Lam Research and Tokyo Electron, China's weight is reflected in several dimensions. First, their China sales directly shaped their quarterly performance. 
+Second, the semiconductor equipment industry requires high levels of investment over long cycles, and revenue from a market of scale is the funding source for technological progress. If China's market contracts, research and development (R&D) budgets and capacity planning will be affected accordingly.
+Third, China is accelerating domestic alternatives, and more of its technology sectors have grown accustomed to advancing at their own pace under constrained external conditions. For Chinese companies, external restrictions are speeding up domestic R&D. For equipment makers, this means that once domestic substitutes reach scale, winning back the market will be far harder than losing the orders themselves. 
+The risk is not only that these companies lose current sales, but that they lose the market itself to competitors that emerge precisely because the market was closed to them.
+At the same time, the restrictions may also force global supply chains to restructure at an accelerated pace. Companies may have to look for alternative markets and rebuild their procurement and service networks, pushing up overall transaction costs. 
+Supply chain restructuring is never a free lunch. Finding new customers takes time, rebuilding service networks requires investment, and adjusting capacity layouts demands capital expenditure, all of which will ultimately be billed to the global chip industry. 
+The deeper impact is that artificially carving up the market erodes the scale effects of the entire industry. The semiconductor equipment sector is highly concentrated, requiring large amounts of capital over long cycles, and its efficiency comes precisely from spreading costs across a global market. When the market is divided by political boundaries, scale effects diminish and efficiency losses mount, which is an economic logic that no party can escape.
+By tightening controls in the name of national security, the US is in effect making Dutch, Japanese and American companies, and the global semiconductor industry as a whole, pay the bill. When political logic overrides commercial logic, equipment producers lose profits and R&D momentum, the global chip industry loses efficiency and stable supply, and the US itself will not emerge unscathed. 
+US chip companies also depend on the stable operation of global supply chains, and delays in equipment delivery and rising costs will ultimately feed through to chip manufacturing on America itself.
+The latest US move not only targets China, but in practice is shaking the very foundation on which the semiconductor industry operates. The tighter the controls, the greater the uncertainty facing the global semiconductor industry. That uncertainty can be amplified layer by layer along the supply chain. It makes investment decisions more cautious and delivery cycles harder to predict, and steadily erodes the collaborative efficiency of the entire industry.
+The controls are meant to slow China down, but their effect may prove counterproductive. The tighter the external blockade, the greater the urgency and the more concentrated the investment behind China's own R&D into substitutes, and the pace at which domestic equipment matures may not slow at all. 
+The policy has failed to truly block China, while eroding the industrial advantages of the US and its allies and dragging down the efficiency of the global supply chain along the way. When "national security" becomes an endlessly expandable excuse for policy and commercial rationality is squeezed out, what ultimately suffers is the overall competitiveness of the global semiconductor industry, which is an outcome that no participant, including the US itself, wants to see.

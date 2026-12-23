@@ -1,0 +1,42 @@
+TITLE:
+US chip export control bill sparks global alarm amid risks to semiconductor supply chains
+
+PUBLISHED:
+2026-12-23 22:52:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376794.shtml
+
+ARTICLE TEXT:
+Smart equipment runs at full speed to fill orders at a semiconductor plant in Binzhou, East China's Shandong Province, on November 16, 2026. Photo: VCG
+A sweeping US chip export control bill passed by Congress earlier this week is facing growing pushback from multiple quarters, with US President Donald Trump weighing whether to sign the legislation, semiconductor shares tumbling and major US trading partners expressing concerns over its implications.
+The controversy surrounding the legislation highlights a widening gap between Washington's pursuit of tighter technology restrictions on China and the commercial interests of the US semiconductor industry. By extending restrictions from chip sales to equipment maintenance and computing services, the legislation risks undermining established business models and weakening the revenue base that supports US companies' investment in technological innovation, Chinese experts said.
+Washington's attempt to impose its own export control policies on other economies could further complicate the implementation of the legislation. While the restrictions may create short-term challenges for Chinese chipmakers, they could also accelerate China's efforts to strengthen its domestic industrial capabilities and prompt global semiconductor companies to reconsider their reliance on US technologies, Huo Jianguo, former president of the Chinese Academy of International Trade and Economic Cooperation under the Ministry of Commerce, told the Global Times on Wednesday.
+Mounting pushback
+The Export Controls Modernization Act of 2026, which cleared both chambers of the US Congress earlier this week, seeks to tighten restrictions on advanced chip exports to China and bring other countries' export controls on semiconductor manufacturing equipment into alignment with those of the US. Having secured congressional approval, the legislation now awaits a decision from the US president.
+Asked if the bill had been sent to the White House, Trump said on Tuesday, "I just got it." "We'll see, I'm looking at it now," when asked if he would sign the bill into law, ABC News reported.
+In a separate interview with The Wall Street Journal on Tuesday, Trump expressed reservations about the legislation, warning that it "could drive these stocks down very substantially, which isn't good for us because we're making chips."
+The US Commerce Department would be barred from issuing export licenses for restricted chips to companies inside China and could issue licenses for covered chips with 15 days' notice to Congress, ABC News reported.
+Trump finds himself cornered, and would be forced to choose between signing sweeping new AI-chip export restrictions meant to hit hard at China, risking blowback that could cripple US industry, or veto legislation that Congress passed unanimously, Bloomberg reported.
+The uncertainty has already been reflected in financial markets. Nvidia shares fell 4.6 percent on Tuesday, while AMD dropped 5.8 percent and Broadcom lost 2.71 percent. The broader semiconductor index declined 4.57 percent.
+Responding to a question about Trump's remarks on a possible veto, Chinese Foreign Ministry spokesperson Guo Jiakun said at a regular press briefing on Wednesday that we have made clear China's solemn position on the US Congress legislation. "Our position on US export of chips to China is consistent," he said. 
+At Monday's regular press briefing, in response to the legislation on the new export controls, Guo said that China firmly opposes the US overstretching the concept of national security, abusing export controls and imposing illicit sanctions. He urged the US to respect the laws of the market economy, stop politicizing and weaponizing trade issues, and create an enabling environment for China-US economic and trade cooperation. China will take measures to firmly protect its sovereignty, security and development interests, as well as the legitimate rights and interests of its businesses. 
+The dilemma facing Trump illustrates the potential costs of institutionalizing technology restrictions through legislation. Compared with administrative measures, which can be adjusted in response to market developments and bilateral negotiations, legislative restrictions could reduce the flexibility of US policymaking, leaving the administration with less room to address the legitimate commercial concerns of domestic businesses, Huo said.
+Such uncertainty could also complicate corporate decisions on long-term investment, particularly in the semiconductor industry, where research and development, capacity expansion and commercial returns often span several years, the expert noted.
+Concerns over the legislation are not confined to the White House. For semiconductor equipment manufacturers, the commercial repercussions could extend beyond sales of new machinery to revenue generated from servicing equipment already installed in China. US equipment suppliers Lam Research, KLA and Applied Materials, which have substantial commercial exposure to the Chinese market, also saw their shares come under pressure, according to media reports.
+European Commission President Ursula von der Leyen expressed concern over the proposed restrictions and called for talks with Washington, AFP reported on Wednesday.
+Dutch semiconductor equipment manufacturer ASML also criticized the legislation and said it was concerned the restrictions could exacerbate global semiconductor shortages, "affecting companies and industries across the US, Europe and other economies," AFP reported.
+Concerns over the legislation have extended beyond Europe. Citing Japan's Trade Minister Ryosei Akazawa, Bloomberg reported that new US export curbs targeting China may undermine the right of other nations to make their own decisions on export controls.
+The opposition from multiple quarters reflects the difficulty of imposing a uniform export control framework on economies with different industrial structures and commercial interests, Ma Jihua, a veteran industry analyst, told the Global Times on Wednesday. For many international semiconductor equipment manufacturers, access to the Chinese market is not simply a matter of short-term sales but is also closely linked to economies of scale, research investment and long-term technological development, said Ma.
+Industrial resilience
+While the proposed restrictions could pose challenges, successive rounds of US export controls have prompted Chinese chipmakers to diversify suppliers, increase research investment and deepen cooperation with domestic equipment manufacturers, strengthening the industry's resilience, Ma said.
+China's integrated circuit output reached 550.8 billion units in the first 11 months of 2026, up 22.2 percent year-on-year. Output in November alone increased by 15.3 percent to 53.1 billion units, according to data from the National Bureau of Statistics.
+Li Yuxuan, chief scientist of intelligent evolution at ModelBest, a Chinese AI model developer, told the Global Times that external restrictions on access to computing power have been in place for quite some time and have indeed put some pressure on China's domestic computing power supply.
+However, these restrictions have also prompted China to accelerate the development of its own computing ecosystem, Li said, noting that some domestically developed chips are now gradually achieving commercial viability in inference applications and taking on more training workloads.
+As domestic equipment manufacturers improve their technological capabilities through commercial applications, Chinese chipmakers will have more procurement options, reducing their vulnerability to external restrictions, Huo said. "More importantly, China's vast domestic market and diverse manufacturing ecosystem provide sustained demand for semiconductor products. While US restrictions may slow technological progress in certain areas, they could also strengthen commercial incentives for domestic innovation and supply chain diversification," the expert noted.
