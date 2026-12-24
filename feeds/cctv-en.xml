@@ -7,36 +7,224 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:20:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:33:28 +0000</lastBuildDate>
     <item>
-      <title>Chinese FM calls on EU to view China objectively, rationally</title>
-      <link>https://english.cctv.com/2026/12/23/ARTIWc42JpX6bqGXFkFi6khK261223.shtml</link>
-      <description>Published: 2026-12-23
+      <title>China's childcare subsidies granted to 29 million in 2026</title>
+      <link>https://english.cctv.com/2026/12/24/ARTIVBo43xADGXsosmVhR7vx261224.shtml</link>
+      <description>Published: 2026-12-24
 
-BEIJING, Dec. 22 (Xinhua) -- Chinese Foreign Minister Wang Yi on Tuesday expressed the hope that the EU will view China objectively and rationally, continue to see it as a partner and keep mutually beneficial cooperation at the heart of bilateral relations.
+BEIJING, Dec. 24 (Xinhua) -- China's childcare subsidies have been granted to more than 29 million people across the country since the beginning of this year, according to data released by the National Health Commission on Thursday.
 
-Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks in a phone conversation with EU High Representative for Foreign Affairs and Security Policy Kaja Kallas.
+The country introduced a nationwide childcare subsidy program in 2025, offering an annual tax-free subsidy of 3,600 yuan (about 536.7 U.S. dollars) for each child under the age of three.</description>
+      <guid isPermaLink="false">https://english.cctv.com/2026/12/24/ARTIVBo43xADGXsosmVhR7vx261224.shtml</guid>
+    </item>
+    <item>
+      <title>AI for all: China's open-source models, smart solutions fuel development of developing countries</title>
+      <link>https://english.cctv.com/2026/12/24/ARTInEnK7vKjXWLVKs88aVjM261224.shtml</link>
+      <description>Published: 2026-12-24
 
-Wang said that Chinese President Xi Jinping recently held a constructive meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen on the sidelines of the G20 Summit in Miami, the United States, providing strategic guidance and setting clear priorities for the next phase of development for China-EU relations.
+MAZU, China's homegrown AI-powered meteorological early warning system, is seen at the Pakistan Meteorological Department in Islamabad, Pakistan, on Aug. 17, 2026. (Xinhua/Ahmad Kamal)
 
-As a responsible major country, China has maintained stability and continuity in its foreign policy, including its policy toward Europe, Wang said.
+BEIJING, Dec. 23 (Xinhua) -- In 2026, as artificial intelligence (AI) raced ahead at an extraordinary pace, Chinese AI products won over users far beyond China's borders.
 
-China has always viewed Europe as an important pole in a multipolar world and supported the EU in achieving strategic autonomy, and is committed to working with the EU to promote greater democracy in international relations, he said.
+From medical diagnosis in South Africa to weather warnings in Pakistan, Chinese AI products are delivering services that meet real needs, while open-source models lower barriers for countries that have yet to build their own AI capabilities.
 
-China is a partner of Europe, not a rival, Wang said.
+OPEN AND BENEFICIAL TO ALL
 
-As two major forces in the world, China and the EU should strengthen strategic communication, jointly address global challenges, and play a positive role in promoting world peace and stability, he added.
+China has long embraced technological progress with an open mindset, and its AI development carries that spirit forward, as demonstrated by open-source models, cross-border collaboration and shared infrastructure.
 
-For her part, Kallas said EU-China relations have developed steadily this year, with frequent exchanges at all levels.
+Jiang Xiaojuan, a professor at the University of Chinese Academy of Social Sciences, told Xinhua that AI large models are "inherently global from the outset," unlike the manufacturing era when companies typically expanded overseas only after achieving scale at home.
 
-EU and Chinese leaders held constructive talks a few days ago, and the two sides have also made positive progress in consultations on economic, trade and investment issues, she said.
+Open-source AI models, she argued, can rapidly narrow capability gaps among companies in different countries and significantly reduce the cost of cross-border innovation and collaboration.
 
-The EU is willing to maintain the positive momentum of exchanges and dialogue with China, Kallas said, adding that she looks forward to visiting China for a new round of the EU-China High-level Strategic Dialogue.
+Chinese open-source large models have been downloaded more than 10 billion times globally, according to the Ministry of Industry and Information Technology in July.
 
-The EU stands ready to work with China to promote the sound and steady development of bilateral relations and jointly address pressing international and regional issues, she said.
+Chinese-developed models accounted for 41 percent of large-model downloads on Hugging Face from February 2025 to February 2026, according to the platform's 2026 spring report. During the first eight months of this year, more than 150,000 derivative models based on Alibaba's Qwen were developed on the platform, the highest number among model families.
 
-The two sides also exchanged views on the situation in the Black Sea region, the Ukraine crisis and other issues.</description>
-      <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTIWc42JpX6bqGXFkFi6khK261223.shtml</guid>
+In Uganda, a nonprofit organization has used Qwen to develop a local-language model covering 68 African languages, helping more people overcome language barriers and access AI, China News Service reported in November.
+
+That openness is already visible in industrial use. French telecom operator Orange, automaker Renault and Germany's Siemens said they use Chinese models such as DeepSeek and Qwen to supplement Western counterparts.
+
+In Thailand's Saraburi Province, a parallel mining operating system powered by a Chinese large AI model has improved overall mine efficiency by 16 percent and reduced electricity consumption by 20 percent, People's Daily reported in November.
+
+Li Dahai, CEO of ModelBest, a Beijing-based AI company, said the company and its Chinese partners helped build Laos' national large model and handled model training. For developing countries lacking computing power and talent, this means they can develop AI infrastructure based on their own languages, data and regulations without training hundred-billion-parameter models from scratch.
+
+"Open-source AI enables more countries and companies worldwide to access advanced AI capabilities at lower cost, and is particularly helpful for developing countries to participate in the new round of technological transformation," Li said.
+
+"China's advocacy of building an open and inclusive AI ecosystem and treating AI as a global public good benefiting all humanity is an important step forward in the philosophy of AI development," said Xue Lan, dean of the Institute for AI International Governance at Tsinghua University.
+
+EARLY WARNINGS
+
+Chinese AI products are also helping countries strengthen climate resilience and disaster preparedness.
+
+At a dock in Djibouti, work used to be at the mercy of unpredictable weather: high temperatures, sudden gusts or torrential rains that hit without warning, disrupting operations, damaging equipment and endangering workers' lives.
+
+In July 2025, the China Meteorological Administration (CMA) donated MAZU-Urban to Djibouti. MAZU -- short for multi-hazard, alert, zero-gap and universal -- is an AI-driven meteorological early warning solution developed by China.
+
+Through extensive fieldwork, Chinese experts tailored a port-specific module to reduce warning delays. Extreme weather can be forecast in tiers up to 24 hours in advance, with alerts sent directly to port managers and frontline workers.
+
+In July this year, Djibouti received an upgraded MAZU. Forecast resolution improved from 9 km to 3 km, with forecasts up to three days ahead and updates every six hours. The platform integrates phased-array radar, AI forecasting models and meteorological satellites.
+
+Besides Djibouti, customized MAZU versions have reached other countries, including Pakistan, Ethiopia and Sri Lanka, with more than 50 others running cloud-based trials, supporting disaster prevention and reduction worldwide, the CMA said.
+
+According to the CMA, Pakistan's version has been in regular operation since October 2025, providing agrometeorological early warnings that help farmers protect wheat yields. Mongolia uses its version for grassland fire and dust storm forecasting, while Nepal's version, delivered in September 2026, provided monitoring and forecasting support during mudslide disasters.
+
+As UN Secretary-General António Guterres said during the 2026 World Artificial Intelligence Conference in Shanghai in July: China's platforms, satellites and AI models have helped dozens of countries strengthen early warning systems, enabling them to issue their own alerts. "This is exactly the kind of cooperation the world needs -- technology transfer, joint research and local capacity-building to help countries protect their people."
+
+AI IN HEALTHCARE
+
+Chinese AI tools are also supporting ophthalmology and pediatric care in Africa. According to China News Service in September, an AI-powered fundus camera developed by Beijing Tongren Hospital and an AI pediatric assistant drawing on the expertise of Beijing Children's Hospital entered clinical use at a hospital in Guinea, arriving with a Chinese medical team.
+
+The fundus imaging system can assess more than 10 types of eye abnormalities and more than 10 chronic disease risks in a single examination, with an accuracy rate above 95 percent in identifying blinding eye diseases. The pediatric assistant, built on the clinical experience of more than 300 pediatric specialists, provides real-time support to primary-care doctors.
+
+In South Africa, AI is also being used to support traditional Chinese medicine (TCM). At a clinic in the African Center of Chinese Medicine and Acupuncture in Johannesburg, patients use an intelligent TCM device to capture facial and tongue images; within five minutes, an AI-generated health report appears on screen.
+
+The report was then sent to a hypertension specialist at Chengdu Second People's Hospital in southwest China's Sichuan Province for an online consultation. The doctors combined the AI analysis with their clinical expertise to develop a treatment plan tailored to the patient's condition.
+
+Developed by the center with China's Anhui University of Chinese Medicine, the system is the first AI-powered TCM diagnostic tool introduced in Africa. It turns the traditionally experience-based practice of TCM into a standardized, visualized process, improving both efficiency and consistency.
+
+A similar approach is taking shape in south China's Guangxi Zhuang Autonomous Region. According to Science and Technology Daily, an AI TCM diagnostic device developed by the First Affiliated Hospital of Guangxi Medical University has become the region's first AI medical project to close a commercial loop and go overseas, with Thailand and Malaysia among its markets.
+
+Deployed in hospitals, clinics, and pharmacies, it has served more than 300,000 users at home and abroad and generated sales exceeding 1.38 million yuan (about 205,800 U.S. dollars), the hospital said.
+
+Huang Feng, the hospital's vice president, said the device integrates AI, big data analysis, and the four TCM diagnostic methods to standardize diagnosis. With support for multilingual reports, it enables standardized TCM diagnosis to be replicated and delivered remotely overseas.</description>
+      <guid isPermaLink="false">https://english.cctv.com/2026/12/24/ARTInEnK7vKjXWLVKs88aVjM261224.shtml</guid>
+    </item>
+    <item>
+      <title>From global trade to energy and innovation, China stands as reliable partner</title>
+      <link>https://english.cctv.com/2026/12/24/ARTIPRJCHKIRC2OtSa9Gw4Gn261224.shtml</link>
+      <description>Published: 2026-12-24
+
+A drone photo shows the container ship CSCL Atlantic Ocean berthed at the Yangpu Port in Danzhou, south China's Hainan Province, Oct. 22, 2026. (Xinhua)
+
+BEIJING, Dec. 23 (Xinhua) -- South African agricultural enterprise Dutoit sent just four pallets of fresh cherries to Shanghai this month, marking the country's first commercial shipment of the popular fruit to China, but the prospects go well beyond.
+
+"We don't see it as a short-term gain, but as a long-term opportunity," Gysbert du Toit, the company's commercial director for fruit, said in a statement upon the fruit's arrival.
+
+The cherries reached Shanghai a week after they were harvested, following years of efforts by South Africa's fruit industry to gain access to the Chinese market.
+
+South Africa's cherry cultivation area more than tripled between 2016 and 2025, and many young orchards are yet to reach their full output potential. The country's fruit industry body Hortgro sees China as the world's largest cherry import market, and a friendly one as China expanded zero-tariff policy to all 53 African countries with which it has diplomatic ties starting May 1.
+
+At this month's Group of 20 (G20) summit in Miami, the United States, China urged countries to see others' development as opportunities rather than challenges, reaffirming its commitment to a win-win strategy of opening up and noting that China would always be a long-term, reliable cooperation partner for all countries.
+
+The latest steps to widen market access come as China marks the 25th anniversary of its accession to the World Trade Organization (WTO). Its annual goods imports rose from about 2 trillion yuan (about 298 billion U.S. dollars) in 2001 to 18.48 trillion yuan in 2025, while its overall tariff level has fallen from 15.3 percent before its accession to 7.3 percent.
+
+China remained the world's second-largest import market for the 17th consecutive year in 2025. It is the largest export destination for nearly 80 countries and regions, according to the Ministry of Commerce.
+
+The annual China International Import Expo, launched in 2018, gives overseas businesses an important channel to tap into Chinese demand. The value of one-year intended deals at the ninth edition last month reached a record 85.45 billion U.S. dollars.
+
+Customs data show that in the first 11 months of 2026, China's goods imports rose 24.6 percent year on year to 20.93 trillion yuan, outpacing export growth by 6.5 percentage points.
+
+In Miami, China advocated expanding mutually beneficial cooperation rather than restricting trade flows to address trade imbalances, calling for the upward balance and high-quality growth of trade.
+
+The annual Central Economic Work Conference, held earlier this month to set China's economic priorities for 2027, also called for appropriately expanding imports and promoting balanced trade development.
+
+While the vast Chinese market offers foreign companies rich opportunities, China's technological advances are helping lower the cost of clean energy equipment for countries in energy transition.
+
+In Botswana, which is seeking to reduce its reliance on imported electricity, the China-invested 100-megawatt Jwaneng solar power plant was officially inaugurated on Dec. 11. It operates under a 25-year power purchase agreement with Botswana Power Corporation, the national power utility.
+
+Speaking at the inauguration, Botswana's Minister of Minerals and Energy Bogolo Kenewendo said the rising share of domestically generated electricity reflected improved energy security and a stronger foundation for industrialization.
+
+"The first contribution of China to the energy transition is providing low-cost technologies to the world," Francesco La Camera, director-general of the International Renewable Energy Agency, told Xinhua in October, citing declining costs of solar panels, wind turbine components and batteries.
+
+China has built the world's largest renewable energy system and most comprehensive clean energy industrial chain. According to the National Energy Administration, Chinese wind and solar products have reached more than 200 countries and regions.
+
+In Miami, China called for prioritizing developing countries' energy needs, diversifying energy sources and strengthening the resilience of energy industrial and supply chains. It also advocated supporting countries in independently choosing energy transition pathways suited to their national conditions and stages of development, and helping developing countries share fairly in the benefits of international cooperation on critical minerals.
+
+In the meantime, China urged developed countries to honor their commitments to providing developing countries with funding, technology and capacity-building support in energy transition.
+
+At the summit, China also called for fostering partnerships in scientific and technological innovation, with particular emphasis on helping developing countries enhance their innovation capacity to prevent innovation gaps from widening.
+
+Since jointly proposing the Initiative on International Cooperation in Open Science with Brazil, South Africa and the African Union at the 2024 G20 summit, China has taken the lead in establishing a Secretariat for the Action Plan for International Cooperation in Open Science. In March this year, China announced that 10 major research facilities, including its giant radio telescope FAST and deep-sea manned submersible Fendouzhe, would be open to all countries.
+
+China announced in Miami that it would launch a Research and Innovation Exchange Program on Emerging Technology, offering 100 exchange projects for research and innovation talent from interested developing countries over the next three years.
+
+Scientific cooperation already extends well beyond laboratories. In September, following the deadly mudslide in August on the China-Nepal border, China delivered a customized version of MAZU, its artificial intelligence (AI)-powered meteorological early warning system, to Nepal to help improve early warning and disaster response.
+
+China has also pledged to deliver MAZU on a priority basis to member states of the World Artificial Intelligence Cooperation Organization, which began substantive operations in Shanghai on Dec. 19, when its council adopted key internal regulations and appointed the organization's first secretary-general.
+
+As the host country, China will also support member states in deploying and training sovereign large AI models, building high-quality datasets and jointly fostering an open-source AI ecosystem, and will provide AI training opportunities for member states on a priority basis, Chinese Foreign Minister Wang Yi said at the council meeting.
+
+The measures echo China's call in Miami for intelligent technology to be safe and secure, reliable and inclusive.
+
+Kim Jong-moon, chief representative of the Korea Innovation Center in China, said China has expanded its role beyond that of the world's factory to become a major market and global innovation hub, making it a major contributor to global economic growth.</description>
+      <guid isPermaLink="false">https://english.cctv.com/2026/12/24/ARTIPRJCHKIRC2OtSa9Gw4Gn261224.shtml</guid>
+    </item>
+    <item>
+      <title>China advances regenerative life support, gardening on space station</title>
+      <link>https://english.cctv.com/2026/12/24/ARTI1W2AXc7W4WNgZ43zPVu9261224.shtml</link>
+      <description>Published: 2026-12-24
+
+This image captured at Beijing Aerospace Control Center on Nov. 25, 2026 shows the crew of Shenzhou-23 and Shenzhou-24 spaceships talking with each other. (Xinhua/Jin Liwang)
+
+BEIJING, Dec. 23 (Xinhua) -- China is developing new technology to further improve water recycling aboard its space station, with the goal of achieving 100 percent water self-sufficiency in the future, a senior scientist said Wednesday.
+
+Bian Qiang, a researcher at the China Astronaut Research and Training Center and a specialist in environmental control and life support research and system development for manned spaceflight, made the remarks at a news conference where Chinese astronauts Zhang Zhiyuan, Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali made their first public appearance since returning to Earth aboard the Shenzhou-23 spacecraft on Nov. 30.
+
+Bian said that as astronauts carry out long-term missions aboard the space station, continuing to rely on supplies launched from Earth would be unsustainable.
+
+"If we had continued with the previous approach of carrying all life-support materials from Earth, we would have needed six to eight tonnes every year," he said. "That would have placed a heavy burden on station operations. We had no choice but to adopt regenerative technologies."
+
+The regenerative system aboard China's Tiangong space station was designated a major critical technology at the outset of the space station project. Bian cited drinking water aboard Tiangong as an example. "Astronauts only need to press a button to get clean drinking water," he said. "But beneath the cabin floor of Tiangong, a series of physical and chemical changes, through atomization, turn metabolic waste such as carbon dioxide and sweat into oxygen and clean water."
+
+The regeneration system with independent intellectual property rights has operated for more than five years on the space station and supported more than 10 crewed missions, Bian said.
+
+"Oxygen is 100 percent regenerated, and water closure has reached 96 percent. This means that for every 100 kg of water used aboard the station, 96 kg comes from recycled waste, while annual life-support resupply has fallen from six to eight tonnes to less than 400 kg," he said.
+
+BIGGER HARVEST OF SPACE GARDEN
+
+Bian noted that the space garden aboard Tiangong is not only a source of fresh fruit and vegetables and a green corner for astronauts to relax, but also an important testbed for the station's environmental control and life support technologies.
+
+It uses substrate culture and aeroponics to precisely regulate light, temperature, water, air and nutrients, overcoming the challenges of water and nutrient supply and root-zone oxygen supply in microgravity. More than 20 plant varieties, including cherry tomatoes, have undergone cultivation tests.
+
+Wheat has also completed a full "seed-to-seed" cycle in orbit. Seeds from the first generation of space-grown wheat were brought back to Earth, and the astronauts now in Tiangong are continuing the cultivation. The plants are now at the heading stage and close to harvest, he said.
+
+The researchers will further cultivate root crops and plants used as both food and medicine, diversifying and expanding the space vegetable supply.
+
+They also plan to build a larger-scale plant cultivation system aboard the space station, conduct research on water purification through plant transpiration, and validate recycling technology for biomass from inedible plant parts, with the aim of improving cultivation efficiency, said Bian.</description>
+      <guid isPermaLink="false">https://english.cctv.com/2026/12/24/ARTI1W2AXc7W4WNgZ43zPVu9261224.shtml</guid>
+    </item>
+    <item>
+      <title>Chinese, Pakistani astronauts recall historic joint spaceflight during first public appearance since returning to Earth</title>
+      <link>https://english.cctv.com/2026/12/24/ARTIroboxHKIy16B98ludYMa261224.shtml</link>
+      <description>Published: 2026-12-24
+
+The State Council Information Office (SCIO) holds a group interview on together pursuing the space dream and exploring the vast universe in Beijing, capital of China, Dec. 23, 2026. (Xinhua/Yin Gang)
+
+BEIJING, Dec. 23 (Xinhua) -- Three astronauts recounted their experiences during the first joint space mission involving Chinese and foreign crew members at a media briefing in Beijing on Wednesday, making their first public appearance since returning to Earth aboard China's Shenzhou-23 spacecraft.
+
+Chinese astronauts Zhang Zhiyuan and Li Jiaying attended the briefing alongside Pakistani astronaut Muhammad Zeeshan Ali, who became the first foreign astronaut to visit China's Tiangong space station. All three said they are in good health after completing post-flight recovery.
+
+Zhang and Li were launched to the Tiangong space station on May 24 aboard the Shenzhou-23 spacecraft and spent 189 days in orbit. Working with mission commander Zhu Yangzhu, they conducted one extravehicular activity, carried out multiple cargo transfer operations and completed many space science experiments. On Nov. 25, as the Shenzhou-24 crew arrived, they welcomed Ali into Tiangong.
+
+As Zhu remains in orbit for a year-long stay, Zhang served as commander of the Shenzhou-23 return mission on his first spaceflight. On Nov. 30, he returned safely with Li and Ali at the Dongfeng landing site, marking the smooth completion of the first joint flight involving Chinese and foreign astronauts.
+
+"The shared mission of exploring space has brought us closely together, and I truly felt what 'One World, One Dream' means," Zhang told journalists. He added that China is willing to share the achievements of its space program with the world, and that Tiangong welcomes visitors from all over the world.
+
+Li, from the Hong Kong Special Administrative Region, is China's first female payload specialist and also Hong Kong's first astronaut to travel to space.
+
+Li recalled the live "Tiangong Class" space lecture that she and her crewmates delivered to young people in Hong Kong and Macao.
+
+"I am grateful to the motherland for giving me this opportunity to fly into space with the dreams of Hong Kong people," Li said.
+
+She expressed hope that her experience will inspire more youth in Hong Kong to pursue their own space dreams.
+
+Li brought back a "space gift" -- wheat ears from the station's space vegetable garden -- which symbolize peace and safety year after year and bumper harvests.
+
+Noting that next year marks the 30th anniversary of Hong Kong's return to the motherland, Li said the gift carries blessings for Hong Kong's prosperity and development and for the happiness and safety of its residents.
+
+Ali also returned with a "space gift" of sweet potatoes and mint leaves, which he said were a symbol of enduring Pakistan-China friendship and win-win cooperation.
+
+"People say that the friendship between China and Pakistan is higher than the mountains, deeper than the oceans, but I will add one more line to it. Tiangong is 400 kilometers above the earth. Still, it doesn't reach as high as the friendship between China and Pakistan," said Ali.
+
+"I left my heart up there at the China space station. So, I think it will stay there forever," he added.
+
+Chinese astronaut Li Jiaying, a crew member of the Shenzhou-23 mission, speaks at a group interview on together pursuing the space dream and exploring the vast universe in Beijing, capital of China, Dec. 23, 2026. The State Council Information Office (SCIO) held the group interview here on Wednesday. (Xinhua/Yin Gang)
+
+Chinese astronaut Zhang Zhiyuan, a crew member of the Shenzhou-23 mission, attends a group interview on together pursuing the space dream and exploring the vast universe in Beijing, capital of China, Dec. 23, 2026. The State Council Information Office (SCIO) held the group interview here on Wednesday. (Xinhua/Yin Gang)
+
+Pakistani astronaut Muhammad Zeeshan Ali, first foreign astronaut aboard China's space station, speaks at a group interview on together pursuing the space dream and exploring the vast universe in Beijing, capital of China, Dec. 23, 2026. The State Council Information Office (SCIO) held the group interview here on Wednesday. (Xinhua/Yin Gang)</description>
+      <guid isPermaLink="false">https://english.cctv.com/2026/12/24/ARTIroboxHKIy16B98ludYMa261224.shtml</guid>
     </item>
     <item>
       <title>China's top political advisor pays official goodwill visit to Cambodia</title>
@@ -71,78 +259,6 @@ Hun Manet also thanked China for its significant contributions to maintaining re
 
 During the visit, Wang briefed the Cambodian side on the fifth Plenary Session of the 20th CPC Central Committee. He said that China is ready to deepen exchanges and mutual learning with Cambodia regarding the governance of the party and the state.</description>
       <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTIqmGlWvCr7Yu03M9DoApL261223.shtml</guid>
-    </item>
-    <item>
-      <title>Xi calls for efforts to ensure retired officials lead happy, productive lives</title>
-      <link>https://english.cctv.com/2026/12/23/ARTIChb6Uo7rrzYP1m4wdSqa261223.shtml</link>
-      <description>Published: 2026-12-23
-
-BEIJING, Dec. 23 (Xinhua) -- Chinese President Xi Jinping has called for efforts to ensure retired officials enjoy a happy and productive retirement.
-
-Xi, also general secretary of the Communist Party of China (CPC) Central Committee and chairman of the Central Military Commission, made the remarks in an instruction conveyed at a national conference held Wednesday in Beijing to commend outstanding organizations and individuals for work related to retired officials.
-
-Xi extended greetings to retired officials and those engaged in work related to retired officials across the country.
-
-He called for strengthening Party building among retired officials, enhancing political guidance, management, and oversight, and providing greater incentives and care, while improving services and support.
-
-He said those working in retired officials' affairs should act with dedication and attentiveness to address the needs of retired officials and deliver practical benefits, while promoting innovation in the field.
-
-Cai Qi, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and a member of the Secretariat of the CPC Central Committee, attended the conference and called for greater efforts to advance the work to higher standards with more substantive measures.
-
-At the conference, 99 groups and 297 individuals were recognized for outstanding service to retired officials.
-
-Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and a member of the Secretariat of the CPC Central Committee, attends a national conference to commend outstanding organizations and individuals for work related to retired officials, in Beijing, capital of China, Dec. 23, 2026. An important instruction by Chinese President Xi Jinping, also general secretary of the CPC Central Committee and chairman of the Central Military Commission, was conveyed at the conference held Wednesday.
-
-At the conference, 99 groups and 297 individuals were recognized for outstanding service to retired officials. (Xinhua/Yin Bogu)
-
-Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and a member of the Secretariat of the CPC Central Committee, attends a national conference to commend outstanding organizations and individuals for work related to retired officials, in Beijing, capital of China, Dec. 23, 2026. An important instruction by Chinese President Xi Jinping, also general secretary of the CPC Central Committee and chairman of the Central Military Commission, was conveyed at the conference held Wednesday. (Xinhua/Yin Bogu)</description>
-      <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTIChb6Uo7rrzYP1m4wdSqa261223.shtml</guid>
-    </item>
-    <item>
-      <title>Unlocking investment potential, China moves to boost private participation in major national projects</title>
-      <link>https://english.cctv.com/2026/12/23/ARTI2v9HHDRDKleCxmmcDvAm261223.shtml</link>
-      <description>Published: 2026-12-23
-
-An aerial drone photo taken on June 27, 2026 shows a high-speed train running on the Hangzhou-Taizhou high-speed railway, China's first high-speed railway controlled by private capital, in Shengzhou, east China's Zhejiang Province. (Xinhua)
-
-BEIJING, Dec. 23 (Xinhua) -- China is seeking to generate new investment momentum by supporting private enterprises' participation in major national projects, according to a newly announced plan designed to further lower entry barriers, expand investment opportunities and boost private sector confidence.
-
-The country will encourage qualified private enterprises to participate in major national projects and support their efforts to serve broader national development strategies, the National Development and Reform Commission (NDRC), the country's top economic planner, announced Tuesday.
-
-An implementation plan on improving the long-term mechanism for private enterprises to participate in major national projects has been released in an effort to "expand room for private investment" and "promote the development and growth of the private economy," according to the NDRC.
-
-According to the plan, jointly released by eight government departments, including the NDRC, the government will place equal emphasis on encouragement and support, and on regulation and oversight in improving the long-term mechanism.
-
-Emphasizing a strict prohibition on setting participation barriers in violation of laws and regulations, the document clarifies the key fields in which private enterprises are encouraged and supported to participate.
-
-In infrastructure, private enterprises are encouraged to participate in areas such as railways, highways, airports, nuclear power, hydropower, integrated water-wind-solar bases, imported LNG receiving, storage and transportation facilities, as well as water supply infrastructure.
-
-In emerging industries and future industries, they are supported in proactively planning and initiating major projects in areas such as AI, integrated circuits, embodied intelligence, and biomanufacturing.
-
-For sci-tech innovation and applied basic research, capable private enterprises are supported in taking the lead in undertaking major national technological research tasks in areas such as quantum technology, controllable nuclear fusion, life sciences and biotechnology, and in participating in the construction of major scientific research facilities.
-
-The plan also encourages private sector participation in major engineering projects, especially those under the "six networks" initiative, covering water, power, computing, communications, urban underground pipelines and logistics networks.
-
-In addition to expanding opportunities for participation, the plan supports private enterprises in proactively initiating major projects and sets out measures safeguarding their lawful rights and interests.
-
-Participation methods may include integrated investment, construction and operation, the formation of consortia, and franchising. Participation through private equity investment funds is also supported.
-
-Local regions and departments are urged to provide policy guidance and service support with a view to optimizing the business environment, making sure that private enterprises participate in the construction of major national projects in a standardized and orderly manner.
-
-PLAN BOLSTERS PRIVATE INVESTMENT CONFIDENCE
-
-"Efforts to improve the long-term mechanism for private enterprises to participate in major national projects are a positive policy direction that helps stabilize long-term expectations," said Wen Xiaodong, senior vice president of Fosun International and chairman of Fosun Infrastructure Group, a private enterprise that focuses on high-speed railway investment and logistics.
-
-These efforts would also boost private investment confidence, further break down hidden barriers to entry, broaden the avenues for private investment, and channel private enterprises' vitality and innovation into major national projects for win-win outcomes for the government, private capital, and local development, Wen said.
-
-As the lead member of a private-sector consortium, Fosun successfully undertook the Hangzhou-Taizhou railway, China's first privately controlled high-speed railway developed through a public-private partnership. The railway, which began operations in early 2022, has become a historic benchmark in the reform of China's railway investment and financing system.
-
-Wen said the railway project has demonstrated that private enterprises can deeply participate in the construction, operation, and management of major infrastructure, and create complementary strengths with the government and state-owned enterprises.
-
-Across the country, more collaborative projects are underway. A hydropower station with a planned investment of around 15 billion yuan (about 2.3 billion U.S. dollars) in the Tibetan Autonomous Prefecture of Garze, Sichuan Province, is about to begin construction of its main works. Among the project's investors is CATL, a Chinese private enterprise renowned for its batteries.
-
-According to China's 15th Five-Year Plan, to unlock private sector investment potential, the country will strengthen the market-led momentum in boosting effective investment and increase the share of private investment over the 2026-2030 period.</description>
-      <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTI2v9HHDRDKleCxmmcDvAm261223.shtml</guid>
     </item>
     <item>
       <title>China's top political advisor pays official goodwill visit to Vietnam</title>
@@ -189,122 +305,30 @@ The Vietnamese side congratulated the CPC on the successful convening of the 5th
       <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTI9rr1Mfb9PKBUjTRVCGre261223.shtml</guid>
     </item>
     <item>
-      <title>Recovered relics go on display as China steps up efforts to bring lost artifacts home</title>
-      <link>https://english.cctv.com/2026/12/23/ARTIP0Wpj3lGQ0e7S2Zb9Yd1261223.shtml</link>
+      <title>Xi calls for efforts to ensure retired officials lead happy, productive lives</title>
+      <link>https://english.cctv.com/2026/12/23/ARTIChb6Uo7rrzYP1m4wdSqa261223.shtml</link>
       <description>Published: 2026-12-23
 
-Li Shulei, a member of the Political Bureau of the Communist Party of China (CPC) Central Committee and head of the Publicity Department of the CPC Central Committee, attends the opening ceremony of an exhibition featuring repatriated Chinese cultural relics and delivers a speech in Beijing, capital of China, Dec. 22, 2026. (Xinhua/Zhang Ling)
+BEIJING, Dec. 23 (Xinhua) -- Chinese President Xi Jinping has called for efforts to ensure retired officials enjoy a happy and productive retirement.
 
-BEIJING, Dec. 22 (Xinhua) -- An exhibition featuring repatriated Chinese cultural relics opened Tuesday at the National Museum of China, showcasing the country's growing efforts to bring home its lost cultural treasures from overseas.
+Xi, also general secretary of the Communist Party of China (CPC) Central Committee and chairman of the Central Military Commission, made the remarks in an instruction conveyed at a national conference held Wednesday in Beijing to commend outstanding organizations and individuals for work related to retired officials.
 
-About 400 cultural relics and sets, though diverse in form and origin, share a common and tortuous past: once removed from China, scattered across different countries and, in time, brought home.
+Xi extended greetings to retired officials and those engaged in work related to retired officials across the country.
 
-The exhibits include famed bronze rabbit and horse heads once looted by Anglo-French allied forces in 1860. The 2,300-year-old Zidanku Silk Manuscripts, returned from the Smithsonian's National Museum of Asian Art in the United States last year, are also on display in digital form.
+He called for strengthening Party building among retired officials, enhancing political guidance, management, and oversight, and providing greater incentives and care, while improving services and support.
 
-In recent years, China has strengthened the institutional and legal framework for recovering its lost cultural relics from overseas. Closer coordination among government departments, museums, research institutions and the public, as well as enhanced international cooperation, has also helped bring more artifacts back.
+He said those working in retired officials' affairs should act with dedication and attentiveness to address the needs of retired officials and deliver practical benefits, while promoting innovation in the field.
 
-Thousands of Chinese cultural relics lost overseas have been returned to the country since the 18th National Congress of the Communist Party of China (CPC) in 2012.
+Cai Qi, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and a member of the Secretariat of the CPC Central Committee, attended the conference and called for greater efforts to advance the work to higher standards with more substantive measures.
 
-The exhibition will run until mid-March 2027.
+At the conference, 99 groups and 297 individuals were recognized for outstanding service to retired officials.
 
-PRICELESS TREASURE
+Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and a member of the Secretariat of the CPC Central Committee, attends a national conference to commend outstanding organizations and individuals for work related to retired officials, in Beijing, capital of China, Dec. 23, 2026. An important instruction by Chinese President Xi Jinping, also general secretary of the CPC Central Committee and chairman of the Central Military Commission, was conveyed at the conference held Wednesday.
 
-Li Shulei, a member of the Political Bureau of the CPC Central Committee and head of the Publicity Department of the CPC Central Committee, attended the opening ceremony and delivered a speech.
+At the conference, 99 groups and 297 individuals were recognized for outstanding service to retired officials. (Xinhua/Yin Bogu)
 
-Participants said the exhibition offers an overview of China's achievements in repatriating and returning lost cultural relics in the new era, highlighting the significance of these efforts in safeguarding cultural heritage and carrying forward China's cultural legacy.
-
-Several cultural relics are making their first public appearance since returning to China.
-
-The relics include the torso of a standing attendant Bodhisattva from the Tianlongshan Grottoes and a tiger-shaped bronze plaque, both returned from the United States; two stone statue heads depicting a civil official from Yongchang Mausoleum and a military official from Yongyu Mausoleum, both dating to the Northern Song Dynasty (960-1127), which were returned from Australia; and a pair of stone lions from the Qing Dynasty (1644-1911), returned from the Republic of Korea.
-
-Among the exhibits are the shipping box used to transport the Zidanku Silk Manuscripts back to China and the cover of a cardboard box that once contained the manuscripts in the United States.
-
-In 1942, the silk fragments were looted from a Chu-state tomb in Changsha, central China's Hunan Province and illegally taken out of China in 1946. In 2025, two volumes of the manuscripts were returned to China.
-
-They are among the earliest known examples of writing on silk discovered in China. Their contents cover seasonal practices and military divination, offering valuable insights into ancient Chinese cosmology and thought.
-
-The bronze rabbit and horse heads were two of the 12 animal head sculptures that once formed a zodiac-themed water clock at Yuanmingyuan, the Old Summer Palace.
-
-The rabbit head was returned to China in 2013 by the French Pinault family, while the horse head was donated by Macao billionaire Stanley Ho in 2019 and returned to Yuanmingyuan, its original home, in 2020.
-
-STRONGER FRAMEWORKS
-
-Under China's revised cultural relics protection law, which took effect in March 2025, China retains the right to recover cultural relics stolen or illegally taken out of the country, and no time limit applies to the exercise of this right. The law also stipulates procedures for doing so.
-
-Earlier this year, China unveiled its 15th Five-Year Plan running from 2026 to 2030, which calls for deeper international cooperation in the repatriation and return of cultural relics.
-
-A national plan for cultural heritage protection and inheritance for the 15th Five-Year Plan period, released in September, calls for greater efforts to investigate Chinese relics lost overseas and research their origins and transfer histories, as well as expanded international cooperation to secure their return.
-
-An online information platform for stolen or lost Chinese cultural relics, launched in 2017, has also facilitated information sharing and cooperation among relevant government agencies and institutions.
-
-In 2024, thanks to monitoring through the platform, Chinese mainland authorities recovered a stolen bronze statue dating back to the Ming Dynasty (1368-1644) that was about to go under the hammer in Hong Kong, along with several other Chinese cultural relics held overseas.
-
-These efforts bring together a broad network of government agencies, including those responsible for cultural heritage, foreign affairs, culture, public security, justice and customs.
-
-The return of the Zidanku Silk Manuscripts also demonstrated how such coordination can work in practice. The Chinese government assembled a robust body of evidence and formally sought their return from the United States. Negotiations proceeded in a spirit of cooperation and mutual benefit, eventually leading the U.S. side to agree to remove the manuscripts from its collection and return them to China.
-
-GREATER COOPERATION
-
-China believes that the return of cultural relics should not be an end in itself, but rather a new starting point for cultural heritage cooperation between China and other countries.
-
-After the Zidanku Silk Manuscripts returned to China, they entered the collection of the Hunan Museum in their province of origin. The museum then signed a memorandum of understanding with the U.S. museum, paving the way for a range of joint initiatives, particularly research into the manuscripts' conservation.
-
-In September this year, Britain returned 12 Chinese cultural artifacts and works of art seized by the Metropolitan Police during criminal investigations. The handover marked another instance of cooperation between the two countries, both of which are parties to the 1970 UNESCO Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property.
-
-Under the framework of the convention, China has signed intergovernmental agreements with 27 countries to prevent the theft, illegal excavation, and illicit export and import of cultural relics.
-
-Relevant issues have also repeatedly featured on the agenda of high-level diplomatic engagements, while practical cooperation between governments continues to expand.
-
-China has sought to contribute to the development of international rules and principles governing the return of cultural property. In 2014, it took the lead in issuing the Dunhuang Declaration on the protection and return of illicitly exported and stolen cultural property.
-
-A decade later, China joined 18 countries in issuing the Qingdao Recommendations on the protection and repatriation of cultural relics displaced in colonial contexts or acquired through other unjust or unethical means.
-
-These initiatives reflect China's efforts to contribute its expertise and ideas on building a more equitable international framework for addressing the loss and displacement of cultural heritage.
-
-Cooperation is also extending into the digital realm. Institutions in heritage-rich regions such as Dunhuang, Beijing, Shanxi and Xinjiang are advancing or planning international projects to collect digital records of overseas Chinese cultural relics and create digital reconstructions of objects that may otherwise remain beyond the country's reach.
-
-Not every successful return, meanwhile, has been driven by governments.
-
-An item at Tuesday's exhibition, a "Feng Xingshu Gui" bronze ritual vessel dating to the Western Zhou Dynasty (1046-771 BC), owes its return to the principled decision of an American friend. In 2023, after learning that the piece in his collection had been stolen from a museum in Shaanxi Province, Raymond King and his mother decided to "do the right thing" and donate it unconditionally to the Chinese government.
-
-Besides the repatriation efforts, China has also intensified its crackdown on the theft, illegal excavation, trafficking and smuggling of cultural relics within its borders.
-
-Since 2012, Chinese authorities have solved about 24,000 cultural relic-related criminal cases. Since 2018, customs authorities nationwide have seized and transferred some 15,000 items or sets of cultural relics for further handling.
-
-"Home is always the best," one internet user commented beneath a news report about the return of Chinese cultural relics from the United States.
-
-"Every return is a victory," a participant said at a sub-forum on promoting the repatriation of cultural relics to their countries of origin, held during the fourth Liangzhu Forum in Zhejiang Province in October.
-
-The homecoming of such objects, the participant said, helps rectify historical injustices and build trust between countries. It can also create opportunities for dialogue and cooperation across borders.</description>
-      <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTIP0Wpj3lGQ0e7S2Zb9Yd1261223.shtml</guid>
-    </item>
-    <item>
-      <title>Xi chairs CPC leadership meeting to plan earthquake relief efforts in Gansu</title>
-      <link>https://english.cctv.com/2026/12/22/ARTIVZe2G8TtVYycEfNkxZuu261222.shtml</link>
-      <description>Published: 2026-12-22
-
-BEIJING, Dec. 22 (Xinhua) -- Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee, chaired a Party leadership meeting on Tuesday to discuss and further plan relief efforts following a deadly earthquake in northwest China.
-
-The meeting of the Standing Committee of the Political Bureau of the CPC Central Committee called for all-out efforts to treat every injured person and ensure an adequate supply of medicines, medical equipment and other medical resources.
-
-A 5.8-magnitude earthquake struck Huining County in Gansu Province on Dec. 14. It left 60 dead and 142 injured in Gansu and 2 dead and 6 injured in the neighboring Ningxia Hui Autonomous Region. The meeting said the earthquake had caused heavy casualties in a hilly, gully-ridden area on the Loess Plateau.
-
-Every effort must be made to minimize deaths and disabilities resulting from injuries, the meeting emphasized.
-
-It urged proper arrangements for those affected by the earthquake and the delivery of sufficient relief supplies to meet their basic needs. It also called for special care for the elderly and children to ensure that all those affected stay safe and warm through the winter.
-
-After the earthquake, Xi immediately gave instructions on the search for survivors and the rescue and treatment of the injured.
-
-Acting on Xi's instructions and Premier Li Qiang's requirements, Vice Premier Liu Guozhong led a State Council task force to the disaster zone to direct emergency response efforts.
-
-National fire and rescue services, the military and armed police, as well as emergency response teams run by state-owned enterprises, carried out an all-out rescue operation.
-
-Relief work had achieved initial results, according to Tuesday's meeting.
-
-The Party leadership called for efforts to speed up assessments of damage and losses, strengthen geological evaluation and risk prevention, and formulate sound plans for recovery and reconstruction.
-
-Party committees and governments at all levels across the country should make efforts to identify vulnerabilities and hazards and rectify them to effectively safeguard people's lives and property and maintain social stability, said the meeting.</description>
-      <guid isPermaLink="false">https://english.cctv.com/2026/12/22/ARTIVZe2G8TtVYycEfNkxZuu261222.shtml</guid>
+Cai Qi, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and a member of the Secretariat of the CPC Central Committee, attends a national conference to commend outstanding organizations and individuals for work related to retired officials, in Beijing, capital of China, Dec. 23, 2026. An important instruction by Chinese President Xi Jinping, also general secretary of the CPC Central Committee and chairman of the Central Military Commission, was conveyed at the conference held Wednesday. (Xinhua/Yin Bogu)</description>
+      <guid isPermaLink="false">https://english.cctv.com/2026/12/23/ARTIChb6Uo7rrzYP1m4wdSqa261223.shtml</guid>
     </item>
     <item>
       <title>Former Vice-President of NDB: Hope It to Become a Global Bank</title>
@@ -327,20 +351,6 @@ Editor: Li Xiang
 
 08-12-26 04:04 BJT</description>
       <guid isPermaLink="false">https://english.cctv.com/2026/12/08/VIDEBxUFDJzouOffNHhO72ge261208.shtml</guid>
-    </item>
-    <item>
-      <title>Bayi aerobatic team dazzles spectators at opening of 16th Airshow China</title>
-      <link>https://english.cctv.com/2026/12/07/VIDEHIkeJp5ae1Ma2Vahv4zN261207.shtml</link>
-      <description>Published: 2026-12-07
-
-Source:CCTV.com 07-12-26 04:28 Updated BJT
-
-The Chinese People's Liberation Army (PLA) Air Force's Bayi Aerobatic Team marked the opening of the 16th Airshow China on Monday with a stunning display of precision flying.
-
-Editor: Li Xiang
-
-07-12-26 04:28 BJT</description>
-      <guid isPermaLink="false">https://english.cctv.com/2026/12/07/VIDEHIkeJp5ae1Ma2Vahv4zN261207.shtml</guid>
     </item>
   </channel>
 </rss>
