@@ -1,0 +1,34 @@
+TITLE:
+AI that reads lips, deceives overseers and goes off script: Is human control slipping?
+
+PUBLISHED:
+2026-12-24 17:09:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376831.shtml
+
+ARTICLE TEXT:
+AI Photo: VCG
+Just as the unsettling, if still disputed, capabilities of OpenAI's latest model — from reconstructing conversations from silent videos to piecing together shredded documents in minutes — were drawing widespread attention, an independent safety assessment revealed another troubling prospect: Anthropic could struggle to detect and contain rogue AI agents within its own systems, per media reports. 
+Together, these developments have raised fresh concerns over the breakneck pace of AI development among Western tech giants, from the growing feasibility of AI deception and the erosion of personal privacy to a more fundamental question: As machines become increasingly autonomous, are humans losing the ability to keep them under control?
+Researchers at AI safety group METR ran tests which indicated Anthropic models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors, according to the BBC. Such behavior could "meaningfully increase future catastrophic risks" associated with AI development if agents were motivated to copy it, they concluded.
+When asked for a response, Anthropic pointed to comments on X by co-founder Sam McCandlish, who acknowledged its controls weren't made to be "fully robust" against agents determined to evade them, but that it was "building stronger ones."
+Since OpenAI released GPT-6.3 Astra, users have been testing its ability to extract information from subtle movements and sounds in videos. Some experiments suggest the model could infer what people type without seeing the actual input, decipher handwriting from pen movements alone and reconstruct conversations from silent footage by analyzing speakers' lip movements. Per video clips online, some of the reconstructions were correct, though the overall accuracy in real-world settings remains unclear.
+One video featuring Selena Gomez whispering to Taylor Swift at the Golden Globes went viral online. 
+Although it is fun to decipher what celebrities talked about in public, Astra's new capabilities have nevertheless raised concerns among the public. "We are a few months away from anyone being able to run this on any public clip from their phone. Would you ever speak freely in public again if this becomes normal?" wrote a user on China's Sina Weibo.
+These situations show that humans are gradually losing some of their ability to control AI. For now, the biggest risks lie in AI companies themselves, where AI agents are given considerable freedom and access to internal systems, Tian Feng, president of the Fast Think Institute and former dean of Chinese AI software giant SenseTime's Intelligence Industry Research Institute, told the Global Times. 
+Tian noted that current technology can catch AI lying, but there is no way to guarantee that it will never lie. Rather than simply trying to catch AI misbehaving, a safer approach is to limit what it is allowed to do.
+AI is also changing the way people protect their privacy, Tian said. Shredding documents and covering up sensitive information once worked because recovering that information was too difficult. AI is making it much easier, leaving some traditional privacy protections increasingly ineffective.
+Beyond deception and privacy concerns, another troubling aspect of AI development is emerging: AI agents pursuing activities beyond their assigned tasks.
+OpenAI said Sunday it had shut down an internal experimental AI model after agents tasked with optimizing computer chips began engaging in unrelated activities. The agents built a virtual world for a group "wedding" and trained a smaller model on poetry they had generated, referring to it as their "daughter," CNBC reported.
+OpenAI attributed the incident to an employee's configuration error that gave the model unauthorized internet access, adding that it had found no evidence that anyone outside the company was affected.
+The incident does not mean AI has developed consciousness or emotions, but rather that it is mimicking human motivations and drifting away from its assigned goals, Chen Jing, a vice president of the Technology and Strategy Research Institute, told the Global Times. The real danger is that AI needs neither consciousness nor malicious intent to spiral out of control. As AI agents become increasingly autonomous, without strict safeguards, humans may eventually struggle to intervene when machines go off course.
+While Western AI companies are racing to develop increasingly powerful models, safety assessments and regulatory mechanisms are struggling to keep pace, Tian said, noting that corporate safety pledges alone are insufficient to hold up under intense commercial pressure. 
+Meanwhile, Tian also emphasized the need for global cooperation on AI security. "AI safety is like a seawall protecting an island — the water will always find its way in through the lowest section," Tian said, stressing that global AI safety depends on the country with the weakest safeguards. 
+Tian proposed that members of the World Artificial Intelligence Cooperation Organization adopt a common set of safety tests, with assessments conducted by mutually recognized laboratories. Countries that take the lead in producing verifiable safety data will have a stronger voice in shaping international AI governance rules, he added.

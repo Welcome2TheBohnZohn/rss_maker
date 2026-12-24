@@ -1,0 +1,31 @@
+TITLE:
+China's Guangjian laser systems offer layered defense against drone swarms, high-threat targets
+
+PUBLISHED:
+2026-12-24 22:21:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1376853.shtml
+
+ARTICLE TEXT:
+The Guangjian-21 (Light Arrow-21) laser counter-drone system is on display at the 2026 Airshow China in Zhuhai, South China's Guangdong Province earlier in December. Photo: VCG
+The Aviation Industry Corporation of China (AVIC) disclosed on Wednesday that its domestically developed Guangjian-11 (Light Arrow-11) and Guangjian-21 (Light Arrow-21) laser counter-drone systems have established a combination of soft-kill and hard-kill capabilities, allowing them to disable drones' optical observation systems through laser irradiation or directly destroy targets with high-power laser beams.
+Zhou Shuiliang, director of the AVIC Manufacturing Technology Institute's Key Laboratory of Directed Energy Technology and head of the development team, said in an AVIC press release on Wednesday that through thermal effects, the laser can rapidly heat localized areas on a drone, causing material ablation and structural damage, thereby destroying key components such as its propulsion, control and electro-optical sensing systems. 
+"Compared with conventional air defense munitions, laser weapons mainly consume electricity in each engagement, making them less costly to operate and allowing them to be used repeatedly," he said.
+"Traditional air defense systems operate on the principle that every round fired means one less round available. With laser weapons, the constraint shifts from ammunition capacity to power supply and heat dissipation," Zhou said. "These characteristics give laser systems certain advantages in countering low-altitude drone threats, particularly saturation attacks involving drone swarms."
+However, a laser weapon cannot destroy a target instantly simply by illuminating it. It must continuously concentrate energy on the target until critical components or structures fail. The ability to acquire and track a target steadily and maintain sustained irradiation is therefore crucial to an effective engagement.
+According to Zhou, one of the key technical challenges for the development team is maintaining stable tracking while both the airborne drone and the ground-based laser platform are moving, particularly when the drone is maneuvering at high speed. Vibrations or delayed movement at any point in the entire system can significantly undermine the effectiveness of an engagement.
+To address these challenges, the team has worked on laser sources, tracking and aiming platforms, and image-processing algorithms. Before formal testing, the team spent eight months repeatedly calibrating the tracking and aiming platform and refining the algorithms. It also conducted dozens of drone test flights to study the structural characteristics and vulnerabilities of different drone models, improving the systems' precision strike capabilities.
+Research and development of the Guangjian technology has continued for more than two decades. The institute established a specialized laser equipment division in 2002 and delivered its first Guangjian product to a customer in 2012. Since 2020, as drone threats have become increasingly prominent, it has stepped up development of products including the Guangjian-21, gradually building a family of systems that includes the Guangjian-11A/E and Guangjian-21A/B, according to AVIC.
+"The two systems can work in coordination in a tiered defense approach based on the level of threat, first suppressing ordinary drones before hard-kill systems engage more threatening targets with stronger autonomous flight capabilities," Chinese military expert Wang Yunfei told the Global Times on Thursday.
+According to Wang, the Guangjian-11 is primarily designed for soft-kill operations. It can use electronic jamming to sever a drone's communication and satellite navigation links, leaving it "blinded and disconnected." This makes it suitable for countering reconnaissance and harassment drones, as well as drone swarms. 
+The Guangjian-21, meanwhile, is designed to physically destroy targets, particularly high-threat drones that can continue flying autonomously and carrying out missions even after losing their communication links, Wang said.
+"Against an incoming drone swarm, soft-kill measures can first disrupt its formation and reduce the scale of the attack, after which hard-kill systems can eliminate targets that get through," Wang noted. "Soft-kill measures may be affected by complex electromagnetic environments, while hard-kill systems face constraints such as engagement range and potential collateral damage." 
+The key is to switch rapidly between the two and ensure they work in coordination according to the level of threat, he noted.
+Looking ahead, Zhou said the team will continue upgrading key technologies, including high-performance laser sources and high-precision tracking and aiming systems, while improving the systems' capabilities in detection, identification and command and control. It will also expand the product lineup to develop tiered systems suited to different platforms and operational scenarios.
