@@ -7,80 +7,206 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:17:50 +0000</lastBuildDate>
     <item>
-      <title>Total Retail Sales of Consumer Goods from January to November 2026</title>
-      <link>https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966110.html</link>
-      <description>Published: 2026-12-16 10:00:00
+      <title>Market Prices of Important Means of Production in Circulation,December 11-...</title>
+      <link>https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html</link>
+      <description>Published: 2026-12-24 09:30:00
 
-Total Retail Sales of Consumer Goods from January to November 2026
-From January to November 2026, the total retail sales of consumer goods reached 46,056.0 billion yuan, up by 1.0% year on year. Specifically, the retail sales of consumer goods excluding automobiles reached 42,455.3 billion yuan, up by 2.8%. In November, the total retail sales of consumer goods reached 4,409.6 billion yuan, up by 0.5% year on year. Specifically, the retail sales of consumer goods excluding automobiles reached 4,062.5 billion yuan, up by 2.8%.
-By location of business units, from January to November 2026, the retail sales of consumer goods in urban areas reached 39,769.6 billion yuan, up by 0.8% year on year; those in rural areas were 6,286.4 billion yuan, up by 2.2%. In November, the retail sales of consumer goods in urban areas reached 3,777.8 billion yuan, up by 0.3% year on year; those in rural areas were 631.8 billion yuan, up by 1.7%.
-By consumption pattern, from January to November 2026, retail sales of goods were 40,725.1 billion yuan, up by 0.8% year on year; the income of the catering industry was 5,330.9 billion yuan, up by 2.0%. In November, retail sales of goods were 3,799.1 billion yuan, up by 0.4% year on year; the income of the catering industry was 610.5 billion yuan, up by 0.8%.
-By retail format, from January to November 2026, the retail sales of convenience stores and supermarkets among retail enterprises (units) above the designated size increased by 4.9% and 3.4% year on year, respectively; those of specialty stores, department stores and brand-exclusive stores decreased by 2.3%, 4.1% and 11.2%, respectively.
-From January to November 2026, China’s online retail sales of goods and services reached 18,703.8 billion yuan, up by 3.4% year on year. Specifically, the online retail sales of goods were 11,871.0 billion yuan, up by 2.5%; among the online retail sales of goods, those of food and clothing increased by 14.7% and 1.7%, respectively, and daily necessities decreased by 0.4%. The online retail sales of services were 6,832.8 billion yuan, up by 4.9%.
-Total Retail Sales of Consumer Goods in November 2026
-| Indicator | November |  | January - November |  | 
-|  | Absolute Value (100 million yuan) | Growth Rate Y/Y (%) | Absolute Value (100 million yuan) | Growth Rate Y/Y (%) | 
-| Total retail sales of consumer goods | 44096 | 0.5 | 460560 | 1.0 | 
-| Of which: Retail sales of consumer goods excluding automobiles | 40625 | 2.8 | 424553 | 2.8 | 
-| Of which: Retail sales of enterprises (units) above the designated size | 16487 | -4.4 | 172275 | -2.1 | 
-| Of which: Online retail sales of goods | - | - | 118710 | 2.5 | 
-| By location |  |  |  |  | 
-| Urban | 37778 | 0.3 | 397696 | 0.8 | 
-| Rural | 6318 | 1.7 | 62864 | 2.2 | 
-| By consumption pattern |  |  |  |  | 
-| Income of the catering industry | 6105 | 0.8 | 53309 | 2.0 | 
-| Of which: Income of the catering industry by enterprises (units) above the designated size | 1384 | -2.4 | 15385 | 0.5 | 
-| Retail sales of goods | 37991 | 0.4 | 407251 | 0.8 | 
-| Of which: Retail sales of goods by enterprises (units) above the designated size | 15103 | -4.6 | 156890 | -2.4 | 
-| Of which: Grain, oil and food | 1997 | 2.8 | 21595 | 5.8 | 
-| Beverages | 254 | 1.5 | 2946 | 4.6 | 
-| Tobacco and liquor | 497 | 6.5 | 6030 | 11.2 | 
-| Clothes, shoes, hats and textiles | 1473 | 0.8 | 13307 | 3.5 | 
-| Cosmetics | 454 | -3.3 | 4465 | 4.6 | 
-| Gold, silver and jewelry | 248 | -11.1 | 3075 | -5.9 | 
-| Daily necessities | 759 | 2.0 | 7942 | 3.3 | 
-| Sports &amp; recreational articles | 166 | 3.2 | 1612 | -2.3 | 
-| Household appliances and audio-video equipment | 979 | 1.3 | 9906 | -3.7 | 
-| Traditional Chinese and Western medicines | 641 | -0.5 | 6650 | 3.5 | 
-| Cultural and office appliances | 490 | 1.3 | 4726 | 5.5 | 
-| Furniture | 181 | -2.7 | 1632 | -4.3 | 
-| Telecommunication equipment | 1031 | 3.7 | 10351 | 15.1 | 
-| Petroleum and petroleum products | 1741 | 5.0 | 19427 | -3.8 | 
-| Motor vehicles | 3471 | -20.5 | 36007 | -16.0 | 
-| Building and decoration materials | 105 | -6.2 | 1055 | -9.5 | 
-| Note: The growth rates in this table are not adjusted for price factors. |  |  |  |  | 
+Market Prices of Important Means of Production in Circulation,December 11-20, 2026
+China Economic Monitoring and Analysis Center
+SCI International
+In mid-December 2026, according to the monitoring of market prices of 50 kinds of important means of production under 9 categories in the national circulation field, the prices of 15 products increased, 32 kinds decreased, and three kinds remained flat compared with those in early December 2026.
+Market Prices of Important Means of Production in Circulation
+(December 11-20, 2026)
+| Products | Units | Current Price (yuan) | Price Change over Previous Period (yuan) | ±Rate (%) | 
+|---|---|---|---|---|
+| I. Ferrous Metals |  |  |  |  | 
+| Rebar (Φ20mm, HRB400E) | ton | 3084.3 | -45.2 | -1.4 | 
+| Wire (Φ8-10mm, HPB300) | ton | 3294.6 | -40.7 | -1.2 | 
+| Ordinary Medium Plate (20mm, Q235) | ton | 3263.0 | -25.2 | -0.8 | 
+| Ordinary Hot-Rolled Sheet (4.75-11.5mm, Q235) | ton | 3134.9 | -44.2 | -1.4 | 
+| Seamless Steel Pipe (219*6, 20#) | ton | 3971.9 | -12.0 | -0.3 | 
+| Angle Steel (5#) | ton | 3321.5 | -29.1 | -0.9 | 
+| II. Nonferrous Metals |  |  |  |  | 
+| Electrolytic Copper (1#) | ton | 94941.7 | -4570.8 | -4.6 | 
+| Aluminum Ingot (A00) | ton | 19943.3 | -2145.5 | -9.7 | 
+| Lead Ingot (1#) | ton | 15500.0 | -162.5 | -1.0 | 
+| Zinc Ingot (0#) | ton | 23533.3 | -488.0 | -2.0 | 
+| III. Chemical Products |  |  |  |  | 
+| Sulfuric Acid (98%) | ton | 1151.3 | -99.6 | -8.0 | 
+| Caustic Soda (Liquid Caustic Soda, 32%) | ton | 582.9 | 19.2 | 3.4 | 
+| Methyl Alcohol (Superior Quality) | ton | 3399.5 | -56.3 | -1.6 | 
+| Pure Benzene (Petroleum Benzene, Industrial Grade) | ton | 7775.2 | 82.4 | 1.1 | 
+| Ethyl Alcohol (95.0%) | ton | 5470.2 | -31.9 | -0.6 | 
+| Polyethylene (LLDPE, Melt Index 2 Film Material) | ton | 9550.3 | -258.0 | -2.6 | 
+| Polypropylene (Wire Drawing Material) | ton | 10291.7 | 35.4 | 0.3 | 
+| Glacial Acetic Acid (99.5% and above) | ton | 3187.2 | 14.1 | 0.4 | 
+| Butadiene Rubber (BR9000) | ton | 16919.4 | 519.4 | 3.2 | 
+| Polyester Filament (POY150D/48F) | ton | 8970.8 | -16.7 | -0.2 | 
+| Lithium Iron Phosphate (Standard Power Grade) | ton | 42275.4 | 400.4 | 1.0 | 
+| IV. Petroleum and Gas |  |  |  |  | 
+| Liquefied Natural Gas (LNG) | ton | 6329.4 | -208.6 | -3.2 | 
+| Liquefied Petroleum Gas (LPG) | ton | 6266.4 | -295.0 | -4.5 | 
+| Gasoline (95#, National VI Emission Standard) | ton | 9439.2 | 30.3 | 0.3 | 
+| Diesel Oil (0#, National VI Emission Standard) | ton | 8345.5 | -269.4 | -3.1 | 
+| Paraffin (58#, Semi-refined) | ton | 7435.0 | -115.0 | -1.5 | 
+| V. Coal |  |  |  |  | 
+| Anthracite (Washed, Medium Pieces) | ton | 1547.5 | 0.0 | 0.0 | 
+| Shanxi Superior Mixed Coal (5500 kilocalories) | ton | 1042.2 | 24.6 | 2.4 | 
+| Coking Coal (Main Coking Coal) | ton | 2150.0 | 0.0 | 0.0 | 
+| Coke (Quasi Primary Metallurgical Coke) | ton | 1854.7 | 8.3 | 0.4 | 
+| VI. Non-metallic Mineral Products |  |  |  |  | 
+| Ordinary Portland Cement (P.O 42.5 in Bulk) | ton | 269.4 | -1.4 | -0.5 | 
+| Float Flat Glass (5/6mm) | ton | 1075.1 | -3.1 | -0.3 | 
+| Polysilicon (Dense Grade) | kg | 39.1 | -1.9 | -4.6 | 
+| VII. Agricultural Products (Mainly Used for Processing) |  |  |  |  | 
+| Rice (Japonica Rice) | ton | 3887.9 | -59.3 | -1.5 | 
+| Wheat (National Standard Grade III) | ton | 2448.5 | 3.6 | 0.1 | 
+| Corn (Yellow Corn Grade II) | ton | 2128.5 | -8.9 | -0.4 | 
+| Cotton (Ginned Cotton, White Cotton Grade III) | ton | 16380.3 | 42.0 | 0.3 | 
+| Live Hog (Three-way Crossbred) | kg | 9.8 | 0.1 | 1.0 | 
+| Soybean (Soy) | ton | 4718.8 | -52.5 | -1.1 | 
+| Soybean Meal (Crude Protein Content≥43%) | ton | 3172.6 | -43.1 | -1.3 | 
+| Peanut (For Oil Processing) | ton | 7533.3 | 0.0 | 0.0 | 
+| White Sugar (National Standard Grade I) | ton | 5075.8 | -11.1 | -0.2 | 
+| VIII. Agricultural Means of Production |  |  |  |  | 
+| Urea (Small and Medium Granules) | ton | 1783.7 | 6.8 | 0.4 | 
+| Phosphate Fertilizer (55% Monoammonium Phosphate) | ton | 3633.1 | -3.2 | -0.1 | 
+| Potassium Fertilizer (62% White Muriate of Potash, Port Price) | ton | 2594.4 | -15.0 | -0.6 | 
+| Compound Fertilizer (Compound Fertilizer of Potassium Sulfate, 45% NPK) | ton | 3258.9 | -60.1 | -1.8 | 
+| Pesticide (Glyphosate, 95% Technical Material) | ton | 25458.3 | -1885.5 | -6.9 | 
+| IX. Forest Products |  |  |  |  | 
+| Natural Rubber (Standard Rubber SCRWF) | ton | 19926.7 | 556.7 | 2.9 | 
+| Pulp (Imported Coniferous Pulp) | ton | 4811.4 | -63.5 | -1.3 | 
+| Corrugated Paper (AA Grade, 120g) | ton | 2776.1 | 60.1 | 2.2 | 
+| Notes: The previous period was December 1-10, 2026. |  |  |  |  | 
 Annotations:
 1. Notes on Indicators
-Total retail sales of consumer goods refer to the revenue of enterprises (units or self-employed individuals) from sales of non-production and non-business physical goods to individuals and social groups, as well as the income obtained from providing catering services.
-Online retail sales of goods and services refer to the total retail sales of goods and services through public online trading platforms (including self-built websites and third-party platforms).
-2. Statistical Coverage
-Legal entities, industrial activity units, and self-employed individuals engaged in goods retail activities or providing catering services. Specifically, enterprises (units) above the designated size refer to wholesale enterprises (units or self-employed individuals) with an annual main business revenue of 20 million yuan or above, retail enterprises (units or self-employed individuals) with an annual main business revenue of 5 million yuan or above, and enterprises (units or self-employed individuals) providing accommodation and catering services with an annual main business revenue of 2 million yuan or above.
-3. Survey Method
-A comprehensive survey is conducted for enterprises (units) above the designated size, while a sampling survey is carried out for enterprises (units) below the designated size.
-4. Statistical Standard
-As the coverage of enterprises above the designated size (units or self-employed individuals) engaged in wholesale and retail trades, accommodation, and the catering industry changes every year, to ensure comparability between the data of the current year and those of the previous year, the year-on-year growth rates of the retail sales of consumer goods and other indicators for enterprises above the designated size are calculated based on the same statistical coverage of enterprises (units or self-employed individuals) as in the current period, which is different from the coverage of data published last year. The main reason is that each year, some enterprises (units or self-employed individuals) are included in the survey after reaching the designated standard, while others are excluded from the survey due to their smaller scale and failure to meet the designated standard. There are also influences from enterprises (units or self-employed individuals) that are newly established, bankrupt, or have their business licenses canceled (revoked).
-As the coverage of key online platforms included in the statistics on online retail sales of goods and services changes every year, to ensure comparability between the data of the current year and those of the previous year, the year-on-year growth rate of online retail sales of goods and services is calculated based on the same statistical coverage of platforms as in the current period, which is different from the coverage of data published last year. The main reason is that every year, some platforms are included in the survey, while others are excluded due to failure to meet the requirements of statistical rules.
-5. Revision of Month-on-Month Data
-In accordance with the automatic correction results based on the seasonal adjustment model, the month-on-month growth rates of total retail sales of consumer goods since November 2025 have been revised. The revised results and the month-on-month data for November 2026 are as follows:
-| Year | Month | Growth Rate M/M (%) | 
-| 2025 | November | -0.07 | 
-|  | December | -0.03 | 
-| 2026 | January | 0.17 | 
-|  | February | 0.35 | 
-|  | March | 0.09 | 
-|  | April | -0.31 | 
-|  | May | -0.14 | 
-|  | June | 0.34 | 
-|  | July | 0.10 | 
-|  | August | -0.16 | 
-|  | September | 0.25 | 
-|  | October | -0.05 | 
-|  | November | -0.15 | 
-6. Explanation of Adjustments to Indicators
-To reflect the development of the online consumption market in a more comprehensive way, the statistical indicators for online consumption have been improved, with the coverage of the online service platforms expanded to strengthen the measurement of online services retail sales in line with the evolving momentum of online consumption. Accordingly, the original indicator “online retail sales” has been adjusted to “online retail sales of goods and services”, with the definition unchanged and the statistical coverage expanded. The indicator “online retail sales of physical goods” has been adjusted to “online retail sales of goods,” with the definition and statistical coverage unchanged, and the indicator “online retail sales of services” has been introduced as a new indicator. The online retail sales of goods and services are not comparable with the online retail sales.</description>
-      <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966110.html</guid>
+Market prices of important means of production in circulation refer to the wholesale prices and selling prices of enterprises trading important means of production. Different from producer prices, market prices of means of production include producer prices, as well as circulation expenses, profits, and taxes of the enterprises. Producer prices and market prices influence each other. Due to a time lag, their movements may show divergence in a certain period of time.
+2. Monitoring Content
+The monitoring of market prices of important means of production in circulation includes the prices of 50 kinds of products under 9 categories. For details of product categories and specifications, please see the attached table.
+3. Monitoring Coverage
+The monitoring covers nearly 2,000 wholesalers, agents, and dealers of more than 300 trading markets in 31 provinces (autonomous regions and municipalities).
+4. Monitoring Methods
+Price monitoring methods include information officers gathering prices on-site or requesting prices by telephone, instant messaging tools, e-mail, and so on.
+5. Statistics on Price Movement Counts
+The number of products with price increases, decreases, and no change is counted based on the percentage change (%).
+Attached Table: Specifications of Market Price Monitoring Products of Important Means of Production in Circulation
+| No. | Monitored Products | Specifications | Explanation | 
+|---|---|---|---|
+|  | I. Ferrous Metals |  |  | 
+| 1 | Rebar | Φ20mm, HRB400E | Yield Strength≥400MPa | 
+| 2 | Wire | Φ8-10mm, HPB300 | Yield Strength≥300MPa | 
+| 3 | Ordinary Medium Plate | 20mm, Q235 | Yield Strength≥235MPa | 
+| 4 | Ordinary Hot-Rolled Sheet | 4.75-11.5mm, Q235 | Yield Strength≥235MPa, Width 1500mm | 
+| 5 | Seamless Steel Pipe | 219*6, 20# | 20# Steel, Yield Strength≥245MPa | 
+| 6 | Angle Steel | 5# | Yield Strength≥235MPa | 
+|  | II. Nonferrous Metals |  |  | 
+| 7 | Electrolytic Copper | 1# | Mass Fraction of Copper and Silver≥99.95% | 
+| 8 | Aluminum Ingot | A00 | Mass Fraction of Aluminum≥99.7% | 
+| 9 | Lead Ingot | 1# | Mass Fraction of Lead≥99.994% | 
+| 10 | Zinc Ingot | 0# | Mass Fraction of Zinc≥99.995% | 
+|  | III. Chemical Products |  |  | 
+| 11 | Sulfuric Acid | 98% | Mass Fraction of H2SO4≥98% | 
+| 12 | Caustic Soda (Liquid Caustic Soda) | 32% | Mass Fraction of NaOH≥32% Ionic Membrane | 
+| 13 | Methyl Alcohol | Superior Quality | Mass Fraction of Water≤0.10% | 
+| 14 | Pure Benzene (Petroleum Benzene) | Industrial Grade | Benzene Purity≥99.8% | 
+| 15 | Ethyl Alcohol | 95.0% | Standard-grade Ethyl Alcohol | 
+| 16 | Polyethylene (LLDPE) | Melt Index 2 Film Material | Melt Index: 2.0±0.5g/10min | 
+| 17 | Polypropylene | Wire Drawing Material | Melt Index: 3.0±0.9g/10min | 
+| 18 | Glacial Acetic Acid | 99.5% and above | Acetic Acid Purity≥99.5% | 
+| 19 | Butadiene Rubber | BR9000 | In Blocks, Oyster White, Ash Content≤0.20% | 
+| 20 | Polyester Filament | POY150D/48F | Semi-dull, 167 Dtex, AA Grade | 
+| 21 | Lithium Iron Phosphate | Standard Power Grade | Energy Density≥120Wh/kg | 
+|  | IV. Petroleum and Gas |  |  | 
+| 22 | Liquefied Natural Gas | LNG | Methane Content≥75%, Density≥430kg/m3 | 
+| 23 | Liquefied Petroleum Gas | LPG | Saturated Vapor Pressure: 1380-1430kPa | 
+| 24 | Gasoline | 95# | National Emission Standard VI | 
+| 25 | Diesel Oil | 0# | National Emission Standard VI | 
+| 26 | Paraffin | 58#, Semi-refined | Melting Point No Lower Than 58℃ | 
+|  | V. Coal |  |  | 
+| 27 | Anthracite | Washed, Medium Pieces | Volatile Matter≤8% | 
+| 28 | Shanxi Superior Mixed Coal | 5500 kilocalories | Mixed Coal of High Quality, Calorific Value: 5500 Kilocalories | 
+| 29 | Coking Coal | Main Coking Coal | Sulphur Content &lt;1% | 
+| 30 | Coke | Quasi Primary Metallurgical Coke | 12.01%≤Ash Content≤13.50% | 
+|  | VI. Non-metallic Mineral Products |  |  | 
+| 31 | Ordinary Portland Cement | P.O 42.5 in Bulk | Compressive Strength: 42.5MPa | 
+| 32 | Float Flat Glass | 5/6mm | Transparent Glass, with a Thickness of 5/6mm | 
+| 33 | Polysilicon | Dense Grade | Purity: 6N-9N | 
+|  | VII. Agricultural Products (Mainly Used for Processing) |  |  | 
+| 34 | Rice | Japonica Rice | Impurity≤0.25%, Moisture≤15.5% | 
+| 35 | Wheat | National Standard Grade III | Impurity≤1.0%, Moisture≤12.5% | 
+| 36 | Corn | Yellow Corn Grade II | Impurity≤1.0%, Moisture≤14.0% | 
+| 37 | Cotton (Ginned Cotton) | White Cotton Grade III | Fiber Length≥28mm, White or Oyster White | 
+| 38 | Live Hog | Three-way Crossbred | Meat hog produced by three-way crossbreeding of foreign pig breeds | 
+| 39 | Soybean | Soy | Impurity≤1.0%, Moisture≤13.0% | 
+| 40 | Soybean Meal | Crude Protein Content≥43% | Crude Protein≥43%, Moisture≤13.0% | 
+| 41 | Peanut | For Oil Processing | Impurity≤1.0%, Moisture≤9.0% | 
+| 42 | White Sugar | National Standard Grade I | Sucrose Content≥99.6g/100g | 
+|  | VIII. Agricultural Means of Production |  |  | 
+| 43 | Urea | Small and Medium Granules | Total Nitrogen≥46%, Moisture≤1.0% | 
+| 44 | Phosphate Fertilizer | Monoammonium Phosphate | Total Nutrients (N+P2O5) = 55% | 
+| 45 | Potassium Fertilizer | Muriate of Potash | K2O=62% | 
+| 46 | Compound Fertilizer | Compound Fertilizer of Potassium Sulfate | NPK Content: 45% | 
+| 47 | Pesticide (Glyphosate) | 95% Technical Material | Mass Fraction Of Glyphosate≥95% | 
+|  | IX. Forest Products |  |  | 
+| 48 | Natural Rubber | Standard Rubber SCRWF | Impurity≤0.05%, Ash Content≤0.5% | 
+| 49 | Pulp | Imported Coniferous Pulp | Tensile Index≥85.0N·m/g, Burst Index≥6.5KPa·m2/g, Tearing Index≥9.0mN·m2/g | 
+| 50 | Corrugated Paper | AA Grade, 120g | 120±5g/m2 |</description>
+      <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202612/t20261223_1966147.html</guid>
+    </item>
+    <item>
+      <title>Latest Releases</title>
+      <link>http://www.stats.gov.cn/english/PressRelease/</link>
+      <description>Published: 2026-12-24
+
+Chinese(GB)
+RSS
+Organizational Chart
+Data
+Communiqués
+Legal Framework
+Classifications &amp; Methods
+Latest Releases
+International Cooperation
+Understanding Statistics
+Agency
+Release Calendar
+Home
+&gt;
+Latest Releases
+1.Market Prices of Important Means of Production in Circulation,December 11-20, 2026
+2026-12-24
+2.Industrial Production Operation in November 2026
+2026-12-16
+3.Investment in Fixed Assets from January to November 2026
+2026-12-16
+4.Investment in Real Estate Development from January to November 2026
+2026-12-16
+5.Total Retail Sales of Consumer Goods from January to November 2026
+2026-12-16
+6.Energy Production in November 2026
+2026-12-16
+7.National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-...
+2026-12-15
+8.Sales Prices of Commercial Residential Buildings in 70 Medium and Large-sized Cities in...
+2026-12-15
+9.Market Prices of Important Means of Production in Circulation,December 1-10, 2026
+2026-12-14
+10.Bulletin on the National Grain Production in 2026
+2026-12-12
+11.Consumer Price Index in November 2026
+2026-12-10
+12.Industrial Producer Price Indexes in November 2026
+2026-12-10
+13.Market Prices of Important Means of Production in Circulation,November 21-30, 2026
+2026-12-04
+14.Interim Statistical Monitoring Report of Outline for Women’s Development in China (202...
+2026-12-01
+15.Interim Statistical Monitoring Report of Outline for Children’s Development in China (...
+2026-12-01</description>
+      <guid isPermaLink="false">http://www.stats.gov.cn/english/PressRelease/</guid>
     </item>
     <item>
       <title>Investment in Real Estate Development from January to November 2026</title>
@@ -383,58 +509,6 @@ According to the results of automatic correction based on the seasonal adjustmen
 |  | October | 0.21 | 
 |  | November | 0.31 |</description>
       <guid isPermaLink="false">https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html</guid>
-    </item>
-    <item>
-      <title>Latest Releases</title>
-      <link>http://www.stats.gov.cn/english/PressRelease/</link>
-      <description>Published: 2026-12-16
-
-Chinese(GB)
-RSS
-Organizational Chart
-Data
-Communiqués
-Legal Framework
-Classifications &amp; Methods
-Latest Releases
-International Cooperation
-Understanding Statistics
-Agency
-Release Calendar
-Home
-&gt;
-Latest Releases
-1.Industrial Production Operation in November 2026
-2026-12-16
-2.Investment in Fixed Assets from January to November 2026
-2026-12-16
-3.Investment in Real Estate Development from January to November 2026
-2026-12-16
-4.Total Retail Sales of Consumer Goods from January to November 2026
-2026-12-16
-5.Energy Production in November 2026
-2026-12-16
-6.National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-...
-2026-12-15
-7.Sales Prices of Commercial Residential Buildings in 70 Medium and Large-sized Cities in...
-2026-12-15
-8.Market Prices of Important Means of Production in Circulation,December 1-10, 2026
-2026-12-14
-9.Bulletin on the National Grain Production in 2026
-2026-12-12
-10.Consumer Price Index in November 2026
-2026-12-10
-11.Industrial Producer Price Indexes in November 2026
-2026-12-10
-12.Market Prices of Important Means of Production in Circulation,November 21-30, 2026
-2026-12-04
-13.Interim Statistical Monitoring Report of Outline for Women’s Development in China (202...
-2026-12-01
-14.Interim Statistical Monitoring Report of Outline for Children’s Development in China (...
-2026-12-01
-15.Purchasing Managers’ Index for November 2026
-2026-12-01</description>
-      <guid isPermaLink="false">http://www.stats.gov.cn/english/PressRelease/</guid>
     </item>
     <item>
       <title>National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-Quality Development in November</title>

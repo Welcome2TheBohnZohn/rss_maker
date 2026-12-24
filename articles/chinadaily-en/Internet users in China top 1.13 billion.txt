@@ -1,0 +1,32 @@
+TITLE:
+Internet users in China top 1.13 billion
+
+PUBLISHED:
+2026-12-24
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/24/WS6b2bff3be4b03ebf851a4101.html
+
+ARTICLE TEXT:
+Artificial intelligence is being increasingly applied across various fields and scenarios, accelerating its integration into the real economy and improving digital services available to the public, according to a new report.
+The report, released on Wednesday by the China Internet Network Information Center and titled "Statistical Report on China's Internet Development," says that China had more than 1.13 billion internet users as of September, an increase of 8.36 million from the end of 2025. The number of generative AI users nationwide reached 711 million, up 109 million from December 2025, with the technology reaching more than half of the country's population.
+AI is not only reshaping traditional industries and business models, but also becoming part of everyday settings such as offices and homes, while extending into public welfare services to bring more digital benefits to the public, the report said.
+Industries such as agriculture, online education, healthcare and cultural tourism are gaining new momentum through AI integration, while internet applications are rapidly adopting the technology to further stimulate digital consumption and cultural entertainment, it said.
+According to the report, China has 1.1 billion online video users, with micro-drama users recording the fastest growth. As of September, the number of micro-drama users reached 770 million, up 15.9 percent from December 2025 and accounting for 67.9 percent of all internet users.
+The micro-drama industry has accelerated the application of AI in content creation, service expansion and regulatory management. The report noted that AI tools can complete subtitle translation, voice matching and audiovisual synthesis in about six to seven hours, producing versions in multiple languages and helping the industry expand into overseas markets.
+The quality of micro-dramas is also improving. In September, new guidelines for industry management took effect, requiring AI-generated content to be labeled, categorized and registered to establish clear industry standards. The National Radio and Television Administration also launched a campaign targeting vulgar content and poorly produced works. By mid-September, 68,000 micro-drama productions had been removed from online platforms, the report said.
+Wei Pengju, dean of the Cultural Economics Research Institute at the Central University of Finance and Economics, stressed the need to improve the quality of generative AI content.
+"Using AI to generate false or vulgar information, spread rumors, infringe on children's interests, or violate others' voice and portrait rights is strictly prohibited," he said. "Content simply piled up by AI, including low-quality, repetitive short dramas, will no longer receive traffic support, and policies will also regulate such practices."
+Zheng Ning, head of the law department at the School of Cultural Industries Management at Communication University of China, said that AI's involvement in micro-drama production significantly lowers production barriers and costs, particularly in multilingual content generation, thereby promoting international distribution.
+"But increased efficiency doesn't guarantee quality. Without management, AI could become a catalyst for infringement, deepfakes and internet addiction," she added.
+Zheng emphasized the importance of labeling AI-generated content and strengthening regulation, saying that these measures help protect the public's right to know what type of content they are viewing and prevent market disorder.
+"Deep integration of AI into various fields is inevitable, but the key lies in ensuring that AI serves creativity rather than replacing it with mass-produced, formulaic content," she stressed.
+Zheng called for efforts to encourage innovation while striking a dynamic balance between maintaining safety and protecting rights, thereby promoting the high-quality and regulated development of AI products and services.
+She also said that as more fields integrate AI, a greater emphasis should be placed on AI models, core algorithms and key computing capabilities, and called for stronger efforts in supplying high-quality data, conducting risk assessments, developing judicial rules, promoting cross-departmental coordination in governance and aligning with international regulations.
+caoyin@chinadaily.com.cn
