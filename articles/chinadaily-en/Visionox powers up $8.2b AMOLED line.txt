@@ -1,0 +1,33 @@
+TITLE:
+Visionox powers up $8.2b AMOLED line
+
+PUBLISHED:
+2026-12-25
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/25/WS6b2db264e4b03ebf851a44e8.html
+
+ARTICLE TEXT:
+Chinese display maker Visionox Technology has delivered the world's first 8.6-generation AMOLED production line using a technique from semiconductor manufacturing, stepping up efforts to challenge South Korea's dominance in the fast-growing OLED display market.
+The 55 billion yuan ($8.2 billion) project intensifies competition between Chinese and South Korean panel makers as demand for organic light-emitting diode screens spreads beyond smartphones to laptops, tablets and cars.
+Samsung Display, which leads the global market for OLED laptop screens, uses fine metal masks to make panels for Apple's first OLED MacBook Pro, according to market research firm TrendForce.
+Visionox is taking a different approach at its new plant in Hefei, capital of East China's Anhui province. AMOLED, or active-matrix organic light-emitting diode, allows individual pixels to emit their own light, delivering deeper blacks, richer colors and thinner screens.
+Its proprietary technology, known as Visionox intelligent Pixelization, or ViP, uses photolithography, a light-based technique widely used in chipmaking, to precisely define the red, green and blue subpixels that make up a display.
+The process eliminates the need for fine metal masks — thin metal stencils that are prone to sagging and distortion as screens grow larger — a longstanding manufacturing challenge that has driven up production costs.
+Zhang Deqiang, chairman of Visionox, said: "We've lit up more than a production line. We've ignited fresh confidence in China's ability to develop its own display technologies."
+The new production line is jointly funded by the company and local government-backed investors. The Hefei facility is designed to process 32,000 glass sheets a month, each measuring 2.29 meters by 2.62 meters. Larger sheets allow manufacturers to produce more laptop displays in a single production cycle, potentially lowering unit costs.
+"Visionox's ViP technology marks a major leap forward for China's display industry on the global stage," said Liang Xinqing, an optics and optoelectronics expert.
+"Chinese companies are racing ahead on multiple technological fronts, both with and without fine metal masks. China has taken the global lead in both the rollout of higher-generation AMOLED production lines and manufacturing capacity. Getting here has been no small feat."
+Xu Fengying, executive vice-president of Visionox, said: "Chinese suppliers now provide all the equipment for final module assembly, though earlier stages of production still rely on imported machinery."
+Laptops offer an early test of the technology's commercial prospects. TrendForce expects global shipments of laptops with OLED screens to rise more than 40 percent in 2027, even as the overall laptop market shrinks.
+Research firm Omdia expects South Korean suppliers to retain a 75 percent share of global OLED laptop panel shipments next year.
+Visionox on Sunday delivered its first ViP laptop panels to Chinese gaming computer brand Mechrevo, extending the technology's commercial use beyond wearable devices. Those panels came from an existing sixth-generation line in Hefei.
+Mechrevo will also be the first customer for the new line, with initial shipments planned by the end of December to gauge market demand. Visionox plans to start mass production on the new line in 2027.
+Zhang Baizhe, a professor at Tsinghua University, said: "China is now neck and neck with South Korean companies, and in some areas we have already pulled ahead. ViP is one example of Chinese companies taking the lead in bringing a new manufacturing process to market."
+chengyu@chinadaily.com.cn

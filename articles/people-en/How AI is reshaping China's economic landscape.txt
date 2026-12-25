@@ -1,0 +1,70 @@
+TITLE:
+How AI is reshaping China's economic landscape
+
+PUBLISHED:
+2026-12-25
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1225/c90000-20532825.html
+
+ARTICLE TEXT:
+How AI is reshaping China's economic landscape
+Robots work at a cuff sewing station of an innovation center for embodied intelligent robots in Kunshan City, east China's Jiangsu Province, Nov. 4, 2026. (Photo by Wang Xuzhong/Xinhua)
+* As AI lowers barriers to entrepreneurship, reshapes consumer demand and transforms the workplace, its expanding role in China's economy offers insights into how technological innovation can drive economic development amid a global debate over AI's social impact and economic returns.
+* Under its "AI Plus" initiative, the Chinese government has called for wider use of AI across industrial processes, from design and pilot production to manufacturing, services and operations, as well as closer coordination along supply chains.
+* At the Central Economic Work Conference, held earlier this month to map out economic priorities for 2027, Chinese policymakers called for closer monitoring and assessment of AI's impact on employment and demanded more effective policy responses.
+BEIJING, Dec. 24 (Xinhua) -- At leading electric carmaker NIO's factory in east China's Hefei city, each end-of-line vehicle is to be scrutinized by an artificial intelligence (AI)-powered platform in three minutes, more than 10 times faster than conventional manual inspection.
+Such applications have become increasingly common across China in 2026, a year in which AI has moved beyond pilot projects to wider commercial use, changing how goods are designed, manufactured and sold, and how services are delivered across the world's second-largest economy.
+As AI lowers barriers to entrepreneurship, reshapes consumer demand and transforms the workplace, its expanding role in China's economy offers insights into how technological innovation can drive economic development amid a global debate over AI's social impact and economic returns.
+A drone photo taken on Dec. 21, 2026 shows a mechanical arm handling navel oranges at a sorting center in Ningdu County, Ganzhou City, east China's Jiangxi Province. (Xinhua/Zhou Mi)
+TRANSFORMING TRADITIONAL INDUSTRIES
+In Yongnian, a major fastener production hub in north China's Hebei Province, a locally developed AI-powered platform pools spare production capacity across 312 manufacturers, splitting large orders among smaller factories.
+Under its "AI Plus" initiative, the Chinese government has called for wider use of AI across industrial processes, from design and pilot production to manufacturing, services and operations, as well as closer coordination along supply chains.
+In January, China unveiled an action plan to promote industry-specific AI models and make the technology more accessible to small and medium-sized manufacturers.
+AI has moved beyond isolated pilot projects to facilitate closer coordination across research and development, production and distribution, offering considerable potential for improving efficiency, reducing risks and cutting costs, said Wang Ruomeng, an official with the National Development and Reform Commission.
+In November, China added 34 factories to its cultivation list of flagship smart factories, with pharmaceutical and garment manufacturers making the list for the first time alongside those in equipment manufacturing, steel and electronic information.
+AI was used in more than 70 percent of application scenarios at these factories, with its use expanding from operational support to core processes such as research and development, design and production management.
+By sharing technologies, solutions and expertise, these factories have helped nearly 4,000 other enterprises upgrade their manufacturing operations, extending the benefits of smart manufacturing across supply chains.
+Beyond manufacturing, AI is reshaping the service sector, with AI agents increasingly taking on tasks such as reviewing contracts, handling customs declarations and assessing insurance claims in industries ranging from finance to logistics and foreign trade.
+The growing use of AI has also spurred demand for supporting services such as model training, software development and computing power.
+In the first three quarters of 2026, value added in China's information transmission, software and information technology services sector grew 10.4 percent year on year, with AI playing an important role in that growth, according to the National Bureau of Statistics.
+Production staff of AI-generated micro-dramas of Sichen Culture have a discussion in Hangzhou City, east China's Zhejiang Province, Dec. 9, 2026. (Xinhua)
+NEW FORMS OF BUSINESS
+In Hangzhou, east China's Zhejiang Province, Zhang Qianchao runs a business exporting customized baseball caps on his own, relying on 80 AI agents to handle tasks ranging from market research and product design to customer service.
+Zhang is among a growing number of entrepreneurs embracing the "one-person company" model as AI enables individuals to undertake work previously requiring specialized teams.
+Across China, the number of communities supporting such businesses rose from around 90 in March to more than 800 by the end of August, according to industry estimates.
+AI can help businesses identify existing and potential demand, shorten research and development cycles, speed up delivery and reduce marginal costs, Niu Jiaru, an associate research fellow at the Development Research Center of the State Council, wrote in the Economic Daily.
+Such cost reductions are transforming China's micro-drama industry, where a typical AI-generated production can now be completed by a team of three to five people for less than 100,000 yuan (about 14,900 U.S. dollars), according to industry insiders.
+Nearly 550,000 micro-dramas were released in China in the first 10 months of 2026, almost 17 times the figure for the whole of 2025, with AI-generated productions accounting for more than 94 percent of the total, official data showed.
+During this year's Singles' Day shopping festival, tokens, the basic units used to measure and price AI model usage, emerged as a separate product category on Chinese e-commerce platforms.
+On the first day of Tmall's Singles' Day promotion on Oct. 20, the value of token sales on the platform surged 450 percent month on month. Buyers ranged from households and individuals using AI for study and research to small and medium-sized businesses.
+This year's government work report called for developing new forms of the smart economy, accelerating the adoption of next-generation intelligent terminals and AI agents, promoting the large-scale commercial application of AI in key sectors and fostering AI-native business formats and models.
+AI trainers operate robots to collect data at a humanoid robot innovation center in Wuhan, central China's Hubei Province, Nov. 11, 2026. (Xinhua/Wu Zhizun)
+NEW JOBS, NEW SKILLS
+At a solar panel factory in Jiaxing, Zhejiang Province, Zhang Chen once inspected solar panels for defects with the naked eye. Today, he trains AI models to do the same job.
+AI training is among the emerging occupations China seeks to promote under guidelines issued in October. The guidelines call for developing new AI-related occupations at a faster pace and expanding employment opportunities in traditional industries through closer human-AI collaboration.
+In September, China officially recognized 11 new occupations and 23 new specialties under existing occupations, reflecting evolving labor demand driven by technological advances, industrial upgrading and changing consumer needs. These included embodied AI robot application technicians, digital twin engineers and AI agent developers.
+Recruitment platform Maimai reported a 173.1 percent year-on-year surge in new AI-related job postings in China's new economy sectors in the first 10 months of 2026.
+Demand for AI skills is spreading beyond technical roles. The ability to use AI agents ranked among the three most sought-after AI skills in product management, operations, marketing, sales and human resources, the platform's report showed.
+To help workers adapt to changing skill requirements, China has called for dedicated AI training programs tailored to labor market demand, targeting groups including college graduates, migrant workers and the unemployed.
+In Shaoxing, Zhejiang Province, local authorities plan to extend AI training to all major industrial enterprises by the end of 2027, with courses tailored to different job requirements.
+In the meantime, China has urged caution over the pace and scale of AI adoption in labor-intensive industries. The October guidelines encourage enterprises deploying AI on a large scale to give affected workers advance notice and help them transition to new positions.
+At the Central Economic Work Conference, held earlier this month to map out economic priorities for 2027, Chinese policymakers called for closer monitoring and assessment of AI's impact on employment and demanded more effective policy responses.
+Nobel laureate economist Michael Spence told Xinhua earlier this year that although automation would displace some traditional jobs, productivity gains would lead to higher incomes and greater demand in certain industries.
+Robots work on an automobile production line at the welding workshop of Chinese NEV brand Voyah's automobile plant in Wuhan, central China's Hubei Province, Nov. 27, 2026. (Xinhua/Du Zixuan)
+A NEW ENGINE OF GROWTH
+Global AI spending was projected to jump 49.5 percent year on year to 2.7 trillion U.S. dollars in 2026, according to research firm Gartner. Yet fluctuations in AI stocks have raised questions about whether the returns will justify such investment.
+In China, despite market volatility, commercial demand for AI has grown alongside the expansion of the domestic AI industry.
+Revenue from cloud-based large AI model services in China surged 889.4 percent year on year to 10.63 billion yuan in the first half of 2026, as demand spread beyond the internet sector to industries such as finance, retail and manufacturing, according to market research firm IDC.
+The size of China's core AI industry was estimated to have exceeded 750 billion yuan during the same period, with the number of core enterprises surpassing 6,600, official data showed.
+At the Central Economic Work Conference, Chinese policymakers called for further advancing the "AI Plus" initiative and establishing and improving a system for AI governance and risk prevention and response.
+Pan Gongsheng, governor of the People's Bank of China, said at a recent conference co-hosted by the central bank and the International Monetary Fund (IMF) that AI could spur investment in the short term and raise overall productivity over the medium to long term.
+China is well-placed to reap the benefits of AI given its deep talent pool and broad opportunities for AI deployment, Miao Yanliang, chief economist at China International Capital Corporation, wrote in the September issue of the IMF's Finance & Development magazine.
+"The more widely models are deployed, the more data, feedback, and engineering experience they generate," Miao wrote. This, he added, improves applications, lowers adoption costs and encourages further use, creating a virtuous cycle of innovation and deployment.
+Copyright © 2026 People's Daily Online. All Rights Reserved.
