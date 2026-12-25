@@ -7,7 +7,107 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:10:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:17:50 +0000</lastBuildDate>
+    <item>
+      <title>Japan's auto parts imports jump 70% in five years as automakers turn to China for cost savings, industry insider says</title>
+      <link>https://www.globaltimes.cn/page/202612/1376895.shtml</link>
+      <description>Published: 2026-12-25 16:47:00
+
+A worker checks condensing system components for export vehicles at the workshop of an auto parts company in Suqian, East China's Jiangsu Province, on July 21, 2026. In 2025, revenue of Jiangsu's automobile manufacturing enterprises above designated size reached 1.38 trillion yuan ($203.74 billion), accounting for 12 percent of the national total and ranking first in the country. Photo: VCG
+Japan's auto parts imports have jumped 70 percent in five years as automakers turn to China, with Nissan and Honda looking overseas for less expensive components, according to a report by Nikkei on Friday. Industry insiders said China has become an important source of auto parts for Japanese automakers as well as other multinational companies, reflecting increasingly close links between automotive supply chains.
+"Competition in the global auto industry is intensifying. Chinese suppliers are offering multinational automakers a more diversified and efficient supply chain option," Zhang Xiang, secretary-general of the International Intelligent Vehicle Engineering Association, told the Global Times on Friday.
+Having Chinese suppliers manufacture components to Japanese standards is a smart strategic trade-off that helps Japanese automakers preserve high profits and brand advantages in high-end segments, Zhang said.
+"Japanese automakers retain vehicle manufacturing and core, high-end component production while outsourcing peripheral components to Chinese suppliers - a reasonable and effective division of labor," Zhang said, adding that sourcing parts from China can significantly reduce costs for Japanese companies."
+He said China's main advantages are the world's largest auto and new-energy vehicle (NEV) market, a complete supply chain and significant economies of scale. 
+That scale advantage is geographically concentrated in China. The Yangtze River Delta - spanning Shanghai, East China's Jiangsu, Zhejiang and Anhui provinces - accounts for roughly 37 percent of China's automotive parts output and hosts more than 10,000 companies covering the entire chain from vehicle and batteries to chips and components. The cluster is dense enough that an automaker can source virtually every component within a four-hour drive: Shanghai supplies chips and software, Changzhou in Jiangsu provides batteries, and Ningbo in Zhejiang handles die-casting and body parts. 
+At the instrument-and-vehicle level, the picture is even tighter. Around SAIC-Volkswagen's Yizheng plant in Jiangsu, core suppliers sit within a 20-kilometer radius and can deliver parts to the assembly line in as little as 30 minutes; within 200 kilometers, the vehicle parts supply rate reaches 90 percent.
+The contribution of Chinese auto-parts suppliers is not limited to Japanese automakers. Backed by a complete industrial ecosystem, stable supply capacity and technological progress, Chinese component makers are offering multinational automakers more diversified and efficient supply chain options. 
+Multinational companies have already benefited from cooperation with Chinese suppliers. For example, more than 95 percent of the components in Tesla's China-built vehicles are sourced locally, and Tesla's Shanghai Gigafactory works with over 400 tier-one domestic suppliers, of which more than 60 have been brought into Tesla's global supply chain, according to media reports. 
+The "four-hour circle" around the Yangtze River Delta has allowed Tesla to cut logistics costs while producing one vehicle every 30-odd seconds.</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376895.shtml</guid>
+    </item>
+    <item>
+      <title>China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw</title>
+      <link>https://www.globaltimes.cn/page/202612/1376894.shtml</link>
+      <description>Published: 2026-12-25 16:08:00
+
+Photo: VCG
+China's National Computer Virus Emergency Response Center (CVERC) issued a warning report on Friday about a worm exploiting a remote code execution vulnerability in Microsoft's .NET Framework, warning that the malware is scanning internet-facing Windows servers and may be installing additional malicious software.
+The center said that the worm can gain control of exposed Windows servers and use those systems to download botnet malware, spyware or ransomware, potentially leading to the leakage of users' sensitive information and financial losses. It also urged organizations to screen servers for infection, patch the flaw and strengthen routine cyber maintenance.
+In a notice published on its WeChat account, the CVERC and the National Engineering Laboratory for Computer Virus Prevention and Control Technology said they captured the worm exploiting a remote code execution vulnerability in Microsoft's .NET Framework. The flaw, disclosed on December 8, is tracked as CVE-2026-142748 and nicknamed "NemesIIS."
+According to the report, the worm scans publicly exposed Windows servers vulnerable to the NemesIIS flaw to gain control of them, then downloads and installs malicious programs such as botnet malware, data-stealing Trojans or ransomware, potentially leading to the leakage of users' sensitive information and even financial losses.
+The center warned of a broad and prolonged risk, noting that cyberattack activity targeting the vulnerability has increased significantly since its disclosure. The emergence of a worm exploiting the flaw indicates that its impact on Windows platform users will continue to expand in both scope and duration.
+Infected servers could also become hidden channels for cybercriminals to deliver other malware, including remote access trojans, ransomware and cryptominers, potentially causing sensitive data leaks, disruption to critical business operations and multiple economic losses for users and their organizations, the report said.
+Global Times</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376894.shtml</guid>
+    </item>
+    <item>
+      <title>China urges US not to implement chip bill, vows to take resolute countermeasures if it does: FM</title>
+      <link>https://www.globaltimes.cn/page/202612/1376893.shtml</link>
+      <description>Published: 2026-12-25 15:49:00
+
+Chinese Foreign Ministry spokesperson Guo Jiakun
+China once again urges the US to stop politicizing and weaponizing economic, trade and technological issues, and not to push for the chip bill's enactment and implementation; otherwise, China will take resolute countermeasures, Guo Jiakun, a spokesperson for the Foreign Ministry, said on Friday.
+Guo made the remarks when asked about US President Donald Trump's remarks that he would sign the bill that aims to strengthen US export controls on advanced chips and chipmaking equipment and about the impact on the consensus reached between China and the US earlier this week regarding economic and trade matters, if Trump does sign the bill.
+"China has previously stated its position on the issue of US chip exports to China on multiple occasions. The legislation in question represents a serious departure from the important consensus reached by the two heads of state and the arrangements made for bilateral economic and trade consultations, and it severely damages the relationship between the two countries," Guo said.
+Once implemented, the bill will severely disrupt the international economic and trade order, deal a heavy blow to the stability of global semiconductor production and supply chains, and seriously hinder the positive and constructive development of international cooperation in artificial intelligence, Guo stressed. 
+"Such a move, which goes against the trend of the times, harms others as well as oneself and is deeply unpopular," the spokesperson said.
+Global Times</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376893.shtml</guid>
+    </item>
+    <item>
+      <title>China consolidates third place in global manufacturing rankings, narrows gap with US, Germany</title>
+      <link>https://www.globaltimes.cn/page/202612/1376890.shtml</link>
+      <description>Published: 2026-12-25 14:32:00
+
+Robots work at the welding assembly line of Geely Auto's Lynk electric vehicle plant in Yiwu city, East China's Zhejiang Province, on February 25, 2026.
+China consolidated its third-place position in a global manufacturing strength ranking in 2025, further narrowing the gap with the US and Germany after overtaking Japan in 2024, according to the 2026 China Manufacturing Power Development Index Report released in Beijing on Friday.
+The report, jointly released by the Chinese Academy of Engineering (CAE) and the National Manufacturing Power Construction Strategy Advisory Committee, showed that China was the only country among the top four to record an increase in its manufacturing strength index in 2025, highlighting the resilience of its manufacturing sector.
+China was the only one of the nine countries assessed to move up to a higher tier of manufacturing strength between 2012 and 2025, joining the US, Germany and Japan among the world's manufacturing powers and achieving the first-stage strategic goal of becoming a manufacturing powerhouse, according to the report.
+According to the report, China continued to rank as the world's largest manufacturing country, ranking first among the nine countries in terms of industrial scale. Seven industries, including information and communications equipment, marine engineering equipment and high-tech ships, advanced rail transit equipment, new-energy vehicles (NEVs), power equipment, home appliances and textiles, are at world-leading levels.
+These sectors include both traditional industries, such as home appliances and textiles, and emerging industries that have grown out of the transformation and upgrading of established industries, with NEVs being a particularly representative example, said Qin Hanjun, chairman of the China Academy of Machinery Science and Technology Group Co.
+The report assessed nine countries, namely China, the US, Germany, Japan, the UK, France, South Korea, India and Brazil, using an evaluation system comprising five primary indicators covering industrial scale, quality and efficiency, structural optimization, innovation and sustainable development, as well as 18 secondary indicators.
+Another report on China's industrial foundations, released on the same day, reviewed the country's achievements during the 14th Five-Year Plan period (2021-25) across five key areas, including basic parts and components, basic materials, basic manufacturing processes and equipment, basic industrial software, and industrial technology foundations.
+The CAE's manufacturing power strategy research team began developing the manufacturing strength evaluation system in 2013 and has published annual index reports since 2015.
+Global Times</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376890.shtml</guid>
+    </item>
+    <item>
+      <title>Santa on tiles? Chinese town rides U.S. mahjong craze</title>
+      <link>https://www.globaltimes.cn/page/202612/1376885.shtml</link>
+      <description>Published: 2026-12-25 10:54:00
+
+This undated photo shows mahjong tiles exported to the United States, from a manufacturer based in Zhangqiao Town in the city of Taixing, east China's Jiangsu Province. (Xinhua)
+Santa Claus on mahjong tiles? This is just one of the unusual designs coming from a manufacturer based in Zhangqiao Town in the city of Taixing, east China's Jiangsu Province.
+Christmas-themed tiles are among the unconventional requests from American customers, said Chang Zui, general manager of Taixing Yongxin Cultural and Sports Goods Co., Ltd.
+"American buyers are looking for smaller, customized acrylic mahjong tiles in bold colors, with bright red and seafoam green among the most common choices," Chang said.
+There are hundreds of possible designs, featuring everything from cats and dogs to plants and food. Customers commission themed sets for birthdays, house parties, Easter and Christmas, while some companies order customized sets as gifts for employees.
+Behind these orders is a mahjong craze sweeping the United States. The rhythmic clatter of tiles being shuffled can now be heard in parks in Los Angeles, in restaurants in Washington, D.C. and even aboard cruise ships.
+The four-player pastime of wit and strategy has been played across China since the 19th century. Now, it is being increasingly embraced by Americans beyond the Asian community. The review platform Yelp reported in April 2026 that U.S. searches for "mahjong clubs" soared 4,467 percent year on year from September 2024 through August 2025.
+Tim Ma, owner of the restaurant Lucky Danger in Washington, D.C.'s Chinatown, has seized on the trend and provides mahjong lessons to newbies, most of whom belong to the younger generation.
+"We get four to five emails a day, asking to get into a class," said Ma.
+The mahjong craze has spawned a growing market for mahjong products. Oh My Mahjong, a U.S.-based brand, has grown from a garage-based business to one whose products are sold in more than 2,200 stores nationwide, according to its website.
+Playful reinterpretations of traditional tile designs, including dog paws in place of dots and candles instead of bamboo sticks, bring a fresh twist for consumers.
+Mahjong first reached the United States in the 1920s. It still has its Chinese roots, but over the years it has changed to reflect local traditions.
+That evolution is reshaping a decades-old manufacturing industry in Taixing, a city known for its mahjong-making tradition.
+Taixing began exporting mahjong sets in 1984, initially selling them to markets including Southeast Asia. As demand from the United States began to surge in 2024, local manufacturers started installing new equipment and expanding their American-style mahjong production lines.
+Today, all 12 mahjong manufacturers in Zhangqiao Town are capable of producing American-style sets. The town is also home to some 50 family-run workshops engaged in mahjong processing and sales.
+According to local officials, each of the town's seven larger manufacturers produces an average of 15,000 to 20,000 sets a month, with acrylic sets for export accounting for about half of their output. At the five smaller manufacturers, the proportion is around 20 percent.
+Chang sees the growing demand for customized designs as something that goes beyond fun and aesthetics.
+"The emphasis on customization shows how much they value personal expression," he said.
+Standard sets can be ready for shipment within a week, while those with elaborate designs may take more than a month to produce. Cross-border e-commerce platforms are helping connect local manufacturers with overseas buyers.
+American-style mahjong sets leave Taixing factories at an average price of 200 to 350 yuan (about 30 to 52 U.S. dollars) each, while American enthusiasts are willing to pay several hundred dollars for one, sometimes spending extra on matching mats and storage cases.
+While factories are adapting mahjong to American tastes, another kind of mahjong made in Taixing is finding its way into overseas art collections.
+Liu Jun, an inheritor of traditional mahjong carving techniques, can carve a human figure just 1.5 centimeters tall onto a 3-centimeter tile without using a magnifying glass.
+Passed down through five generations over more than 150 years, Taixing's mahjong carving techniques were inscribed on Jiangsu's provincial intangible cultural heritage list in 2011.
+Liu's hand-carved mahjong set featuring characters from "Romance of the Three Kingdoms," a classic Chinese novel, is in the collection of the Metropolitan Museum of Art in New York.
+Having specialized in mahjong carving for more than three decades, Liu admitted that the colorful tiles loved by American enthusiasts seemed a bit too flashy to him.
+"I know some of them treat mahjong sets as collectibles," he said. "Just like our love for ceramics, everyone cherishes what speaks to them."
+Chinese cultural products are increasingly finding audiences around the world. Micro-dramas, or duanju, saw global app downloads top 850 million in the first quarter of 2026, up roughly 140 percent year on year. And recently, "Phantom Blade Zero," made by Beijing-based S-Game, won Best Action Game at The Game Awards 2026, two years after "Black Myth: Wukong" took the world by storm.
+Unlike many sports, mahjong places few physical demands on its players and is not restricted by age or weather. Four players pull up chairs, agree on the rules and let the clattering begin, Liu said.
+"We all live our own lives, but we also long to be part of a group and enjoy each other's company," Liu said. "Mahjong offers a bridge."</description>
+      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376885.shtml</guid>
+    </item>
     <item>
       <title>Letter from Lhasa: The day they called her Mom</title>
       <link>https://www.globaltimes.cn/page/202612/1376882.shtml</link>
@@ -46,31 +146,6 @@ A child takes part in fun sports activities at the SOS Children's Village in Lha
       <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376882.shtml</guid>
     </item>
     <item>
-      <title>China plans eight 2027 spaceflight missions, including crewed spacecraft, rocket and lunar lander tests</title>
-      <link>https://www.globaltimes.cn/page/202612/1376873.shtml</link>
-      <description>Published: 2026-12-25 08:13:00
-
-This photo taken and beamed back to Earth autonomously by a mini rover released from the lander-ascender combination of Chang'e-6 probe shows a view of the combination itself on the lunar surface, June 3, 2024. (CNSA/Handout via Xinhua)
-China plans to carry out eight spaceflight missions in 2027, including two crewed space station missions, the Tianzhou-11 cargo spacecraft mission, the Chang'e-7 lunar exploration mission and four test flight missions, according to the China Manned Space Agency (CMSA) on Thursday.
-The four test flight missions comprise a test flight of the Mengzhou-1, China's new-generation crewed spacecraft; a test flight of the Qingzhou-1, a type of light cargo spacecraft; a technology verification flight test of the Long March-10, the country's new-generation launch vehicle for manned lunar landing; and a test flight of the Lanyue-1 lunar lander.
-The CMSA has invited the public to submit designs for mission logos.
-LUNAR EXPLORATION EFFORTS
-Three of the planned missions -- the Chang'e-7, the Long March-10 and the Lanyue-1 -- are related to China's lunar exploration efforts.
-The Chang'e-7 mission, to be launched via the Long March-5 carrier rocket, will seek breakthroughs in high-precision lunar surface surveys, pinpoint landing, hopping detection in shadowed lunar pits, and the development of an intelligent robot adaptable to the extreme lunar polar environment.
-It will adopt a comprehensive detection approach, which involves orbiting, landing, roving and hopping, to conduct in-situ and mobile exploration of the lunar south pole region.
-The Long March-10 carrier rocket technical verification test flight will assess the rocket's functions and performance, obtain comprehensive flight test data, carry out a first-stage return and recovery test, and send a payload combination into orbit.
-The Lanyue-1, which means "embracing the moon," will be launched by a Long March-10 carrier rocket. The test flight will examine lunar surface landing and takeoff capabilities and verify the full-system working state of the carrier rocket and lunar lander.
-The lunar lander consists of both a landing module and a propulsion module. It is designed to transport two astronauts between lunar orbit and the lunar surface, while also carrying a lunar rover and scientific payloads.
-After landing, the spacecraft will serve as a hub for life support, energy supply and data transmission, offering assistance and serving as a base for the astronauts to stay and conduct activities on the lunar surface.
-SPACE STATION MISSIONS
-The Shenzhou-25 and Shenzhou-26 crewed missions will each carry three astronauts to China's Tiangong space station. The crews will conduct extravehicular activities and transfer cargo through the station's airlock, continue space science experiments and technical tests, and carry out astronaut support and science popularization activities.
-The Mengzhou-1 flight test, an unmanned mission using the Long March-10A carrier rocket, will be the maiden flight of the Mengzhou crewed spacecraft. The Mengzhou-1 will dock with the space station, carrying upward environmental evaluation equipment and supplies, technical verification products, stay supplies, and application test modules and research devices.
-The Mengzhou is a new-generation crewed spacecraft upgraded from the Shenzhou spacecraft, featuring a modular design with a return capsule and a service module, and will also be used for future crewed lunar missions.
-The Tianzhou-11 and Qingzhou-1 cargo spacecraft missions will both strengthen the space station's cargo logistics. The Tianzhou-11, part of China's established heavy-lift cargo line, will deliver supplies for astronaut stays, maintenance spare parts, propellant and application payloads, and will dispose of in-orbit waste after it undocks from the space station.
-The Qingzhou-1, China's new-generation low-cost cargo spacecraft, will dock with the space station, transport supplies, and after a short stay carry station waste for controlled deorbit and destruction during the test flight. The mission will comprehensively test the functions and performance of the Qingzhou cargo transportation system.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376873.shtml</guid>
-    </item>
-    <item>
       <title>Lenient ruling for Chinese embassy intruder evokes pre-WWII Japan: Global Times editorial</title>
       <link>https://www.globaltimes.cn/page/202612/1376871.shtml</link>
       <description>Published: 2026-12-25 00:41:00
@@ -87,46 +162,6 @@ All of this is unfolding against a broader backdrop: Japan's revised three strat
 The substantive constraints of Article 9 of Japan's pacifist Constitution are being hollowed out step by step. Japan's dangerous drift back toward its prewar path, or even actively provoking conflict, may no longer be just an early warning sign. 
 Should Japanese society acquiesce to the notion that "political motives can offset the cost of breaking the law," it would be paying for right-wing fanaticism with its own future. China has repeatedly urged Japan to conduct a thorough investigation, reflect on its mistakes and address the root causes, for it recognizes that behind this case lies not only one individual's extremist conduct, but also systemic hazards stemming from poor internal governance within the JSDF and prevailing social ideological trends. An increasingly dangerous Japan has bared its fangs once again with the fall of the gavel at the Tokyo District Court.</description>
       <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376871.shtml</guid>
-    </item>
-    <item>
-      <title>'Decoding the Book of Xi Jinping: The Governance of China' 32nd installment: Toward innovation-driven, high-quality and sound development</title>
-      <link>https://www.globaltimes.cn/page/202612/1376870.shtml</link>
-      <description>Published: 2026-12-25 00:09:00
-
-BUSINESS / ECONOMY
-'Decoding the Book of Xi Jinping: The Governance of China' 32nd installment: Toward innovation-driven, high-quality and sound development
-                            By Global Times Published: Dec 25, 2026 12:09 AM Updated: Dec 25, 2026 01:18 AM 
-                    
-                    
-                         
-Photo: Global Times
-In the 32nd installment of the special series "Decoding the Book of 
-Xi Jinping: The Governance of China
-," the Global Times, along with the People's Daily Overseas Edition, will explore the theme - "Toward innovation-driven, high-quality and sound development" - by inviting Chinese and foreign scholars, translators of the work, practitioners with firsthand experience, and overseas readers to share their insights into China's economic development, technological innovation, high-standard opening-up and green transition.
-Here are the stories:
-1. Practitioners' Insights: A young AI entrepreneur in Xiong'an turns factories and cities into navigable 3D digital spaces through innovation2. Readers' Reflections: When European technology meets Chinese intelligent manufacturing: an open China brings new opportunities to global enterprises3. Translators' Voices: How green development in a plateau city opens up new economic opportunities: a Nepali translator's perspective4. Scholars' Perspectives: CEWC lays out targeted policies for 2027, injecting certainty into the world economy
-Photo: Global Times</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376870.shtml</guid>
-    </item>
-    <item>
-      <title>China's Pinglu Canal cargo throughput surpasses 5m tons in 100 days as megaproject boosts regional connectivity</title>
-      <link>https://www.globaltimes.cn/page/202612/1376861.shtml</link>
-      <description>Published: 2026-12-24 22:43:00
-
-A vessel sails along the Pinglu Canal near the Madao hub. Photo: Courtesy of Pinglu Canal Group
-The Pinglu Canal, a flagship project of China's New International Land-Sea Trade Corridor, celebrated its 100th day of navigation on Thursday, with cumulative cargo throughput surpassing 5 million tons and with more than 2,200 vessel transits, the Global Times learned on Thursday.
-The milestone was achieved at 9:05 pm on Wednesday, when the cumulative cargo throughput reached 5.003 million tons, the Pinglu Canal Group, the canal's operator, told the Global Times in a statement on Thursday.
-The momentum of strong throughput growth has been striking since the opening on September 16, boosted by strong demand for transportation. Reaching the mark of the first 1 million tons took 32 days, while the second took 19 days and the fourth took just 10 days.
-He Junhui, director of the engineering management department of the Pinglu Canal Group, told the Global Times that the canal's cargo throughput is expected to reach 40 million metric tons in 2027.
-The canal, stretching 134.2 kilometers from Hengzhou in South China's Guangxi Zhuang Autonomous Region to the Beibu Gulf, is China's first national-level river-to-sea waterway. It slashes the traditional export route via Guangzhou by more than 560 kilometers, cutting comprehensive logistics costs by 18 to 30 percent and saving more than 5 billion yuan ($746 million) per year.
-The project has set four world records among comparable canals. It has the greatest navigation capacity, the fastest vessel passage through a ship dock, the greatest lift for a water-saving ship lock, and the largest water-saving ship lock on an inland waterway.
-At a press briefing on Thursday, Chinese Foreign Ministry spokesperson Guo Jiakun linked the canal's 100th day of navigation to China's wider regional connectivity push. "Connectivity is an important area of cooperation between China and ASEAN countries," Guo said.
-Guo noted that, not long ago, the China-Laos railway celebrated the fifth anniversary of its opening to traffic, the East Coast Rail Link in Malaysia was launched to operation, China-Vietnam Friendship Pass Freight Channel Smart Port is on pilot operation, and the building of the China-Thailand high-speed railway is advancing steadily.
-"A number of signature projects have been implemented, effectively enhancing regional connectivity and economic integration, unleashing local growth potential and delivering tangible benefits to the people in the region," said Guo.
-During the first 100 days of navigation, the types of cargo handled by the Pinglu Canal have diversified well beyond the initial bulk commodities of coal, grain, and bauxite to include auto parts, containers, and notably, white sugar from the ongoing crushing season, CCTV News reported.
-At Qinzhou Port, a "water-to-water transfer" model has reduced transshipment costs by 35.2 percent and cargo damage rates by more than 60 percent.
-The canal is unlocking a new front in the consumption of services. Its four passenger routes have received more than 100,000 tourists in 100 days, with visitors from South China's Guangdong, Central China's Hunan, and Southwest China's Sichuan joining locals to enjoy river cruises.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376861.shtml</guid>
     </item>
     <item>
       <title>AUKUS submarine push risks undercutting Seoul's strategic autonomy</title>
@@ -148,34 +183,6 @@ The risks go beyond South Korea alone. Bringing more countries into AUKUS submar
 Ultimately, the merit of defense cooperation should be judged by whether it bolsters its capacity to make independent security choices. 
 Seoul's priority should be building capabilities it can control and deploy in line with its own national interests - rather than becoming another node in a security architecture designed by others.</description>
       <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376857.shtml</guid>
-    </item>
-    <item>
-      <title>Bangladesh moves forward with J-10CE fighter jet procurement deal; Chinese experts weigh in on decision and export prospects</title>
-      <link>https://www.globaltimes.cn/page/202612/1376850.shtml</link>
-      <description>Published: 2026-12-24 22:18:00
-
-A J-10 CE fighter jet is on display at the 16th China International Aviation and Aerospace Exhibition in Zhuhai, South China's Guangdong Province. Photo: Liang Rui/Global Times 
-The Bangladesh Air Force and China National Aero-Technology Import and Export Corporation (CATIC) have signed an agreement to procure J-10CE multirole combat aircraft through a government-to-government arrangement, the Inter Services Public Relations Directorate of Bangladesh announced on Thursday. 
-Chinese military experts said the fighter's cost effectiveness, combat capabilities and compatibility with Bangladesh's existing military systems were among the key factors behind the country's choice, while the deal also reflects growing international interest in the Chinese combat aircraft after it achieved real combat results in 2025's clash between Pakistan and India.
-The announcement said the agreement marks an important milestone in the Bangladesh Air Force's procurement of J-10CE multirole combat aircraft and that the introduction of the advanced fighter jets will enhance the air force's air defense, aerial combat and multirole operational capabilities.
-The agreement is expected to play an important role in implementing the Bangladesh Air Force's long-term modernization plans and enhancing its ability to safeguard the country's airspace sovereignty, according to the announcement.
-It is also expected to further strengthen the existing friendly relations and bilateral defense cooperation between Bangladesh and China. The signing reflects the Bangladeshi government's firm commitment to modernization, the introduction of advanced technologies and the enhancement of the Bangladesh Air Force's future air defense capabilities, it said.
-Media had previously reported on Bangladesh's plans to procure Chinese-made J-10CE fighter jets. Bangladeshi media Daily Sabah reported on August 25 that draft agreements covering the J-10CE and attack helicopters had been prepared and submitted to relevant authorities for approval. Bangladeshi news platform The Business Standard, citing a report by Bangladesh's Armed Forces Division on the same day, said Bangladesh planned to purchase 20 J-10CEs at an estimated cost of $2.30 billion.
-The J-10CE is equipped with advanced avionics and radar systems and has strong beyond-visual-range strike capabilities, making it highly competitive in the international market, Fu Qianshao, a Chinese military affairs expert, told the Global Times in a previous interview.
-When exported, the fighter is typically offered alongside advanced weapons such as the PL-15E, providing a complete system-of-systems solution that allows operators to fully exploit its long-range strike advantages. Many countries are therefore considering the J-10CE as a viable option for modernizing their fighter fleets, Fu said.
-The J-10CE has attracted Bangladesh's interest for several reasons, including its cost effectiveness and combat performance, Song Zhongping, another Chinese military affairs expert, told the Global Times on Thursday.
-The fighter offers relatively high cost-effectiveness and is less expensive than comparable Western aircraft, Song said.
-The J-10CE also drew international attention following its reported performance in the India-Pakistan aerial clashes in May 2025. The combat experience has further boosted international interest in the fighter, with an increasing number of countries considering it as an option for modernizing their air forces, Song said.
-Another important consideration is its compatibility with Bangladesh's existing military systems. Chinese military aircraft and equipment form an integrated system, allowing operators to establish their own operational capabilities with a relatively limited range of supporting equipment.
-Bangladesh has operated the Chinese military equipment for years and developed logistics, training and command systems suited to Chinese-standard platforms. The J-10CE can therefore be integrated relatively smoothly into its existing air defense, early-warning and command networks, Song said.
-In August, J-10CE acquired by the Uzbekistan Air Force were delivered, making Uzbekistan the second country after Pakistan to introduce the aircraft.
-China and Uzbekistan and their militaries maintain friendly relations, and their normal military trade cooperation complies with international law and established international practice and is not directed at any third party, Jiang Bin, spokesperson for China's Ministry of National Defense, said in September.
-Beyond these confirmed transactions, reports have also emerged of other countries either advancing potential J-10CE procurement plans or expressing interest in the fighter.
-French online defense news and analysis outlet Meta Defense reported that Algeria was in discussions over the possible purchase of 40 Chengdu J-10 fighters and four to five Shaanxi KJ-500 airborne early-warning and control aircraft. The report has not been officially confirmed by either Algeria or China.
-Indonesia has also shown interest in China's J-10 fighter jets. In October 2025, the Indonesian defense minister said that the country was set to acquire J-10 fighter jets from China, though he had declined to provide details regarding the purchase timeline or the expected delivery of the aircraft, according to Indonesian news agency Antara. 
-Chinese fighter jets have increasingly appeared at international military exercises and air shows, drawing attention from countries across the world. This reflects growing international recognition of China's integrated air combat capabilities, Song said.
-Moreover, Chinese military aircraft exports do not come with political conditions attached, allowing purchasing countries to make their procurement decisions and use the equipment without additional political considerations, Song noted.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376850.shtml</guid>
     </item>
     <item>
       <title>GT Voice: Can India win back Chinese investors' trust by easing FDI disclosure rules?</title>
@@ -222,25 +229,6 @@ While Western AI companies are racing to develop increasingly powerful models, s
 Meanwhile, Tian also emphasized the need for global cooperation on AI security. "AI safety is like a seawall protecting an island — the water will always find its way in through the lowest section," Tian said, stressing that global AI safety depends on the country with the weakest safeguards. 
 Tian proposed that members of the World Artificial Intelligence Cooperation Organization adopt a common set of safety tests, with assessments conducted by mutually recognized laboratories. Countries that take the lead in producing verifiable safety data will have a stronger voice in shaping international AI governance rules, he added.</description>
       <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376831.shtml</guid>
-    </item>
-    <item>
-      <title>Chinese medical team, Zanzibar university sign letter of intent on medical cooperation</title>
-      <link>https://www.globaltimes.cn/page/202612/1376809.shtml</link>
-      <description>Published: 2026-12-24 08:54:00
-
-Said Ali Hamad Vuai, vice chancellor of the State University of Zanzibar, speaks during a signing ceremony for medical cooperation, in Zanzibar, Tanzania, Dec. 22, 2026. (The 36th Chinese Medical Team to Zanzibar/Handout via Xinhua)
-The 36th Chinese medical team to Tanzania's Zanzibar and the State University of Zanzibar signed a letter of intent on medical cooperation on Tuesday, pledging to establish regular exchanges and cooperation in clinical training, academic lectures, and the promotion of traditional Chinese medicine (TCM) culture, and to provide the locals with free medical services.
-The event was attended by Chinese Consul General in Zanzibar Li Qianghua, the university's Vice Chancellor Said Ali Hamad Vuai, members of the Chinese medical team, and university faculty and students.
-In his remarks, Li reviewed the history of medical and health cooperation between China and Tanzania's Zanzibar, expressing hope that the event would deepen cooperation in medical personnel training and cultural exchanges, and further strengthen the foundation of friendship between the Chinese and Tanzanian peoples.
-Vuai thanked China for its longstanding medical assistance, saying that medicine is a common language that transcends national borders.
-He expressed hope that the two sides would strengthen exchanges and cooperation to help train local medical professionals and better meet the healthcare needs of the people of Zanzibar.
-Wang Wei, head of the Chinese medical team, said that in addition to providing clinical services and conducting free grassroots medical outreach activities, the team has been actively promoting cultural exchanges.
-He expressed hope that medicine would serve as a bridge to enhance mutual understanding between the two peoples.
-During the event, members of the Chinese medical team introduced traditional Chinese dietary practices for maintaining health through examples of everyday foods, drawing on the TCM concept that food and medicine share the same origin.
-They also explained the history and applications of acupuncture. Local faculty members and students experienced acupuncture firsthand and exchanged views with the medical team on TCM principles and daily health practices.
-According to the medical team, since August 1964, China has dispatched 36 batches of medical teams to Zanzibar, involving a total of 895 people.
-The teams have recorded 8.65 million patient visits, performed 270,000 surgeries, and established eight specialized medical centers in local hospitals, including those for minimally invasive surgery, ophthalmology, and gastrointestinal endoscopy.</description>
-      <guid isPermaLink="false">https://www.globaltimes.cn/page/202612/1376809.shtml</guid>
     </item>
   </channel>
 </rss>
