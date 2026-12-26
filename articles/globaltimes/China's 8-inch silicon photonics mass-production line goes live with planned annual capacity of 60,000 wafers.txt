@@ -1,0 +1,25 @@
+TITLE:
+China's 8-inch silicon photonics mass-production line goes live with planned annual capacity of 60,000 wafers
+
+PUBLISHED:
+2026-12-26 17:26:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376929.shtml
+
+ARTICLE TEXT:
+China's 8-inch silicon photonics mass-production line Photo: China Media Group
+China's 8-inch silicon photonics mass-production line went into operation in Suzhou, East China's Jiangsu Province, on Saturday, with Phase I planned for an annual capacity of 60,000 wafers, providing critical support for self-reliance and controllability in the photonics industry, China Media Group reported on Saturday.
+The mass-production line, developed by Suzhou Xingyue Photonics Technology, adopts an 8-inch 90nm process and features key processes including low-loss silicon nitride waveguides, germanium/germanium-silicon epitaxial growth, and multi-material heterogeneous integration, building a independently controlled process platform covering the core front-end flows of silicon photonics chip manufacturing.
+It fills the domestic gap in high-end silicon photonics integrated manufacturing at mass-production scale, and is expected to break through the bandwidth bottleneck of traditional electrical interconnects, supporting larger-scale and lower-power computing power scheduling, according to the report.
+With the rapid development of artificial intelligence and computing infrastructure, traditional interconnect technologies are facing bandwidth and power consumption bottlenecks. Silicon photonics integration, with its advantages of high integration, high bandwidth, and low power consumption, is becoming an important direction for next-generation high-speed optical interconnects and optoelectronic integration technologies.
+China's silicon photonics industry already has a solid industrial base and scale advantages in upstream design and downstream applications, but specialized process development, tape-out verification, and large-scale foundry capabilities remain limited. Building a self-controllable, professionally open advanced silicon photonics manufacturing and mass-production platform has become an urgent priority.
+In May 2025, Xingyue Photonics was jointly founded by Everbright Photonics, Hengtong Group, Dowell Optics, and other enterprises, with a total investment of 5 billion yuan and Phase I investment of 1.2 billion yuan. 
+The firm brings together domestic and international talent and industrial resources to build China's first 8-inch 90nm specialized silicon photonics integrated manufacturing line, dedicated to closing the gap in domestic specialized mass-production manufacturing of silicon photonics and providing solid manufacturing support for photonics industry innovation, the report said.
+Global Times
