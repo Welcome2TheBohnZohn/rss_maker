@@ -1,0 +1,33 @@
+TITLE:
+Smoothness in robot's threading a needle tells pace of tech progress
+
+PUBLISHED:
+2026-12-27 18:37:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376974.shtml
+
+ARTICLE TEXT:
+A robot serves co ee to a customer at a café in Beijing on December 23, 2026. Photo: VCG
+At this year's Zhongguancun Forum in Beijing, I watched a robot perform a seemingly ordinary yet remarkably delicate task: threading a needle. One robotic hand held the needle steady while the other carefully guided a thread through its eye. Elsewhere at the venue, robotic fingers moved deftly across piano keys. 
+From motors and precision transmission systems to advanced sensors, new materials and artificial intelligence (AI) algorithms, threading a needle requires an intricate combination of technologies. The same capabilities could be applied to assembling delicate electronic components, handling flexible fabrics in garment factories and manipulating precision instruments in laboratories.
+Linker Hand, the Chinese company behind the needle-threading show, said that it has achieved a monthly production capacity of 1,000 robotic hands. This made me consider how a seemingly small technological breakthrough could move from a lab or exhibition floor to production lines and, eventually, generate tangible values.
+This question stayed with me throughout my reporting in 2026. At other international forums in China, I also watched robots making cakes and preparing coffee. 
+China's robotics enterprises above the designated size generated 165.5 billion yuan in revenue in the first half of 2026, up 24.5 percent year-on-year, according to figures released by the Ministry of Industry and Information Technology (MIIT).
+I am more interested in where these robots are actually being deployed than in how many products are being made. MIIT data show that China produced more than 40,000 humanoid robots in the first half of 2026, while embodied AI products were being tested and deployed across more than 300 scenarios, including warehousing, logistics, catering, retail and household services.
+While covering the World Robot Conference held in Beijing in August, I also noticed that developments among upstream component suppliers deserved attention alongside the robots attracting public interest.
+A representative of Chinese robotics component maker EYOU Robot told the Global Times that the company delivered about 95,000 integrated robot joint modules in 2025 and this year's sales are expected to reach 1.1 million sets.
+Manufacturers of motors, bearings, sensors and precision components are also finding new customers as embodied intelligence develops. Robotics developers can work closely with specialized suppliers to improve robot performance, while component manufacturers can test and refine their technologies through real-world applications. 
+China's industrial robot output increased 29.1 percent year-on-year in the first three quarters of 2026, while output of robot reducers, another key component, expanded 44.4 percent, according to the National Bureau of Statistics.
+From automotive production to precision machining, Chinese manufacturers are adopting new technologies to improve product quality and production efficiency. 
+The industry's expanding international reach is evident in China's trade figures. In the first half of 2026, the country's industrial robot exports reached 6.29 billion yuan, up 18.6 percent year-on-year, with products being shipped to 141 countries and regions.
+Of course, robot demonstrations and rising output do not mean that all products have reached commercial viability. Reliability, safety, maintenance costs and the ability to perform consistently in complex environments remain major challenges.
+China's expanding manufacturing capacity, extensive network of component suppliers and rich application scenarios could provide more options for robotics upgrading. But the development of the global robotics industry cannot depend on any single market.
+Different economies and businesses have complementary strengths in semiconductors, software, advanced materials, sensors and precision manufacturing. Greater technological exchange and industrial cooperation can accelerate innovation and allow more economies to benefit from advances in automation and intelligent manufacturing. 
+When I watched the robot threading the needle in March, what impressed me most was its precision. Looking back on the industry's development throughout 2026, I am more struck by how far these technologies have progressed beyond exhibition-floor demonstrations, finding practical applications on production lines and creating greater values for the society.

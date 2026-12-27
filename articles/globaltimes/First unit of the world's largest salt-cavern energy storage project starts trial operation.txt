@@ -1,0 +1,25 @@
+TITLE:
+First unit of the world's largest salt-cavern energy storage project starts trial operation
+
+PUBLISHED:
+2026-12-27 16:29:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376970.shtml
+
+ARTICLE TEXT:
+View of the salt-cavern compressed air energy storage power plant project in Feicheng, East China's Shandong Province Photo: public WeChat account of PowerChina
+The first unit of the 2×300-megawatt salt-cavern compressed air energy storage (CAES) power plant project in Feicheng, East China's Shandong Province, successfully completed a full-system startup on its trial operation, Power Construction Corporation of China (PowerChina) announced on Sunday.
+This achievement marks a critical breakthrough for PowerChina in the technical pathway of high-parameter salt-cavern CAES, providing a replicable and scalable engineering model for the large-scale, commercial development of such energy storage technology in China, the company said in a statement on its public WeChat account.
+With an installed capacity of 600 megawatts, this project is designed for an 8-hour energy storage duration and a 6-hour full-power generation duration, providing a storage capacity of 3,600 MWh per cycle. Currently, it stands as the world's largest salt-cavern CAES project, featuring the highest operating pressure and the highest thermal storage temperature among systems utilizing an all-water medium.
+During this integrated system startup, conducted under actual gas compression, energy storage, and energy discharge conditions - and utilizing the project's underground salt-cavern gas storage facility - the unit successfully completed a full-load, full-duration run.
+This included 8 consecutive hours of operation covering gas compression, energy storage, heat exchange, and sequential thermal energy storage, followed by 2 consecutive hours of energy discharge and heat exchange. These tests comprehensively validated the overall performance of the unit's compression, expansion, thermal energy storage, heat exchange, gas storage, water treatment, cooling, electrical, and thermal control systems.
+During the start-up process, performance across all key parameters was better than the design specifications. The project successfully integrated several critical technologies and pieces of equipment for the first time, such as high-power voltage-source inverters, phase-shifting transformers, high-power electric motors, custom-engineered high-specification compressor and expander units, and a multi-vessel, cyclic, sequential thermal energy storage system. This further validated the reliability of the engineering design.
+Currently, the first generating unit is ready for grid connection. The next steps will involve preparations for full-power, full-capacity grid integration, according to PowerChina.
+Once completed, the project will generate approximately 1.188 billion kilowatt-hours of electricity annually - enough to meet the yearly power needs of about 600,000 households - while reducing carbon dioxide emissions by 600,000 tons and saving approximately 310,000 tons of standard coal each year. The project will further enhance the power grid's capabilities in frequency regulation, and long-duration energy storage, supporting the transformation of Shandong's energy structure and fostering green, low-carbon economic and social development.
