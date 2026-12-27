@@ -1,0 +1,23 @@
+TITLE:
+China's daily token usage surpasses 1.2 quadrillion, more than doubling within six months: NDA official
+
+PUBLISHED:
+2026-12-27 10:11:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1376957.shtml
+
+ARTICLE TEXT:
+Concept picture of Token Photo: VCG
+China's average daily artificial intelligence (AI) token usage exceeded 1.2 quadrillion at the end of November, more than doubling the 500 trillion recorded in June, the Xinhua News Agency reported on Sunday, citing the National Data Administration (NDA), underscoring the rapid expansion of AI applications across the country.
+The figure represents a more than 12,000-fold increase from the 100 billion recorded at the beginning of 2024. China's daily token usage reached 100 trillion by the end of 2025 and surpassed 140 trillion by late March this year, according to previously released official data.
+Tokens are the smallest units of information processed by large AI models. The growing adoption of AI agents and increasingly sophisticated applications such as video generation have driven up token consumption. Generating a one-minute video using ByteDance's Seedance 2.0 model, for instance, can consume more than 1 million tokens, Xinhua reported.
+Speaking at a recent national conference on data work in Beijing, Liu Liehong, head of the NDA, said that new business models for token services are developing rapidly in China, with an industrial ecosystem encompassing token production, distribution and consumption gradually taking shape, Xinhua reported on Saturday.
+In 2027, the NDA will increase the supply of high-quality data, foster high-value applications and accelerate the development of standards for token metering, billing and quality assessment. Under the guidance of the National Development and Reform Commission, the administration will also formulate policies to boost token production and supply, expand consumption of token services and foster a vibrant market for token distribution services while ensuring security and regulatory compliance, according to Xinhua.
+Global Times
