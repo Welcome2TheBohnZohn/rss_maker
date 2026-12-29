@@ -1,0 +1,29 @@
+TITLE:
+The future of AI: a technology for all, not a privilege for a select few
+
+PUBLISHED:
+2026-12-29 23:14:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1377152.shtml
+
+ARTICLE TEXT:
+AI Photo: VCG
+Every record has two sides. So does the AI revolution.
+As 2026 draws to a close, the A-side of the story is hard to miss. AI models are becoming more capable, and tools once confined to research labs are finding their way into workplaces and everyday life. China has been an important part of this momentum. Its open-source models have gained a global following, with downloads surpassing 10 billion worldwide by mid-2026.
+But turn the record over, and a different picture emerges. While AI is often described as a technology that should benefit all humanity, access to its most important building blocks is increasingly restricted. US export controls have sought to keep China from obtaining advanced chips, while Anthropic has announced plans to limit certain research uses of its next model, citing both safety concerns and the risk of helping China catch up. 
+The B-side of the AI revolution raises an uncomfortable question: When access to AI technology is restricted in the name of "security," how much is really about protecting people, and how much is about staying ahead of the competition?
+The two sides are closely connected. The benefits promised by AI will remain out of reach for many if access to the technology and a say in its governance are concentrated in too few hands.
+Against this wider debate, on Monday, a draft of China's first comprehensive AI law was submitted to the top legislature for an initial review. The draft seeks to balance technological development with safety while calling for a global governance system that gives more countries a voice in shaping the rules.
+That vision of broader participation is also reflected in China's efforts to build international cooperation on AI. In July this year, 29 countries signed the founding agreement of the World Artificial Intelligence Cooperation Organization in Shanghai. China also pledged to offer developing countries 5,000 opportunities for AI training and seminars over the next five years. The aim is to help more countries develop the skills and resources to put AI to use themselves.
+On the other hand, China is involved in the technical side of global rule-making. In November, it announced that it had spearheaded the development of 78 international AI standards and was working with other countries on proposed guidelines for addressing risks in generative AI, including deepfakes and model "poisoning." These standards can give developers and users more concrete guidance on how to deal with such risks.
+The A-side of AI is about what the technology can do in people's lives. For instance, China's MAZU AI-powered weather warning system has been deployed in several countries. In July, Djibouti received an upgraded version, which provides more localized forecasts, including for its port operations. For a country exposed to extreme weather, timely and detailed forecasts can help local authorities prepare for changing conditions. 
+China's own experience is an example of how a country can strengthen its technological capabilities while staying open to international cooperation. Restrictions on access to key technologies have made innovation a pressing priority, while Chinese companies continue to develop open-source models and work with partners overseas.
+Many questions remain. China does not claim to have all the answers, and its draft AI law is still in the early review stage. But the question facing the world is clear: who will have the means to develop AI, who will help set the rules, and who will benefit from the technology?
+The A-side of the record shows us what AI can make possible. The B-side shows what could stand in the way. The next chapter of the AI revolution should involve a much wider circle of countries and communities - not just the handful that hold the keys.

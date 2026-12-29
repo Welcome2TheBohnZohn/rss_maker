@@ -1,0 +1,27 @@
+TITLE:
+Chinese police warn of AI-driven attacks targeting bank-enterprise payment links
+
+PUBLISHED:
+2026-12-30 00:09:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1377165.shtml
+
+ARTICLE TEXT:
+AI safety Illustration: VCG
+Amid reports of hackers using AI tools to attack bank-enterprise payment links, the Criminal Investigation Bureau of China's Ministry of Public Security on Tuesday urged businesses and public institutions to immediately investigate potential security risks. According to some media reports, settlement accounts linked to more than 50 third-party payment institutions had been targeted, with some companies losing millions of yuan. The latest attack was reported on Thursday.
+Hackers have used AI tools to scan companies' office automation (OA) and enterprise resource planning (ERP) systems for vulnerabilities, gain control of the systems and then forge payment instructions to steal corporate funds, the bureau said. 
+Such attacks often take place on weekends, holidays or at night. If victims fail to detect the attacks and report them promptly, it becomes harder to intercept or recover the stolen funds. Companies of any size may be at risk if they use bank-enterprise direct connection systems for automatic transfers, the bureau said.
+The bureau said inadequate technical safeguards and irregular financial management practices at some companies had created opportunities for criminals.
+Zhou Hongyi, chairman of Chinese cybersecurity firm 360 Security Technology, said at a media briefing on Tuesday that AI attack agents are now capable of largely automating the process, from planning an attack and finding ways into systems to scanning for vulnerabilities and writing code to exploit them. In some cases, the interval between a system being compromised and funds being transferred can be as short as a few hours or even minutes, he said, leaving victims with a much shorter window to respond. 
+The broader cyber threat landscape is also being reshaped by AI. In the World Economic Forum's Global Cybersecurity Outlook 2026, 94 percent of survey respondents identified AI as the most significant driver of change in cybersecurity in the year ahead, while 87 percent of respondents said AI-related vulnerabilities were the fastest-growing cyber risk in 2025. The findings point to a widening gap between the pace of AI adoption and organizations' ability to manage the security risks it creates. 
+Wang Peng, a researcher at the Beijing Academy of Social Sciences, told the Global Times that as more AI tools become available in trial versions and are integrated into business operations, the cybersecurity risks facing companies are also changing. Security measures and incident-response mechanisms must keep pace with these changes, he said.
+The bank-enterprise direct connection system links a company's internal management systems with its payment processes, Wang said. If access controls, transaction reviews or system isolation are inadequate, vulnerabilities in OA or ERP systems could expose payment operations to attack. Companies should regularly check for system vulnerabilities, restrict the use of privileged accounts and require manual verification of large, unusual or after-hours payments, he said.
+Artificial intelligence could heighten systemic risk in the financial sector, particularly due to "shared digital infrastructure, common service providers, and machine-speed attack-defense dynamics that outpace human response," according to a report published by the International Monetary Fund (IMF) in June.
+The report noted that the main concern for financial stability lies less in AI enabling new forms of cyberattacks than in its ability to magnify existing threats across widely used technologies, "amplifying how quickly and widely risks spread."

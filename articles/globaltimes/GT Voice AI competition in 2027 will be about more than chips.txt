@@ -1,0 +1,26 @@
+TITLE:
+GT Voice: AI competition in 2027 will be about more than chips
+
+PUBLISHED:
+2026-12-29 22:49:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1377145.shtml
+
+ARTICLE TEXT:
+US AI Illustration: Chen Xia/GT 
+As the US artificial intelligence (AI) boom heads into 2027, the sustainability of its rapid expansion is coming into question. Fueled by massive spending on data centers and other AI infrastructure, S&P 500 earnings are on pace to soar 37 percent, but profit growth is expected to moderate to 16.5 percent in 2027, Reuters reported on Monday. Concerns that profit growth will fall even further have pressured equity valuations. Could these concerns also slow the pace of AI investment in the US in the year ahead?
+A closer look at the company level offers a more concrete picture. The Financial Times reported that OpenAI's revenue growth had slowed since hitting $50 billion on an annualized basis in the summer. For an industry drawing such vast sums of investment, sustaining revenue growth will matter as much as the pace of technological progress.
+In recent months, the US has continued to tighten chip export controls, seemingly seeking to build a "small yard, high fence" around its advantages in AI technology and computing power. Some US lawmakers may believe that controlling the supply of advanced chips is tantamount to holding the key to AI competition. But that is not how the AI business works. The growth and prosperity of the entire AI industry cannot hinge solely on control over a handful of components, however advanced they may be. 
+History offers a useful reminder: technological revolutions are driven not just by advances in the technology itself, but by the breadth of its applications. The steam engine transformed the world not simply through the production of ever more advanced engines, but through the widespread application of steam power in railways, factories and oceangoing shipping. The internet, likewise, reshaped modern society through more than advances in computer and mobile device hardware. Its transformative impact came from the applications it made possible, such as e-commerce, which changed how people live and work. AI is no different.
+The future of the AI industry in the US cannot rest on chip performance alone, let alone on advantages maintained through export controls. With 2027 kicking off, sustaining profit growth will be among the industry's many challenges. Yet the current "small yard, high fence" approach risks making them harder to overcome. By disrupting global supply chains and fragmenting markets, it could undermine the broader industrial ecosystem needed to accelerate AI development, expand its applications and generate economic value.
+In 2027, international cooperation will be vital to the commercial development of AI, and China is already helping drive it forward. In Africa, developers are turning to Chinese open-source AI models to build affordable tools for local needs. In Kenya, a developer reportedly built a tool using a Chinese AI model to turn paper-based legal records into searchable databases. Development and maintenance costs were about $25,000, compared with an estimated cost of more than $1 million using US AI service.
+If US lawmakers see AI primarily as a contest for technological advantage, they risk overlooking other factors that will matter in AI competition in 2027: cost control, commercial viability and practical applications. The "small yard, high fence" approach could undermine the openness and international cooperation needed for the AI industry to grow.
+Ultimately, AI competition is about more than chips. It is also about which countries can turn advances in AI into practical benefits for people around the world, in both developed and developing economies, and create greater value for the global economy.
+Seen in this light, the US "small yard, high fence" approach is counterproductive. If the US continues to view AI development as a zero-sum contest, it risks holding back its own industry as well. AI will advance further when economies work together, not when they build walls against one another.
