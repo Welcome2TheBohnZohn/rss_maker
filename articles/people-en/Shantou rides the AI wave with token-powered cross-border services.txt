@@ -1,0 +1,50 @@
+TITLE:
+Shantou rides the AI wave with token-powered cross-border services
+
+PUBLISHED:
+2026-12-29
+
+SOURCE:
+People Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://en.people.cn/n3/2026/1229/c90000-20534207.html
+
+ARTICLE TEXT:
+Shantou rides the AI wave with token-powered cross-border services
+Visitors learn about AI-powered toys at the 25th Shantou-Chenghai International Toys & Gifts Fair held in Shantou, south China's Guangdong province, Oct. 29, 2026. (Photo/Guangzhou Daily)
+With its distinctive purple hair, expressive eyes, and conversational capabilities, an AI-enabled plush toy manufactured in Shantou, south China's Guangdong province, has become a bestseller across the Middle East.
+Though physically shipped thousands of kilometers from its end users, the toy's cognitive "core" remains anchored in Shantou.
+"When a child asks the toy to tell a story or sing a song, an onboard audio module captures the voice command and transmits it to a cloud-hosted AI language model operated by the manufacturer in Shantou," said Yuan Fei, an executive of the toy manufacturer, Shantou Caomei Huilian Technology Co., Ltd. (Caomei Huilian).
+"The AI language model processes the request and returns a synthesized response to the device, enabling seamless, real-time interaction," Yuan said.
+"This process of converting data from overseas into structured data products and sending them back to overseas users' devices is known as 'inbound data processing.' The computing services provided in this process, which are billed based on token consumption, are referred to as 'token-based cross-border AI services,'" Yuan explained.
+A token is the smallest unit of information processed by a large AI model. According to data released by China's National Data Administration, China's average daily AI token usage exceeded 140 trillion in March this year, more than 1,000 times the level recorded at the beginning of 2024.
+To capitalize on this growth, Shantou has leveraged the Shantou Pilot Zone for Economic and Cultural Cooperation with Overseas Chinese as a platform to pilot inbound data processing, fueling the overseas expansion of token-based AI services.
+Photo shows a server room at a computing center in Shantou, south China's Guangdong province. (Photo/Shantou Daily)
+So far, 174 local companies have launched such services under the pilot program, with an average daily token usage exceeding 130 billion.
+After receiving an order for the AI-powered toys in the first half of this year, Caomei Huilian immediately began research and development.
+"These toys were designed for tourists. They need to speak Arabic and English, recommend local attractions, and introduce local culture and customs. More importantly, they must respect local traditions and communicate in a way that feels natural and appropriate," Yuan said.
+The company has now developed a model in which each toy has its own dedicated AI "brain," allowing it to tailor language models to the specific needs of different consumers.
+Like many small and medium-sized enterprises (SMEs), Caomei Huilian does not yet have the capacity to develop large AI models independently. So how did it manage to build a specialized model for its products?
+In 2025, open-source large AI models released by Chinese companies ranked first globally in terms of downloads.
+Thanks to the international versions of open-source models launched by several Chinese technology companies, Caomei Huilian could use these models as a technological foundation and simply customize them for specific applications, according to Yuan.
+The process involved selecting a base model, importing a knowledge base, preparing a dataset of sample responses, and then training and fine-tuning the model. The customized model was ready in less than a month.
+Photo shows an aerial view of the Shantou international submarine cable landing station in Shantou, south China's Guangdong province. (Photo/Ke Xiao)
+As access to AI technology becomes easier for businesses, specialization and division of labor across the industry are deepening.
+With an industry cluster for token-based cross-border AI services taking shape in the Shantou Pilot Zone for Economic and Cultural Cooperation with Overseas Chinese, AI application providers such as Caomei Huilian neither need to develop their own large models nor to purchase computing equipment. Instead, they can directly access the computing services provided by upstream companies' token factories and pay according to the number of tokens consumed.
+The token factory partnering with Caomei Huilian was established by Guangdong Tianyima Information Industry Co., Ltd. (Tianyima), a software and information technology service provider based in Shantou.
+In May this year, the company launched its overseas token-based AI services business and invested 1 billion yuan ($150 million) to build its first international token factory.
+Building a token factory mainly involves leasing data center space from telecommunications operators, installing specialized equipment such as compute cards, and deploying open-source AI models on them to provide inference services to downstream businesses.
+Keeping these token factories running requires a stable electricity supply.
+As an important offshore wind power development area in Guangdong, Shantou had built and put into operation three offshore wind farms as of the end of 2025, with a combined installed capacity of about 1.2 million kilowatts. The steady supply of green electricity provides energy support for token factories.
+In addition to serving inbound data processing businesses such as Caomei Huilian, Tianyima has also received a number of overseas orders. A client in Thailand hopes to develop an AI-powered educational agent, while a medical equipment manufacturer in Vietnam is looking to use digital technologies to transform its business.
+The efficiency of token-based cross-border AI services depends heavily on communication efficiency.
+At Longhutan scenic area in Haojiang district, Shantou, a white building shaped like a sailboat stands by the sea. It is home to the Shantou international submarine cable landing station.
+International submarine cables are undersea fiber-optic cables that connect the communication networks of different countries and regions, serving as critical infrastructure for global information connectivity.
+"Tokens transmitted from Shantou to Singapore through international submarine cables hit a network latency of about 32.7 milliseconds, faster than a blink of an eye," said Liu Xiangmin, technical director of the Shantou international submarine cable landing station, which is operated by China Telecom's Shantou branch.
+"We chose Shantou for our token-based cross-border AI services business because of its communications advantages," said Lin Shusheng, deputy general manager of Tianyima.
+By locating its token factory in a computing facility provided by a telecommunications operator, the company can gain direct access to the operator's communications infrastructure, improving the efficiency of token-based cross-border AI services.
+Copyright © 2026 People's Daily Online. All Rights Reserved.
