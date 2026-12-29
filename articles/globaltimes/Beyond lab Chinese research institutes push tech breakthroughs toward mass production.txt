@@ -1,0 +1,51 @@
+TITLE:
+Beyond lab: Chinese research institutes push tech breakthroughs toward mass production
+
+PUBLISHED:
+2026-12-29 07:19:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1377084.shtml
+
+ARTICLE TEXT:
+This photo taken with a mobile photo shows a worker inspecting the equipment on the pilot line for long-chain polyamide elastomer in Weihai, east China's Shandong Province, on Dec. 16, 2026. (Xinhua/Yu Fei)
+A growing number of Chinese research institutes are taking their breakthroughs beyond the laboratory. In fields from semiconductors to biomanufacturing, they are partnering with enterprises to tackle pilot testing and mass production, turning hard-tech achievements into real-world products.
+This shift reflects a broader effort across China's research sector. Yet the real challenge lies in crossing the "valley of death" between laboratory success and industrial application.
+To bridge this gap, institutes are opening up to industry, sharing facilities, risks and research to accelerate commercialization.
+BUILDING "SKYSCRAPER ON TIP OF NEEDLE"
+Power chips are essential components in fast chargers, electric vehicles, solar panels and 5G base stations. The key material for these chips is silicon carbide, which can withstand higher voltages and temperatures than traditional silicon.
+But producing it is extremely difficult. Growing a large, high-purity crystal is as challenging as building a skyscraper on the tip of a needle. For years, only a few developed countries had mastered this technology.
+In 1999, Chen Xiaolong, a researcher at the Institute of Physics of the Chinese Academy of Sciences (CAS), set out to change that. His team spent over two decades tackling three major challenges: making the crystals bigger, purer and more consistent.
+The crystal growth process is invisible to the human eye, and even tiny changes in temperature or pressure can compromise the result.
+Three years into the research, the team produced their first silicon carbide crystal, which was less than 1 cubic centimeter in size. It was small, but it gave them confidence. In 2005, they produced 2-inch crystals; in 2006, they founded Beijing TanKeBlue Semiconductor Co., Ltd., China's first silicon carbide crystal production company, and established a complete wafer production line.
+The team continued to make progress: 4-inch crystals in 2010, 6-inch in 2014, and 8-inch in 2021.
+They also developed a new technology called the high-temperature liquid-phase method. In 2020, they helped establish Beijing Lattice Semiconductor Co., Ltd., and built China's first pilot line for silicon carbide substrates using this method.
+The domestic production of silicon carbide crystals has driven more than 20 Chinese companies into downstream device, packaging and module industries, helping sectors like electric vehicles and solar power reach world-leading levels.
+CROSSING "VALLEY OF DEATH"
+As an emerging industry, biomanufacturing has become an important pillar for China in enhancing new quality productive forces.
+Biomanufacturing uses microorganisms like bacteria and yeast or enzymes to convert sugars, starch and even carbon dioxide into products such as medicines, vitamins, amino acids and biodegradable plastics. The core equipment is the bioreactor. But key technologies such as high-performance parallel reactors are mostly monopolized by foreign countries, while traditional equipment is inefficient.
+"Synthetic biology is advancing so fast that labs can breed hundreds of high-yield strains a year, and traditional bioreactors cannot keep pace," said Xia Jianye, director of the Intelligent Biomanufacturing Center at the Tianjin Institute of Industrial Biotechnology (TIB) of CAS.
+For a promising strain developed in a lab, the journey to factory production is risky. The pilot-testing stage has a very low success rate, like a "valley of death."
+To help startups survive this stage, TIB built a 6,000-square-meter intelligent biomanufacturing pilot platform.
+Over four years, Xia's team developed microbial parallel bioreactors. A single operator can now run 12 bioreactors at the same time, three times more efficient than conventional equipment.
+Equipped with more than 200 sets of advanced equipment, the pilot platform offers "one-stop" services ranging from strain optimization and pilot scale-up to cost accounting. Startups can rent the platform and equipment to complete process development at minimal cost.
+From 2022 to 2025, the platform served an average of more than 13 research institutes and universities each year. Process optimization raised production capacity by 10 to 50 percent, and in some cases doubled output.
+MATERIAL BREAKTHROUGH IN RUNNING SHOES
+Long-chain polyamide elastomer is a key material used to make high-end running shoes light, elastic and durable.
+Beyond shoe midsoles, it is also used in balloon catheters for cardiac surgery, electric-vehicle components, smartwatch straps and flexible 3D-printed parts.
+Despite the material's versatility and value, China long relied on imports.
+In 2018, a team at the Institute of Chemistry of CAS completed laboratory sample preparation of this material and prepared to scale up to 100-tonne pilot production.
+In 2019, they partnered with New Era Chemical Shandong Co., Ltd. to carry out the pilot trials.
+Scaling up from lab to factory is no easy task. Parameters that work in the lab often fall short on the production line.
+Researchers and company engineers communicated every week on site or online to confirm formulations and process conditions step by step. After successful pilot testing, they expanded their collaboration to build industrial production lines with an annual capacity of 1,000 tonnes.
+Turning the material into midsoles required a breakthrough in foaming technology. The research team compared the process to making popcorn. Tests showed that the core performance of the domestically produced foamed sole material surpassed imported materials. In 2021, the project produced its first batch of products, which entered the mass consumer market.
+Dong Xia, head of the research team, said that industrializing research requires both scientists' meticulous work at the molecular level and companies' market insight and engineering capabilities.
+Huang Baotang, chairman of the company, said this cooperation from basic research to industrial production offers a model for breakthroughs in more key materials. 
+This photo taken with a mobile photo shows a worker inspecting the equipment on the pilot line for long-chain polyamide elastomer in Weihai, east China's Shandong Province, on Dec. 16, 2026. (Xinhua/Yu Fei)
+This photo taken with a mobile photo shows a researcher with the Institute of Physics of the Chinese Academy of Sciences introducing the silicon carbide crystal developed at the institute in Beijing, capital of China, Dec. 3, 2026. (Xinhua/Yu Fei)

@@ -1,0 +1,31 @@
+TITLE:
+GT Voice: What S.Korea's chip stock declines show about damage of US coercion
+
+PUBLISHED:
+2026-12-28 21:47:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1377061.shtml
+
+ARTICLE TEXT:
+An AI-generated image of a chip Photo: VCG
+With enactment of the US Export Controls Modernization Act of 2026 now highly likely, South Korea's financial markets cast a clear vote of unease on Monday. The benchmark KOSPI closed 2.05 percent lower, while Samsung Electronics and SK Hynix tumbled 2.72 percent and 3.74 percent, respectively. 
+Investors' cool reception underscored the stark reality that Washington's red lines on South Korea's chip industry have not eased, and a fresh policy shock is already rippling across East Asia's supply chain.
+An even more immediate test lies just three days away. Some South Korean media outlets recently sounded the alarm as one-year US permits allowing Chinese facilities of Samsung Electronics and SK Hynix to import US-made chipmaking equipment expire on December 31, leaving renewal prospects and room for process upgrades as the biggest questions as the year draws to a close. 
+While the bill offers a narrow carve-out for existing foreign-owned plants in China, it only shields them from a fresh statutory ban. It leaves intact the separate year-by-year US licensing regime, under which the two chipmakers received 2026 approvals only on December 30, 2025. That leaves multi-year upgrade plans, including Samsung's push toward 286-layer ninth-generation NOT-AND (NAND) in Xi'an, Northwest China's Shaanxi Province and SK Hynix's move above 240 layers in Dalian, Northeast China's Liaoning Province, held hostage to Washington's unilateral tech hegemony through an annual licensing leash.
+Confronted with mounting uncertainty, South Korea's government, industry and media responded with palpable vigilance. The Ministry of Trade, Industry and Energy reportedly held an urgent "industrial public-private security dialogue" with chipmakers to "minimize any negative impacts." The Korea JoongAng Daily warned that Washington's unilateral bill seeks to "compel allies" to match its curbs, while The Korea Herald called for joint efforts to resolve "Korea's chip dilemma" and "maximize South Korea's national interests." 
+Opening the industry ledger reveals the root of that pain. Washington's licensing regime has already created a costly "cycle mismatch," and the new bill locks in that structural uncertainty. 
+Customer contracts and capacity expansion plans typically span five years, yet the equipment lifeline for South Korean chipmakers' China plants must be renewed annually, and the stakes are massive. Industry estimates show that Samsung's Xi'an plant accounts for 30 to 35 percent of its global NAND output, while SK Hynix's Wuxi and Dalian plants represent roughly 35 to 40 percent of its DRAM and 40 to 45 percent of its NAND capacity. 
+According to South Korean media outlet Newsroad, if NAND output at their China plants stays at this year's level, increasing next year's NAND output by 10 percent would require production outside China to rise by at most about 15.4 percent for Samsung Electronics and 18.2 percent for SK Hynix. 
+Compounding that strain, the bill packs 2027 with rolling compliance checkpoints, such as identifying chokepoint equipment within 90 days and assessing ally alignment within 150 days. Together, these pressures erode long-term predictability and saddle South Korean chipmakers with far steeper overseas capital and operating costs.
+Notably, some South Korean brokerage analysts and commentators have offered an upbeat narrative, arguing that tighter US equipment curbs could slow Chinese memory rivals and hand Samsung and SK Hynix a windfall or short-term breathing room. Judged by industry fundamentals, however, such optimism ignores a far steeper long-term bill.
+First, South Korea's chip ecosystem extends far beyond two memory giants. Stricter curbs on China would hit upstream materials and equipment suppliers first through shrinking orders. In the first 11 months of 2026, the Chinese mainland remained South Korea's top semiconductor export market at $146.4 billion, representing 31.8 percent of total chip exports. Over the longer run, escalating US restrictions will prompt Chinese buyers to turn more to domestic innovation for supply stability, steadily sidelining overseas suppliers bound by Washington's curbs.
+Second, counting on commercial windfalls misreads the bill's political intent. The legislation directs the US Commerce Department to report on the impact of China chip controls within 360 days of enactment, including whether lost US revenue shifted to companies based in allied nations. That clause could lay bare Washington's zero-sum calculus, since allies are expected to shoulder the costs of US curbs, not profit from them. This means that any perceived upside, whether from disrupted rivals or shifted orders, risks inviting fresh US scrutiny and tighter pressure.
+A bill passed almost unanimously by Congress reflects US domestic partisan grandstanding, not the economic balance sheets of its Asian partners. The China-South Korea semiconductor supply chain was forged not by geopolitical slogans, but over decades of market efficiency and industrial complementarity. 
+As the clock ticks down to the December 31 permit deadline, Seoul's real interest lies not in bowing to zero-sum chip coercion from afar, but in rejecting it and upholding market principles to keep the China-South Korea and East Asian supply chain stable, open and predictable.

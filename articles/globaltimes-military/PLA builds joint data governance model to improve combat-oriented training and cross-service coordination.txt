@@ -1,0 +1,34 @@
+TITLE:
+PLA builds joint data governance model to improve combat-oriented training and cross-service coordination
+
+PUBLISHED:
+2026-12-28 23:09:00
+
+SOURCE:
+Global Times Military
+
+CATEGORY:
+Military
+
+URL:
+https://www.globaltimes.cn/page/202612/1377073.shtml
+
+ARTICLE TEXT:
+Photo: VCG
+The Chinese military is building a joint data governance model to improve information sharing across different services and make training data more directly available for combat preparation, the PLA Daily reported in a front page story on Sunday.
+The model, based on the principles of "source-level autonomy, domain-based governance and system-wide coordination," is designed to address long-standing problems such as inconsistent data standards and disconnected information systems, enabling data collected during exercises to be shared and reused more efficiently.
+A unit commander with the People's Liberation Army (PLA) Information Support Force told the PLA Daily that these problems had previously made it difficult to match battlefield situations with decision-making in real time, undermining the precision of combat data support. As the PLA accelerates its development of informationized and intelligent capabilities, establishing a full-chain, full-scenario data governance system has become an urgent task, the person said.
+Under the guidance of departments of the Central Military Commission, the unit has led a joint data governance initiative involving different military services and the information support force, according to the report.
+The initiative has helped integrate heterogeneous data into a unified, real-time battlefield picture. During an exercise, personnel can now access a shared operational picture on their command terminals, rather than relying on separate information displays, the report said.
+The military has also improved the process through which training data is collected, processed and put to operational use. Data generated during joint exercises is standardized and added to a unified resource pool, while problems identified during the exercises are compiled into cases and shared with relevant units to inform subsequent training.
+A military commander quoted in the report said that the update cycle for high-frequency training data is moving from "weekly and daily" intervals to "hours and minutes." This means that data and lessons accumulated during one exercise can be incorporated more quickly into the next, helping align training data more closely with actual combat requirements.
+Military expert Wang Yunfei told the Global Times on Monday that data has become a core element of modern warfare, as radar systems, command and communications networks, unmanned equipment and other operational platforms continuously generate information.
+"Only by screening and integrating this data can the military build a comprehensive battlefield picture. This enables faster command decisions and more accurate assessments, while also providing support for AI-assisted decision-making," Wang said.
+"The joint governance model will help different services, including the Army, Navy and Air Force, share battlefield information and coordinate their operations," he noted. "For unmanned systems in particular, standardized data interfaces are essential to coordinating manned and unmanned platforms and enabling them to work together through reconnaissance, strike and assessment processes."
+He added that data generated from problems identified during training can be fed back into subsequent exercises, helping improve the coordination and effectiveness of the overall operational system.
+According to Wang, as the PLA advances its development of informationized, intelligent and unmanned warfare capabilities, the ability to collect, integrate and share data across services is becoming an increasingly important foundation for joint operations.
+Wang's analysis is also reflected in an earlier PLA Daily report in December 2025, which detailed how multi-source data integration was being applied in joint training. During an exercise, an Information Support Force unit brought together massive amounts of data in a command shelter, creating a digital representation of battlefield conditions across the land, sea, air, space and electromagnetic domains. 
+"Whoever gains information superiority gains the initiative on the battlefield," the overall commander of the exercise was quoted as saying after the training. 
+"In modern warfare, control over information is the key to victory. The intelligent integration of multi-source data has increased battlefield transparency severalfold," the commander said.
+The report also described how navigation data, coordinates of ground assault units, the status of airborne firepower units and the tracks of naval vessels were integrated into a clear battlefield picture. It further detailed how an Information Support Force unit used a cloud-based data pool to receive support requests from a force thousands of kilometers away and dynamically allocated network resources, improving the efficiency of battlefield command and decision-making.
+These examples underscore the growing importance of integrating data from multiple sources and making it available across different forces, as the PLA seeks to translate information superiority into more effective joint operations.
