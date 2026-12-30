@@ -7,187 +7,215 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:34:09 +0000</lastBuildDate>
     <item>
-      <title>Shantou rides the AI wave with token-powered cross-border services</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20534207.html</link>
-      <description>Published: 2026-12-29
-
-Shantou rides the AI wave with token-powered cross-border services
-Visitors learn about AI-powered toys at the 25th Shantou-Chenghai International Toys &amp; Gifts Fair held in Shantou, south China's Guangdong province, Oct. 29, 2026. (Photo/Guangzhou Daily)
-With its distinctive purple hair, expressive eyes, and conversational capabilities, an AI-enabled plush toy manufactured in Shantou, south China's Guangdong province, has become a bestseller across the Middle East.
-Though physically shipped thousands of kilometers from its end users, the toy's cognitive "core" remains anchored in Shantou.
-"When a child asks the toy to tell a story or sing a song, an onboard audio module captures the voice command and transmits it to a cloud-hosted AI language model operated by the manufacturer in Shantou," said Yuan Fei, an executive of the toy manufacturer, Shantou Caomei Huilian Technology Co., Ltd. (Caomei Huilian).
-"The AI language model processes the request and returns a synthesized response to the device, enabling seamless, real-time interaction," Yuan said.
-"This process of converting data from overseas into structured data products and sending them back to overseas users' devices is known as 'inbound data processing.' The computing services provided in this process, which are billed based on token consumption, are referred to as 'token-based cross-border AI services,'" Yuan explained.
-A token is the smallest unit of information processed by a large AI model. According to data released by China's National Data Administration, China's average daily AI token usage exceeded 140 trillion in March this year, more than 1,000 times the level recorded at the beginning of 2024.
-To capitalize on this growth, Shantou has leveraged the Shantou Pilot Zone for Economic and Cultural Cooperation with Overseas Chinese as a platform to pilot inbound data processing, fueling the overseas expansion of token-based AI services.
-Photo shows a server room at a computing center in Shantou, south China's Guangdong province. (Photo/Shantou Daily)
-So far, 174 local companies have launched such services under the pilot program, with an average daily token usage exceeding 130 billion.
-After receiving an order for the AI-powered toys in the first half of this year, Caomei Huilian immediately began research and development.
-"These toys were designed for tourists. They need to speak Arabic and English, recommend local attractions, and introduce local culture and customs. More importantly, they must respect local traditions and communicate in a way that feels natural and appropriate," Yuan said.
-The company has now developed a model in which each toy has its own dedicated AI "brain," allowing it to tailor language models to the specific needs of different consumers.
-Like many small and medium-sized enterprises (SMEs), Caomei Huilian does not yet have the capacity to develop large AI models independently. So how did it manage to build a specialized model for its products?
-In 2025, open-source large AI models released by Chinese companies ranked first globally in terms of downloads.
-Thanks to the international versions of open-source models launched by several Chinese technology companies, Caomei Huilian could use these models as a technological foundation and simply customize them for specific applications, according to Yuan.
-The process involved selecting a base model, importing a knowledge base, preparing a dataset of sample responses, and then training and fine-tuning the model. The customized model was ready in less than a month.
-Photo shows an aerial view of the Shantou international submarine cable landing station in Shantou, south China's Guangdong province. (Photo/Ke Xiao)
-As access to AI technology becomes easier for businesses, specialization and division of labor across the industry are deepening.
-With an industry cluster for token-based cross-border AI services taking shape in the Shantou Pilot Zone for Economic and Cultural Cooperation with Overseas Chinese, AI application providers such as Caomei Huilian neither need to develop their own large models nor to purchase computing equipment. Instead, they can directly access the computing services provided by upstream companies' token factories and pay according to the number of tokens consumed.
-The token factory partnering with Caomei Huilian was established by Guangdong Tianyima Information Industry Co., Ltd. (Tianyima), a software and information technology service provider based in Shantou.
-In May this year, the company launched its overseas token-based AI services business and invested 1 billion yuan ($150 million) to build its first international token factory.
-Building a token factory mainly involves leasing data center space from telecommunications operators, installing specialized equipment such as compute cards, and deploying open-source AI models on them to provide inference services to downstream businesses.
-Keeping these token factories running requires a stable electricity supply.
-As an important offshore wind power development area in Guangdong, Shantou had built and put into operation three offshore wind farms as of the end of 2025, with a combined installed capacity of about 1.2 million kilowatts. The steady supply of green electricity provides energy support for token factories.
-In addition to serving inbound data processing businesses such as Caomei Huilian, Tianyima has also received a number of overseas orders. A client in Thailand hopes to develop an AI-powered educational agent, while a medical equipment manufacturer in Vietnam is looking to use digital technologies to transform its business.
-The efficiency of token-based cross-border AI services depends heavily on communication efficiency.
-At Longhutan scenic area in Haojiang district, Shantou, a white building shaped like a sailboat stands by the sea. It is home to the Shantou international submarine cable landing station.
-International submarine cables are undersea fiber-optic cables that connect the communication networks of different countries and regions, serving as critical infrastructure for global information connectivity.
-"Tokens transmitted from Shantou to Singapore through international submarine cables hit a network latency of about 32.7 milliseconds, faster than a blink of an eye," said Liu Xiangmin, technical director of the Shantou international submarine cable landing station, which is operated by China Telecom's Shantou branch.
-"We chose Shantou for our token-based cross-border AI services business because of its communications advantages," said Lin Shusheng, deputy general manager of Tianyima.
-By locating its token factory in a computing facility provided by a telecommunications operator, the company can gain direct access to the operator's communications infrastructure, improving the efficiency of token-based cross-border AI services.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20534207.html</guid>
-    </item>
-    <item>
-      <title>China expects 7-pct rise in daily cross-border trips during New Year holiday</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20534169.html</link>
-      <description>Published: 2026-12-29
+      <title>China conducts military patrols around Huangyan Dao</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534459.html</link>
+      <description>Published: 2026-12-30
 
 Home&gt;&gt;
 		
-China expects 7-pct rise in daily cross-border trips during New Year holiday
- (Xinhua) 14:49, December 29, 2026
-BEIJING, Dec. 29 (Xinhua) -- China is expected to see an average of 2.36 million cross-border passenger trips per day during the upcoming New Year holiday, up 7 percent year on year, according to a forecast released by the National Immigration Administration Tuesday.
-Peak flows are expected on the evening of Dec. 31, 2026, and on Jan. 1, 2027, the administration said.
+China conducts military patrols around Huangyan Dao
+ (Xinhua) 10:47, December 30, 2026
+BEIJING, Dec. 30 (Xinhua) -- The Chinese military conducted readiness patrols around the country's Huangyan Dao on Wednesday.
+Naval and air units of the Chinese People's Liberation Army Southern Theater Command conducted readiness patrols in the territorial sea and airspace of Huangyan Dao and its surrounding areas, the theater command said in a statement.
 (Web editor: Zhang Kaiwei, Zhong Wenxing)
 		About People's Daily Online |  Join Us | Contact Us
 		
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20534169.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534459.html</guid>
     </item>
     <item>
-      <title>U.S. should immediately stop all forms of coercion, pressure against Cuba: Chinese foreign ministry</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20534267.html</link>
-      <description>Published: 2026-12-29
+      <title>China to refine trade-in policies in 2027 to boost domestic demand, improve livelihoods</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534324.html</link>
+      <description>Published: 2026-12-30
 
-U.S. should immediately stop all forms of coercion, pressure against Cuba: Chinese foreign ministry
-BEIJING, Dec. 29 (Xinhua) -- The U.S. side should immediately cease its military operations against Cuba and stop all forms of coercion and pressure, Chinese foreign ministry spokesperson Mao Ning said Tuesday.
-Mao made the remarks at a regular news briefing in response to the U.S. strike on Cuba.
-Noting China stated its solemn position at the earliest opportunity, Mao said that many countries, including those in Latin America, have publicly condemned the United States for using force.
-"The U.S. side should immediately cease its military operations against Cuba, stop all forms of coercion and pressure, and avoid pushing the situation to a more dangerous position and undermining the status of Latin America and the Caribbean as a zone of peace," the spokesperson said.
+China to refine trade-in policies in 2027 to boost domestic demand, improve livelihoods
+BEIJING, Dec. 29 (Xinhua) -- China will refine its large-scale equipment upgrade and consumer goods trade-in policies in 2027 to better leverage their role in boosting domestic demand, improving people's livelihoods, advancing economic transformation and enhancing safety, the country's top economic planner said Tuesday.
+With the approval of the State Council, the National Development and Reform Commission and the Ministry of Finance have issued a notice detailing the scope of policy support, subsidy standards and implementation measures for 2027.
+Next year's policies will be more targeted, according to the notice. Greater emphasis will be placed on addressing weak links, strengthening the management of funds and projects, and accelerating the replacement of aging equipment and products that affect safety and quality in production and daily life.
+For equipment upgrades, China will maintain the intensity of policy support, with greater support for residential elevators, the replacement of conventional trucks and vessels with new-energy alternatives, industrial upgrading, and equipment upgrades in areas such as workplace safety, firefighting and rescue, and inspection and testing.
+Policy support will also be extended to the upgrading of secondary water supply facilities in residential buildings, vehicles used for urban management and maintenance, and environmental monitoring equipment.
+For consumer goods trade-ins, China will adjust the categories of eligible products, supporting the replacement of conventional passenger vehicles with new-energy alternatives, home improvements to enhance safety, energy efficiency and accessibility for the elderly, purchases of household cleaning robots, and the upgrading of clean heating equipment in northern China.
+The notice also outlined measures to improve recycling systems for used products and equipment, and upgrade standards for equipment, consumer goods and resource recycling.
+China has been implementing a large-scale equipment upgrade and consumer goods trade-in program since 2024 as part of its broader efforts to expand domestic demand and spur economic growth.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20534267.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534324.html</guid>
     </item>
     <item>
-      <title>China calls for innovation of philosophy, social sciences for modernization drive</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20533888.html</link>
-      <description>Published: 2026-12-29
+      <title>China's top diplomat outlines foreign policy priorities for 2027</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534313.html</link>
+      <description>Published: 2026-12-30
 
-China calls for innovation of philosophy, social sciences for modernization drive
-BEIJING, Dec. 28 (Xinhua) -- China on Monday unveiled a plan for the development of philosophy and social sciences during the 2026-2030 period, calling for efforts to advance innovation in knowledge, theories and methods for advancing Chinese modernization.
-Issued by the General Office of the Communist Party of China Central Committee, the plan sets a goal of further consolidating the guiding role of Marxism in China's philosophy and social sciences by 2030 and deepening systematic academic research and interpretation of the Party's innovative theories.
-The plan laid out a series of tasks to serve the cause, such as strengthening disciplinary development and basic research, including efforts to promote interdisciplinary research integrating ancient and modern knowledge as well as both Chinese and Western scholarship, and support "neglected and endangered" academic disciplines.
-It calls for deeper research into major theoretical and practical issues concerning Chinese modernization and distilling its underlying principles through academic research, elevating China's experience into theory.
-It also stresses further research into Chinese history and culture, world history and cultures, and the development of human civilizations, and highlights the need to advance regional and country studies and strengthen the training of professionals in less commonly taught languages.
-Other major tasks include strengthening the development of new types of think tanks with Chinese characteristics, and expanding international academic exchanges and cooperation.
-To support these efforts, the plan urges building a well-structured research workforce. It also notably calls for in-depth research into AI's profound impact on human society and the mechanisms underlying its effects, as well as formulating research ethics guidelines for AI use to promote mutual empowerment between intelligent technologies and philosophy and social sciences.
-The plan further calls for reforming the evaluation system for academic disciplines, placing greater emphasis on talent cultivation, disciplinary characteristics, quality and contributions, while reducing the weight given to quantitative indicators such as publication and citation numbers and awards.
+China's top diplomat outlines foreign policy priorities for 2027
+Chinese Foreign Minister Wang Yi, also a member of the Political Bureau of the Communist Party of China Central Committee, addresses a symposium on the international situation and China's foreign relations in 2026, in Beijing, capital of China, Dec. 29, 2026. (Xinhua/Tian Yu)
+BEIJING, Dec. 29 (Xinhua) -- Chinese Foreign Minister Wang Yi on Tuesday outlined China's foreign policy priorities for 2027, vowing to fully support head-of-state diplomacy, maintain stable relations among major countries and contribute to improving global governance.
+"We will make every effort to serve and support head-of-state diplomacy," Wang said at a symposium on the international situation and China's foreign relations, noting that China will work to ensure the success of the third China-Central Asia Summit and the BRICS Summit scheduled to be held in China in 2027.
+Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, said China will work to maintain stability in major-country relations and actively contribute to overall world peace.
+China will tap the potential of China-Russia practical cooperation, continue to advance a constructive China-U.S. relationship of strategic stability, and develop a more constructive China-EU comprehensive strategic partnership, he said.
+China will promote the building of a more just and equitable global governance system by continually implementing the four major global initiatives, and support efforts to reform the United Nations and the international economic and financial system, he said.
+He said China will champion openness and win-win cooperation, safeguard free trade, oppose protectionism, resist decoupling, and advance high-quality Belt and Road cooperation.
+On the Taiwan question, Wang said China will promote peaceful development of cross-strait relations and national reunification, and resolutely defeat all separatist attempts.
+Noting that peace and stability in the South China Sea is in the interests of all parties, he said China will oppose any acts of infringement or provocation, and strive to conclude the consultations on the Code of Conduct in the South China Sea.
+On safeguarding fairness and justice, he said China will speak up for developing countries in international affairs, defend the authority of the UN, and play a constructive role in easing the Ukraine crisis and the situations in Iran and Cuba.
+China will strengthen security and law-enforcement cooperation with all countries, crack down on cross-border crimes such as online gambling and telecom fraud, and fully safeguard the lives and property of Chinese nationals overseas, he said.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20533888.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534313.html</guid>
     </item>
     <item>
-      <title>China ready to strengthen mutual trust, expand practical cooperation with Myanmar: premier</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20534192.html</link>
-      <description>Published: 2026-12-29
+      <title>Smarter and greener: China's economy taking on a new shape in 2026</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534296.html</link>
+      <description>Published: 2026-12-30
 
-China ready to strengthen mutual trust, expand practical cooperation with Myanmar: premier
-NANNING, Dec. 29 (Xinhua) -- China stands ready to work with Myanmar to further consolidate political mutual trust, expand practical cooperation and make steady and substantive progress in building a China-Myanmar community with a shared future, Chinese Premier Li Qiang said Tuesday.
-Li made the remarks during a meeting with Myanmar's President Min Aung Hlaing, who is in China for the fifth Lancang-Mekong Cooperation (LMC) Leaders' Meeting, in Guilin, south China's Guangxi Zhuang Autonomous Region.
-China and Myanmar are friendly neighbors connected by mountains and rivers, Li said, noting that China gives high priority to developing relations with Myanmar in its neighborhood diplomacy and supports Myanmar in pursuing a development path suited to its national conditions and safeguarding its sovereignty, security and development interests.
-To better serve the development of both countries, China stands ready to work with Myanmar to advance high-quality Belt and Road cooperation, give full play to the role of the China-Myanmar Economic Corridor joint committee and steadily advance the construction of key projects, Li said.
-The two sides should further unlock the potential of bilateral trade and expand cooperation in areas such as energy and electric vehicles to deliver more tangible results, he added.
-China supports Chinese enterprises in investing in Myanmar, and hopes that Myanmar will provide stronger security guarantees for Chinese personnel, institutions and projects, and intensify efforts to combat online gambling and telecom fraud, Li said.
-China will continue to support Myanmar in post-earthquake reconstruction and in enhancing its disaster prevention and mitigation capabilities to better protect the lives and property of its people, he said.
-Noting that injustice and inequality remain prominent issues in international relations, Li said China stands ready to strengthen communication and coordination with Myanmar on regional and international affairs to safeguard the common interests of both countries.
-Min Aung Hlaing congratulated China on its achievements in economic and social development. He said Myanmar and China enjoy a profound "Paukphaw" friendship, and their friendly relations, founded on the Five Principles of Peaceful Coexistence, have reached new heights with the building of a Myanmar-China community with a shared future.
-Myanmar firmly adheres to the one-China principle, regards Taiwan as an inalienable part of China's territory and opposes "Taiwan independence," he said.
-Myanmar stands ready to maintain close exchanges with China at all levels, advance the development of the Myanmar-China Economic Corridor under the Belt and Road Initiative, deepen cooperation in areas such as trade, investment, electric power and disaster mitigation, and jointly combat telecom fraud, Min Aung Hlaing said.
-He added that Myanmar appreciates the important and constructive role China has played in Myanmar's peace process and looks forward to further strengthening multilateral coordination within such frameworks as the United Nations and the LMC to promote continued progress in Myanmar-China relations.
+Smarter and greener: China's economy taking on a new shape in 2026
+A Tenniix AI-powered tennis robot developed by Enhanced Robotics is seen at the 2026 Billie Jean King Cup Finals in Shenzhen, south China's Guangdong Province, Sept. 24, 2026. (Xinhua/Liang Xu)
+BEIJING, Dec. 29 (Xinhua) -- On factory floors, robots with AI-powered "eyes" tweak movements in real time. Beyond concert venues, a ticket can spur spending at local restaurants and tourist attractions. On the edge of a desert, a new mega solar farm feeds electricity into the grid.
+Together, these scenarios offer a glimpse into the profound changes in the world's second-largest economy.
+As 2026 draws to a close, China is on track to meet its main development targets while making further strides toward higher-quality growth, with innovation forging fresh drivers, shifting consumer preferences unlocking new markets, and the green transition reshaping the economy.
+Experts believe the new momentum in the opening year of China's 15th Five-Year Plan period (2026-2030) extends beyond short-term figures, building a solid foundation for sustained growth in the years to come.
+NEW ENGINES OF GROWTH
+At a smart factory run by Guangxi Liugong Machinery Co., Ltd., AI-powered welding robots perform precision tasks, automated guided vehicles shuttle parts to workstations, and a new loader can roll off the production line every five minutes.
+Smart and green upgrades have halved the factory's manufacturing cycle, boosted efficiency by 27 percent and increased production capacity by 18 percent, while reducing energy consumption per unit of output value, said LiuGong Group Chairman Zheng Jin.
+Across China, AI is boosting productivity in various industries, with more than 1,000 application scenarios developed in 20 sectors, from steel to automobiles and pharmaceuticals. Meanwhile, emerging industries ranging from integrated circuits and aerospace to biopharmaceuticals are opening up new avenues for growth.
+Official data showed new growth drivers, including high-end manufacturing, the digital and intelligent economy, and modern services, contributed more than 40 percent to China's overall economic growth in the first three quarters of this year.
+The government is also stepping up policy support for innovation-driven development. In October, the country issued guidelines on developing new quality productive forces, outlining measures to expand AI applications, accelerate the commercialization of research breakthroughs, upgrade traditional industries, and foster emerging and future industries.
+The rise of new growth drivers reflects a deeper shift in China's development model, from a focus on expanding the size of the economy to an emphasis on both higher-quality economic growth and an appropriate increase in economic output, said Zhan Yubo, a researcher at the Shanghai Academy of Social Sciences.
+As emerging industries gain economic weight and traditional industries undergo technological upgrades, innovation is set to play a more important role in driving growth, said Huang Qunhui, a researcher with the Chinese Academy of Social Sciences.
+UNLOCKING CONSUMPTION POTENTIAL
+In China's vast consumer market, new trends and demands are infusing fresh vitality.
+After attending a concert in east China's Wuxi, Chen Xi from a neighboring city extended her stay. The next day, she used her concert ticket to claim discounted admission to a local tourist attraction, a half-price coffee and a discount on a hotpot dinner.
+Chen's experience showcased China's emerging "ticket stub economy," in which event tickets could unlock other benefits across a city. According to the China Association of Performing Arts, every yuan spent on large-scale performances generates an average of 6.85 yuan (about 1 U.S. dollar) in spending on tourism, dining, accommodation, retail and other sectors.
+The concert-related spending illustrates the vast consumption potential being unlocked as Chinese consumers seek more diverse and higher-quality goods and services.
+While Generation Z is spending on collectible toys and live entertainment for emotional fulfillment, senior consumers are paying for wellness tourism and age-friendly devices. The booming ice-and-snow economy brings new revenue to ski resorts, hotels and sports gear makers, and the pursuit of smarter and greener lifestyles expands markets for AI-powered consumer electronics and energy-efficient home appliances.
+The annual Central Economic Work Conference held earlier this month called for accelerating the development of new consumption growth areas, including the senior consumer-oriented silver economy, experience-based consumption, culture and tourism, healthcare and wellness services, and domestic services.
+Yet, tickets to popular concerts sell out quickly, tourist trains catering to seniors are heavily booked, and skilled domestic workers are in short supply.
+An oversupply of low- and mid-range products and services coexists with a shortage of high-quality offerings, said Dong Yu, executive vice president of the China Institute for Development Planning at Tsinghua University.
+By offering higher-quality goods, more specialized services and new experiences tailored to consumers' increasingly diverse and personalized needs, businesses can turn demand into actual spending and create new sources of consumption growth, said Hou Yunchun, a senior economic researcher.
+GROWTH GOING GREEN
+On the southern edge of the Taklimakan Desert in Minfeng County, northwest China's Xinjiang Uygur Autonomous Region, solar panels bloom across the dunes, harvesting sunlight from barren sand.
+The 1-gigawatt solar farm, which went into operation in September, is expected to generate about 1.5 billion kWh of clean electricity annually and cut carbon dioxide emissions by some 800,000 tonnes, while helping combat desertification across more than 1,300 hectares of land.
+The project comes amid a rapid expansion of solar power as China pursues its green transition.
+In July, solar power overtook coal-fired power for the first time to become China's largest power source by installed capacity. By the end of November, the country's installed solar power capacity amounted to 1.34 billion kilowatts, according to official data.
+Beyond reshaping China's energy mix, the green transition fuels growth across a widening range of industries.
+Sectors ranging from energy storage and bio-based materials to environmental protection equipment are expanding rapidly. China's green and low-carbon industries have reached an output value of around 11 trillion yuan, with more than 2 million businesses operating in related fields.
+A notable shift is taking place in the automotive market, where new energy vehicles (NEVs) are now outselling conventional vehicles. More than seven in every 10 new vehicles sold domestically in November were NEVs.
+Authorities are stepping up policy support to sustain the green momentum. A five-year plan for industrial green and low-carbon development released in July envisages the development of 500 zero-carbon factories and a reduction of more than 10 percent in energy consumption per unit of value added among major industrial enterprises by 2030.
+Energy conservation and carbon reduction can help underpin higher-quality economic growth, drive industrial upgrading, and foster new sources of growth, said Liu Qiong, an expert on energy conservation and carbon reduction.
+Looking ahead, China needs to further unleash the dynamism of green development and ensure that its strengths in green development translate into a decisive advantage in pursuing high-quality growth, said Long Guoqiang, deputy head of the Development Research Center of the State Council.
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20534192.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534296.html</guid>
     </item>
     <item>
-      <title>China remains an anchor of stability for global economic growth</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20533901.html</link>
-      <description>Published: 2026-12-29
+      <title>Chinese lawmakers hear reports at NPC standing committee session</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534297.html</link>
+      <description>Published: 2026-12-30
 
-China remains an anchor of stability for global economic growth
-Workers inspect industrial humanoid robots fresh off the production line at a smart factory of a robotics company in Liuzhou, south China's Guangxi Zhuang autonomous region. (Photo/Li Hanchi)
-As 2026 draws to a close, China's economic performance continues to attract international attention.
-China's GDP grew 4.6 percent year on year in the first three quarters of 2026. Its foreign trade exceeded 4 trillion yuan (about $598.5 billion) for nine consecutive months. The ninth China International Import Expo (CIIE) set a new record for intended deals.
-Against a backdrop of persistent global headwinds and a fragile recovery, international observers are looking past headline figures to ask a pivotal question: How has China emerged as a dependable anchor of stability for the global economy?
-The answer lies in the resilience and consistency of China's economic performance.
-As unilateralism and protectionism become increasingly intertwined and widespread, global industrial and supply chains continue to come under repeated strain.
-In response, China has prioritized policy continuity and measured development. Its growth rate consistently ranks among the highest of major economies, providing a stabilizing force in an otherwise volatile global landscape.
-For nine consecutive years, China has held the title of the world's largest trader in goods, and for 17 consecutive years, it has been the second-largest import market. It maintains robust trade ties with over 160 countries and regions. Notably, intermediate goods account for more than half of its total exports, underscoring its critical role in sustaining global manufacturing networks. Additionally, clean energy sources now account for over 80 percent of the country's incremental power generation, significantly contributing to the stabilization of international energy markets.
-Engineering vehicles bound for overseas markets are loaded onto a vessel at Yantai Port, Shandong Port Group, in Yantai, east China's Shandong province, Dec. 17, 2026. (Photo/Tang Ke)
-This steady economic performance stems from the consistency of China's long-term strategies and translates into development momentum shared with the world.
-2026 marks the beginning of China's 15th Five-Year Plan (2026-2030). The country is steadily advancing 109 major projects and rolling out plans for the development of "six networks" nationwide, sending the world a clear signal that its policies are stable and predictable.
-The "six networks" include water networks, new-type power grids, computing power networks, next-generation communication networks, urban underground pipeline networks, and logistics networks.
-At the recent annual Central Economic Work Conference, policymakers reiterated the overall principle of pursuing progress while ensuring stability and called for coordinated implementation of annual plans, five-year plans, and long-term strategies.
-International outlets such as Reuters have highlighted that this policy continuity could serve as a catalyst for broader global economic confidence.
-Photo shows a wind-solar hybrid power generation project on Zhongtiao Mountain in Xiaxian county, Yuncheng, north China's Shanxi province. (Photo/Yao Zhongji)
-At the same time, the benefits of China's industrial upgrading are increasingly reaching countries around the world. Chinese technology has significantly reduced the global costs of wind and photovoltaic power generation.
-Three out of every five new-energy passenger vehicles sold worldwide are made in China. The country accounts for 60 percent of global artificial intelligence (AI) patents, and open-source large language models developed in the country have been downloaded more than 10 billion times worldwide.
-China has exported more than 10 million robots of various types to over 160 countries and regions. By supplying cost-effective green products and digital technologies, China is helping industries around the world cut costs, improve efficiency and accelerate their transformation.
-China's steady economic performance stems from the country's firm commitment to opening-up and has established an open framework for mutually beneficial cooperation with the rest of the world.
-China continues to offer global investors, technology providers and talent ample opportunities to establish a presence in its market, while providing a stable platform for global trade and investment through institutional opening-up.
-In the more than six months since China expanded its zero-tariff treatment to cover all 53 African countries with which it has diplomatic ties, African exports to China have increased by more than 24 percent year on year.
-In the first year since China's Hainan Free Trade Port (FTP) officially launched an island-wide independent customs operation, it has opened 79 container shipping routes, with international passenger and cargo routes now connecting it with 30 countries.
-Over the 25 years since China joined the World Trade Organization (WTO), its overall tariff level has fallen to 7.3 percent. Its economy and trade in goods have both grown more than elevenfold, while trade in services has expanded more than thirteenfold.
-Broader market access and a more stable business environment have encouraged international companies to deepen their engagement with China. In the first 10 months of this year, more than 52,000 foreign-invested enterprises were newly established in China, and the country's actual use of foreign investment exceeded 600 billion yuan.
-Annual surveys by the U.S.-China Business Council and the European Union (EU) Chamber of Commerce in China show that 92 percent of U.S. companies reported profitable operations in China, while more than 80 percent of European companies plan to maintain or expand their operations in the country. Their actions speak to their confidence in the Chinese market.
-China's economy is at a critical stage of transformation and development. The country is working to remove the bottlenecks and obstacles hindering the formation of its new development paradigm and continuously boosting the endogenous driving force for development.
-In the first three quarters of 2026, domestic demand contributed 74.8 percent of economic growth. As its domestic economic circulation becomes more efficient, it continues to generate fresh momentum for international economic circulation.
-In the first 11 months of this year, China's trade with nearly 130 countries and regions registered growth.
-As of the end of 2025, Chinese-invested enterprises overseas had created an average of more than 2 million jobs a year in their host countries.
-These contributions meet strong global demand for quality products and provide practical support for development in countries around the world. Claims of "overcapacity" and "China Squeeze" are quickly debunked by the evidence of growing imports and exports and the tangible results of mutually beneficial cooperation.
-China's development has never been about pursuing prosperity on its own. Guided by the belief that countries can help one another succeed, China has consistently shared development opportunities with the rest of the world.
-Looking ahead, the giant ship of the Chinese economy will stay on the right course and forge ahead through the waves. Drawing on its strong development resilience and the tangible achievements of high-quality development, China will continue to serve as an anchor of stability for global economic growth, joining hands with other countries to advance shared development through collective efforts.
+Chinese lawmakers hear reports at NPC standing committee session
+Zhao Leji, chairman of the National People's Congress (NPC) Standing Committee, attends the second plenary meeting of the 26th session of the 14th NPC Standing Committee at the Great Hall of the People in Beijing, capital of China, Dec. 29, 2026. (Xinhua/Pang Xinglei)
+BEIJING, Dec. 29 (Xinhua) -- Chinese lawmakers met on Tuesday to deliberate reports during an ongoing session of the National People's Congress (NPC) Standing Committee.
+Zhao Leji, chairman of the NPC Standing Committee, attended the plenary meeting of the session.
+The meeting heard a report on the inspection of the implementation of the Tourism Law. The report outlined the implementation of the law, major difficulties and problems, and put forward proposals, including strengthening comprehensive support to upgrade public tourism services.
+Lawmakers reviewed a report on the inspection of the implementation of the Vocational Education Law, which put forward suggestions such as accelerating the development of a modern vocational education system to broaden diverse pathways for talent growth, and deepening integration between education and industry to make vocational education more responsive to societal needs.
+The meeting also heard a report on the inspection of the implementation of the law on ecological protection of the Qinghai-Tibet Plateau. The report assessed the main progress and existing problems in enforcing the law, and proposed refining policies to scale up support and pursuing systematic governance to comprehensively improve the quality and stability of ecosystems, among others.
+Lawmakers reviewed a report on the rectification of problems identified in the audit of the implementation of the 2025 central budget and other fiscal revenues and expenditures.
+The meeting heard a report on the allocation and utilization of fiscal funds for health, a report on progress in reforming and developing public hospitals, and another on work related to medical insurance.
+Lawmakers reviewed reports on the handling of the suggestions, criticisms and comments submitted by lawmakers at the fourth session of the 14th NPC, a report on the recording and review of normative documents in 2026, among others.
+On Tuesday afternoon, Zhao attended a meeting with NPC deputies who are sitting in on the ongoing session of the NPC Standing Committee.
+He called on deputies to study and implement the guiding principles of the fifth plenary session of the 20th Communist Party of China Central Committee and the Central Economic Work Conference, perform their duties in accordance with the law, and advance high-quality development of the work of people's congresses.
+He also stressed the importance of making thorough preparations for the fifth annual session of the 14th NPC.
+Zhao Leji, a member of the Standing Committee of the Political Bureau of the Communist Party of China (CPC) Central Committee and chairman of the National People's Congress (NPC) Standing Committee, speaks at a meeting with NPC deputies who are sitting in on the 26th session of the 14th NPC Standing Committee in Beijing, capital of China, Dec. 29, 2026. (Xinhua/Pang Xinglei)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20533901.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534297.html</guid>
     </item>
     <item>
-      <title>Retail penetration rate of over 70 pct signifies fundamental shift in China's new-energy passenger vehicle market</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20534172.html</link>
-      <description>Published: 2026-12-29
+      <title>Annual throughput of Yantai Port surpasses 500 mln tonnes</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534366.html</link>
+      <description>Published: 2026-12-30
 
-Retail penetration rate of over 70 pct signifies fundamental shift in China's new-energy passenger vehicle market
-Photo shows new energy vehicles rolling off the production line at Chinese automaker Leapmotor's intelligent manufacturing base in Jinhua, east China's Zhejiang province. (Photo/Jin Sicheng)
-China's retail penetration rate for new-energy passenger vehicles exceeded 70 percent for the first time in November 2026, according to the latest data from the country's National Bureau of Statistics (NBS).
-This means that seven out of every 10 passenger vehicles sold at retail in China were new energy vehicles (NEVs).
-The figure underscores a rapid transformation in China's auto market. In July 2024, the retail penetration rate of NEV passenger vehicles first surpassed 50 percent, ending the long-standing dominance of conventional fuel-powered vehicles.
-This acceleration has been driven by rapid breakthroughs in core technologies, particularly in electrification and intelligent systems.
-Advanced chassis technologies, including dual-chamber air suspension and continuously variable damping shock absorbers, which were once exclusive to luxury vehicles priced at around 1 million yuan ($149,121.3), are now making their way into mainstream models. This allows more consumers to enjoy improved ride comfort and handling.
-Simultaneously, charging infrastructure has evolved dramatically. Ultra-fast, megawatt-class charging and AI-optimized smart charging networks have reduced recharge times to just five to nine minutes, narrowing the gap between electric refueling and traditional petrol stops and substantially alleviating range anxiety.
-Intelligence and connectivity are also becoming increasingly accessible. Vehicles like the Leapmotor A10 offer urban navigation-assisted driving powered by LiDAR at prices below 100,000 yuan.
-Meanwhile, smart cockpits are evolving into mobile living spaces, with features such as one-touch bed conversion, face-to-face seating configurations, and an electrically elevating roof that expands the cabin's vertical space.
-Together, these advances in hardware, charging efficiency, and intelligent systems have significantly enhanced the overall driving experience of NEVs. NEVs' distinct advantage over conventional gasoline-powered vehicles has become a fundamental reason why consumers choose NEVs.
-Economic factors further accelerate adoption. Amid geopolitical tensions that have triggered volatility in global oil prices, the operating costs of traditional vehicles continue to climb. In contrast, NEV owners who charge at home typically spend only around 100 yuan per month on electricity, delivering substantial long-term savings.
-This pronounced cost advantage is reshaping consumer preferences across income segments.
-Supportive infrastructure has played a critical role in scaling demand. By the end of October 2026, China had more than 25.39 million electric vehicle charging connectors nationwide, up 36.2 percent year on year, bringing the national vehicle-to-charging pile ratio to approximately 1.93:1.
-Visitors experience new energy vehicles at the 2026 Hefei International New Energy Vehicle Exhibition held in Hefei, east China's Anhui province, Oct. 1, 2026. (Photo/Zhou Xiaoqin)
-More than 98 percent of expressway service areas were equipped with charging facilities, while high-power fast-charging networks continued to expand.
-Battery swapping is also gaining momentum. Chinese electric vehicle (EV) manufacturer NIO and the country's battery giant CATL have established approximately 7,000 battery-swapping stations, with 15 battery-swappable models already on the market.
-An increasingly extensive and diversified energy replenishment network is taking shape, with charging and battery swapping services spanning urban centers and expressways, providing essential infrastructure for the large-scale adoption of NEVs.
-The fact that NEVs now account for more than 70 percent of monthly retail sales of passenger vehicles serves as a vivid illustration of the transformation and upgrading of China's auto industry and reflects broader changes in the global automotive landscape.
-It demonstrates that only by strengthening the supply foundation through technological innovation, guiding market demand by building consumer consensus, and improving the industrial ecosystem with a holistic vision can industries gain the initiative in the new round of industrial transformation.
-An automated charging robot charges a new energy vehicle at an ultra-fast charging station in Shapingba district, southwest China's Chongqing municipality. (Photo/Sun Kaifang)
-Standing at a new starting point marked by the 70-percent market penetration rate, China's auto industry is moving from growth in market size toward improvements in quality and competitiveness.
-As standards for innovative design, testing, and validation continue to rise, quality control across the industrial chain improves, and localization efforts in overseas markets deepen, Chinese NEVs are expected to embrace broader opportunities for development worldwide.
+Home&gt;&gt;
+		
+Annual throughput of Yantai Port surpasses 500 mln tonnes
+ (Xinhua) 08:49, December 30, 2026
+A container is transferred at Yantai Port in east China's Shandong Province, Dec. 29, 2026. (Photo by Zhang Chao/Xinhua)
+YANTAI, Dec. 29 (Xinhua) -- As of Dec. 29, the annual cargo throughput of Yantai Port has surpassed 500 million tonnes.
+A drone photo taken on Dec. 29, 2026 shows cargo ships at Yantai Port in east China's Shandong Province. (Photo by Tang Ke/Xinhua)
+An aerial drone photo taken on Dec. 29, 2026 shows vehicles to be exported at Yantai Port in east China's Shandong Province. (Photo by Zhang Chao/Xinhua)
+A drone photo taken on Dec. 29, 2026 shows cargo ships at Yantai Port in east China's Shandong Province. (Photo by Zhang Chao/Xinhua)
+(Web editor: Zhang Kaiwei, Zhong Wenxing)
+		About People's Daily Online |  Join Us | Contact Us
+		
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20534172.html</guid>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534366.html</guid>
+    </item>
+    <item>
+      <title>Cross-Strait exchanges deepen, bringing new opportunities for people on both sides</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534350.html</link>
+      <description>Published: 2026-12-30
+
+Cross-Strait exchanges deepen, bringing new opportunities for people on both sides
+The 18th Straits Forum is held in Xiamen, southeast China's Fujian Province, June 13, 2026. (Xinhua/Lin Shanchuan)
+BEIJING, Dec. 29 (Xinhua) -- When Taiwan-based actor Lin Dian-chang turned to social media for help tracing his ancestral hometown, described in his family records as "under a tree in a sweet potato field," he was surprised to find the answer just two days later.
+Netizens on the mainland searched historical records and contacted local relatives to help him find the location in today's Chenghai District of Shantou, Guangdong Province.
+During this year's Dragon Boat Festival in June, Lin visited the Lin family ancestral hall in Chenghai and paid tribute to his ancestors.
+His experience was among a growing number of stories shared online this year by young people from Taiwan seeking to reconnect with their ancestral roots, with mainland netizens offering clues and assistance.
+Such personal encounters have formed part of a broader expansion of cross-Strait exchanges in 2026, as the mainland stepped up efforts to promote cooperation with Taiwan in culture, tourism, business and other fields, while introducing measures to facilitate travel and support Taiwan residents and businesses seeking opportunities on the mainland.
+The mainland recorded 2.85 million visits by Taiwan residents in the first half of the year, up 24.9 percent year on year, while cross-Strait trade reached about 378.6 billion U.S. dollars in the first 11 months, up 32.7 percent year on year, official figures showed.
+VIBRANT PEOPLE-TO-PEOPLE EXCHANGES
+Cultural performances, tourism and business activities have provided more opportunities for people on both sides of the Taiwan Strait to interact.
+The Xiaobaihua Yue Opera Troupe from east China's Zhejiang Province brought its productions to Taiwan for a four-day run in late February.
+On the night of the last show, more than 100 audience members stayed outside the theater in central Taipei after watching the performances, cheering and applauding the young mainland actors. Some fans had queued up early to meet their favorite performers, while messages circulated online urging the troupe to "come to Taiwan every year."
+Tourism is also gaining momentum. People from Taiwan traveled to different corners of the mainland, visiting scenic destinations, exploring technological landmarks and experiencing local culture and everyday life.
+In the first three quarters, Fujian Province, a major destination for Taiwan residents and businesses, recorded nearly 2.34 million passenger trips between the province and Taiwan, up 21.4 percent year on year.
+By Dec. 5, the annual passenger traffic on the Xiamen-Kinmen ferry service had exceeded 2 million, setting a record since the route began operating.
+Nearly 6,000 people from Taiwan attended the 18th Straits Forum in Fujian, despite warnings and restrictions from Taiwan authorities, while more than 800 entrepreneurs, business representatives and experts from both sides attended the 2026 annual conference of the Cross-Strait CEO Summit to discuss opportunities for industrial cooperation.
+In sports, the Fujian Sharks, the first baseball team jointly formed by players from Fujian and Taiwan, finished third in the final of a major mainland baseball league in 2026.
+Busier cross-Strait travel is partly due to the mainland measures to facilitate travel for Taiwan residents. The number of mainland ports authorized to issue single-entry travel permits for Taiwan residents has risen to 100, from the northwestern border regions to the southeastern coast.
+In Fujian, first-time Taiwan visitors arriving through Xiamen can receive a service package offering free access to buses, subways, as well as ferries to the Gulangyu Island, for seven days.
+TAIWAN YOUTH TAKING ROOT ON MAINLAND
+Young people have emerged as an important driving force behind cross-Strait exchanges, with cultural activities, educational programs and business ventures providing more opportunities for interaction.
+At various youth exchange programs, young participants exchanged views on traditional Chinese culture and emerging technologies, while entrepreneurial bases across the mainland provided platforms for young people from both sides to work together.
+The outline of the mainland's 15th Five-Year Plan (2026-2030) calls for continued efforts to create better conditions for Taiwan young people to pursue their dreams and build their careers on the mainland.
+The mainland's growing digital economy, artificial intelligence, and advanced manufacturing sectors are opening new opportunities for Taiwan youths in internships, employment, and entrepreneurship.
+Chen Huei-jen, a Taiwan entrepreneur born in the 1990s, has established a business in Hefei, capital of Anhui Province, focusing on the research and development and production of integrated circuit trays.
+She said the city's industrial clusters offered close cooperation with suppliers and other business partners. Supportive measures, including performance-based incentives and subsidies for housing rentals and purchases, also helped ease the burdens of starting a business.
+"My company's revenue rose 50 percent year on year in the first half of 2026," Chen said. "The vast mainland offers broad prospects and opportunities everywhere. I believe more and more young people from Taiwan could find a platform for development here."
+TANGIBLE LIVELIHOOD BENEFITS
+Improving people's livelihoods has remained a central objective of the mainland's efforts to promote cross-Strait exchanges and integrated development.
+On April 12, the mainland unveiled 10 policy measures to promote cross-Strait exchanges and cooperation. Their implementation has since expanded opportunities for Taiwan residents and businesses in the mainland market.
+Agricultural and fishery products from Taiwan, including pomelos, custard apples and tea, have appeared at exhibitions and on supermarket shelves, in traditional markets and on e-commerce platforms across the mainland.
+On Nov. 16, a shipment of 2,500 kg of fourfinger threadfin arrived at Xiamen Port from Taiwan. Two days later, the seafood was unpacked at the Jingshen Seafood Market in Beijing, becoming the first Taiwan fishery products to reach the city's market this winter.
+"The 10 measures had significantly facilitated customs clearance for Taiwan fishery products, allowing fresh seafood to reach consumers in the shortest possible time," said Yang Chun-chang, a Taiwan entrepreneur running a seafood export-import company in Fujian.
+In the first three quarters of 2026, the mainland's imports of agricultural products from Taiwan increased 18.5 percent year on year, with imports of fishery products rising 35.5 percent.
+"The 10 measures fully align with the common interests of people on both sides of the Strait," said Sheng Jiuyuan, director of the center for Taiwan studies at Shanghai Jiao Tong University.
+These measures, he said, are pragmatic steps to promote the peaceful development of cross-Strait relations and deepen integrated development, with benefits reaching farmers and fishermen, small and micro businesses, young people and other groups in Taiwan.
+Efforts to deepen economic ties have also extended to industrial standards, financing and trade facilitation.
+The Fujian provincial government put into practice a set of regulations to promote common standards between the mainland and Taiwan early this year. By November, relevant parties on both sides had jointly developed and implemented 390 common standards.
+In November, the State Council Taiwan Affairs Office and the Export-Import Bank of China signed an agreement in Beijing to expand financial support for Taiwan businesses and deepen cross-Strait economic integration in the next five years.
+Toward the end of the year, the mainland issued a preferential tax policy covering all enterprises, including Taiwan-invested ones, in an experimental zone in Pingtan, Fujian Province.
+Local governments have also stepped up efforts to improve public services for Taiwan residents.
+Fujian has continued to improve administrative services through digital platforms designed for Taiwan residents and businesses. Hunan Province has streamlined the recognition of professional qualifications obtained in Taiwan, while Guangdong and Anhui have worked to extend equal treatment to Taiwan residents in areas including education, healthcare, elderly care and social assistance.
+With more extensive cross-Strait exchanges and cooperation, people on both sides will share greater benefits, while Taiwan residents will have broader development opportunities, said Zhu Songling, a professor of Taiwan studies at Beijing Union University.
+"Like rivers flowing into the sea, the overall trend cannot be reversed," said Wu Chia-ying, executive vice president of the Association of Taiwan Investment Enterprises on the Mainland, talking about cross-Strait exchanges.
+He said people on both sides of the Strait could further expand cooperation and strengthen emotional bonds through closer interaction, so that integrated development and shared benefits will help build greater consensus and pool strength for a common future.
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534350.html</guid>
+    </item>
+    <item>
+      <title>Chinese President Xi Jinping to deliver 2027 New Year message</title>
+      <link>https://en.people.cn/n3/2026/1230/c90000-20534444.html</link>
+      <description>Published: 2026-12-30
+
+Home&gt;&gt;
+		
+Chinese President Xi Jinping to deliver 2027 New Year message
+ (Xinhua) 10:19, December 30, 2026
+BEIJING, Dec. 30 (Xinhua) -- Chinese President Xi Jinping will deliver a New Year message at 7 p.m. Thursday to ring in 2027.
+It will be broadcast by major TV and radio channels of China Media Group, and the websites and new media platforms of major news organizations including the People's Daily and Xinhua News Agency.
+(Web editor: Zhang Kaiwei, Zhong Wenxing)
+		About People's Daily Online |  Join Us | Contact Us
+		
+Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
+      <guid isPermaLink="false">https://en.people.cn/n3/2026/1230/c90000-20534444.html</guid>
     </item>
     <item>
       <title>Exploring the unknown together: China's scientific ties with world</title>
@@ -256,43 +284,6 @@ An aerial drone photo taken on Dec. 28, 2026 shows a train running on the Yinchu
 An aerial drone photo taken on Dec. 28, 2026 shows a launching ceremony of the Yinchuan-Bayanhot railway at Bayanhot Railway Station in Bayanhot, north China's Inner Mongolia Autonomous Region. With train K9668 pulling out of Bayanhot Railway Station, the railway linking Yinchuan in northwest China's Ningxia Hui Autonomous Region and Bayanhot in north China's Inner Mongolia Autonomous Region officially opened on Monday, ending an era of no railway connections in Bayanhot Town. The main line of the Yinchuan-Bayanhot railway stretches 111.106 kilometers, cutting the travel time between the two places from about two hours to roughly 50 minutes. (Xinhua/Wang Peng)
 Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
       <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20533911.html</guid>
-    </item>
-    <item>
-      <title>Safeguarding peace and stability, and being a builder of world peace</title>
-      <link>https://en.people.cn/n3/2026/1229/c90000-20534109.html</link>
-      <description>Published: 2026-12-29
-
-Safeguarding peace and stability, and being a builder of world peace
-Recently, the 25th Chinese peacekeeping contingent to the United Nations Interim Force in Lebanon (UNIFIL) departed for southern Lebanon to carry out a United Nations (UN) peacekeeping mission.
-Braving the dangers of conflict, China's Blue Helmets safeguard world peace through their dedication and demonstrate their sense of responsibility as UN peacekeepers through concrete actions, showing China's firm commitment to safeguarding peace.
-"China is the engine of world peace." This assessment by Jean Christophe Iseux von Pfetten, chairman of the Institute for East-West Strategic Studies in the United Kingdom, echoes a broader view in the international community: Despite a volatile international security situation, China has remained firmly committed to peaceful development and responded to global uncertainties with the stability of its own development, becoming a key force in safeguarding world peace and stability.
-Around the world, regional conflicts continue unabated and the global peace deficit keeps widening.
-According to the Global Peace Index 2026 released by the Institute for Economics and Peace (IEP), an Australia-based global think tank, the average level of global peacefulness deteriorated by 0.7 percent over the previous year, marking the 12th consecutive year of decline.
-Security challenges have long transcended national borders. Humanity is living in an indivisible security community, and no country can remain insulated from threats to peace.
-In the face of increasingly acute security dilemmas, the questions of "What is happening to the world, and what should we do?" call for prompt, concerted efforts by the international community to find solutions.
-By implementing the Global Security Initiative (GSI), China has contributed its solutions for addressing the global peace deficit.
-Since its launch four years ago, the GSI has been incorporated into more than 180 bilateral and multilateral documents and received support from over 130 countries and regional and international organizations.
-The initiative advocates a vision of common, comprehensive, cooperative, and sustainable security. It calls for a new path to security featuring dialogue over confrontation, partnership over alliance, and win-win over zero-sum. It also calls for a balanced, effective, and sustainable security architecture, fostering an increasingly broad international consensus.
-Guided by the GSI, China has put forward a four-point proposal on promoting peace and stability in the Middle East, four principles to be followed to push for the resolution of the Palestinian question, a four-point proposal on building a new security architecture in the Middle East via upholding a vision of common, comprehensive, cooperative and sustainable security, and four principles for the constructive participation of all parties in the settlement of hotspot issues in Africa.
-These proposals have played a constructive role in easing tensions, addressing pressing challenges, and bringing international hotspot issues back to the track of political settlement.
-Brazilian magazine Revista Fórum noted that China treats all countries as equals and calls for disputes to be resolved through diplomatic dialogue rather than violence. This sincere commitment, it said, has made China a reliable force for peace in a turbulent world.
-By balancing development and security, China has helped lay a solid foundation for lasting world peace.
-Peace and development are like the two wheels of a cart and the two wings of a bird, and have long been the enduring aspirations of humanity. China has consistently sought to address security challenges through development, striving to eliminate the conditions that give rise to conflict at their roots.
-In Lebanon, Chinese peacekeepers have installed solar-powered streetlights in towns and villages and provided free medical services, bringing warmth and hope to communities living on the edge of conflict.
-At the China International Import Expo, Afghan handmade carpets, Sudanese sesame seeds, and Iranian rose essential oils have all been well received, demonstrating the role of China's super-large market in helping people in various countries improve their livelihoods.
-China remains committed to expanding the scope of cooperation and creating more opportunities for development. By doing so, it is helping shift the security paradigm away from zero-sum thinking and confrontation toward mutual benefit and win-win cooperation, injecting lasting endogenous momentum into efforts to build a stronger foundation for regional peace.
-By promoting sound interactions among major countries, China has also helped anchor global strategic stability.
-Peace among major countries brings stability to the world. Major countries bear special responsibilities and should play a greater role in addressing global challenges and safeguarding world peace and stability.
-Some countries view relations among major countries with a Cold War mentality, deliberately stoking bloc confrontation and exaggerating the risks of conflict, posing serious challenges to world peace.
-In response to the widespread expectation that relations among major countries will return to a positive track, China has consistently upheld the principles of mutual respect, peaceful coexistence and win-win cooperation, and worked to promote coordination and sound interactions among major countries.
-This year, the heads of state of China and the U.S. have met four times, as have the leaders of China and Russia. The leaders of China, Russia and the U.S. have also held their first-ever trilateral face-to-face summit, a meeting of historic significance. Relations among major countries have thus become a major topic of global discussion.
-China's proactive efforts to explore ways for major countries to coexist peacefully demonstrate the vision and sense of responsibility of a major country committed to safeguarding world peace.
-Malaysian Prime Minister Anwar Ibrahim noted that China's efforts would help ensure and open up space for meaningful dialogue and mutual understanding, contributing to lasting peace and harmony.
-The values of cherishing harmony and seeking harmonious coexistence have been deeply rooted in Chinese civilization for thousands of years. They also underpin China's unwavering commitment to peaceful development.
-No matter how the international landscape may evolve, China will remain a builder of world peace, a contributor to global development, and a defender of the international order.
-Through its own steady development, China will continue to contribute to global peace and tranquility and work with all countries to safeguard our shared home, the planet Earth.
-Copyright © 2026 People's Daily Online. All Rights Reserved.</description>
-      <guid isPermaLink="false">https://en.people.cn/n3/2026/1229/c90000-20534109.html</guid>
     </item>
   </channel>
 </rss>
