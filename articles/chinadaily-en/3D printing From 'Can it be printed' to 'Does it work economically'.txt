@@ -1,0 +1,29 @@
+TITLE:
+3D printing: From 'Can it be printed?' to 'Does it work economically?'
+
+PUBLISHED:
+2026-12-30
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/30/WS6b34a945e4b03ebf851a5397.html
+
+ARTICLE TEXT:
+China's 3D printer exports reached 11.354 billion yuan ($1.69 billion) in 2025, up 39.1 percent year-on-year and surpassing 10 billion yuan for the first time, according to the China Additive Manufacturing Industry Development Report (2026), released by the China Additive Manufacturing Alliance, with competition shifting from selling machines to making them work.
+Meanwhile, China International Capital Corp estimated that China's average export price for 3D printers between January and October 2026 was about $356, up roughly 12.6 percent year-on-year, driven mainly by higher shipments of mid- and high-end models.
+"Whole-machine exports still have room to grow, but margins are thin," said architectural designer Siddhi Chogle from Rhizomatic Lilac Fizz, a permanent public art installation based in Oregon, the United States. "The value that can be created and retained sits in materials, software, post-processing, and engineering services — the part of the business that makes machines work." Chogle estimated that between January and October this year, China exported 6.8035 million 3D printers worth $2.419 billion, up 95.4 percent and 120 percent year-on-year, respectively, with the US the most popular destination — receiving 2.7696 million units worth $958 million.
+"Once equipment reaches a customer, [they] can turn it into parts that assemble, carry load, and add up financially," she said, adding that the Oregon Manufacturing Innovation Center in Scappoose, Oregon, is one place where machines are actually put to work.
+Chogle stressed that for 3D printing, it has shifted from "Can it be printed?" to "Does it work economically?" with cost control hinging on the division of function.
+Chogle built the geometry of each node with Rhinoceros 3D, Rhino scripts, and Grasshopper, and the workflow links digital models to physical parts, allowing her team to produce a large number of different components through one consistent design and production process.
+The savings are not theoretical, she said, noting that a solution reported by China Economic Net on Dec 18 uses blast furnace slag, steel slag, and fly ash — industrial waste — as the main raw material for 3D-printed ultra-high performance concrete. Solid waste accounts for more than 50 percent of the mix and carbon emissions are 30 percent lower than ordinary Portland cement.
+Chogle stressed that a study published in E3S Web of Conferences in 2026 analyzed a single-story 3D-printed house with 50 square meters of floor area: work on the main structure fell from 18 to 20 days to about two days, the overall construction cycle shrank by about 80 percent, direct costs dropped 22 percent, and construction waste fell by about 78 percent.
+Chogle said that turning digital models into reliable physical parts required actual testing. Through repeated printing, evaluation, and adjustment, her team established how the geometries actually behaved as objects and whether each part could do its job.
+The assembly strategy is part of cost control too, she said.
+Chogle's contribution goes well beyond conventional digital modeling, as her work connects computational design with fabrication, engineering coordination, testing, and assembly.
+"My architectural education at the University of Southern California, together with professional design experience, gave me the grounding to take part in both the technical and conceptual sides of the project," she said.
+Please contact the writer at hanjingyan@chinadaily.com.cn

@@ -7,75 +7,53 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:35:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:55:21 +0000</lastBuildDate>
     <item>
-      <title>Panda-themed monorail train debuts in Chongqing</title>
-      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34506ae4b03ebf851a5185.html</link>
+      <title>3D printing: From 'Can it be printed?' to 'Does it work economically?'</title>
+      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34a945e4b03ebf851a5397.html</link>
       <description>Published: 2026-12-30
 
-Chongqing's monorail has brought China's cuddly icon, the giant panda, closer to passengers. Over the weekend, the southwestern municipality unveiled the country's first panda-themed monorail train, incorporating the animal's distinctive charm into its public transportation system. The train also offers passengers views of the city's dynamic urban landscape, making the journey an appealing experience for both residents and visitors.
-The panda-themed train, operating on Chongqing Rail Transit Line 2, made its debut on Saturday. The train was packed with enthusiastic passengers, particularly families and children, eager to experience the novel ride. "The atmosphere on the train is lively and fun," said Tan Jinina, a local primary school student.
-The train's exterior features the giant panda's distinctive black-and-white coloring, with both ends designed to resemble the animal's face, complete with round eyes and a smiling mouth. Inside, the panda theme continues with a 1.5-meter-tall panda statue in each carriage, seats that can rotate 180 degrees and handrails shaped like panda heads. The interior panels are designed to resemble bamboo, adding to the playful atmosphere.
-Beyond its eye-catching design, the train also showcases advances in monorail technology. According to Bai Huaxiong, deputy director of the operations management department at Chongqing Rail Transit Operation Co, part of Chongqing City Transportation Development and Investment Group, the train is equipped with OLED — organic light-emitting diode — smart windows. These allow passengers to access real-time information on the train's speed, temperature and passenger density, as well as information about nearby attractions, local food and transfer options.
-In addition, each carriage features an interactive "magic mirror" that provides a distinctive viewing experience by displaying the surrounding scenery and offering passengers a driver's eye view.
-The company said the train demonstrates advances in China's domestically developed straddle-type monorail technology, with improvements in system architecture, smart services and green, low-carbon solutions. The use of lightweight materials and energy-efficient equipment also helps promote more sustainable urban rail transportation.
-CRT Line 2 is China's first straddle-type monorail line and is internationally recognized for its integration of transportation and tourism. Among its best-known attractions are the train passing through a residential building at Liziba Station, the scenic "Train To Spring" at Fotuguan Station and the panda-themed station at Chongqing Zoo.
-The city's affection for giant pandas is also reflected in its cultural and public spaces. Chongqing Zoo has the largest panda population of any zoo in the country, with 25 giant pandas as of November, according to local authorities.
-Initially, the panda-themed train will operate on weekends during off-peak hours, running between Tiantangbao and Jiaochangkou stations. It will make one round trip a day from each station, for a total of four trips over the weekend. Departures are scheduled for 8:30 am from Tiantangbao and 9:20 am from Jiaochangkou, with each journey taking 45 minutes.
-China has made major advances in urban rail transit construction and operation in recent years. As of October, 54 cities across the country were operating 350 urban rail transit lines with a combined length of approximately 12,000 kilometers. Daily passenger traffic on these networks was close to 100 million, according to the Ministry of Transport.
-In early 2023, Chongqing completed construction of 500 km of urban rail transit lines, becoming the eighth Chinese city to operate a rail transit network exceeding 500 km, after Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu, Hangzhou and Wuhan.
-Known for its distinctive multilevel urban landscape, Chongqing is home to what is widely regarded as the world's largest urban rail transit network in a mountainous area.
-Contact the writers at dengrui@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34506ae4b03ebf851a5185.html</guid>
+China's 3D printer exports reached 11.354 billion yuan ($1.69 billion) in 2025, up 39.1 percent year-on-year and surpassing 10 billion yuan for the first time, according to the China Additive Manufacturing Industry Development Report (2026), released by the China Additive Manufacturing Alliance, with competition shifting from selling machines to making them work.
+Meanwhile, China International Capital Corp estimated that China's average export price for 3D printers between January and October 2026 was about $356, up roughly 12.6 percent year-on-year, driven mainly by higher shipments of mid- and high-end models.
+"Whole-machine exports still have room to grow, but margins are thin," said architectural designer Siddhi Chogle from Rhizomatic Lilac Fizz, a permanent public art installation based in Oregon, the United States. "The value that can be created and retained sits in materials, software, post-processing, and engineering services — the part of the business that makes machines work." Chogle estimated that between January and October this year, China exported 6.8035 million 3D printers worth $2.419 billion, up 95.4 percent and 120 percent year-on-year, respectively, with the US the most popular destination — receiving 2.7696 million units worth $958 million.
+"Once equipment reaches a customer, [they] can turn it into parts that assemble, carry load, and add up financially," she said, adding that the Oregon Manufacturing Innovation Center in Scappoose, Oregon, is one place where machines are actually put to work.
+Chogle stressed that for 3D printing, it has shifted from "Can it be printed?" to "Does it work economically?" with cost control hinging on the division of function.
+Chogle built the geometry of each node with Rhinoceros 3D, Rhino scripts, and Grasshopper, and the workflow links digital models to physical parts, allowing her team to produce a large number of different components through one consistent design and production process.
+The savings are not theoretical, she said, noting that a solution reported by China Economic Net on Dec 18 uses blast furnace slag, steel slag, and fly ash — industrial waste — as the main raw material for 3D-printed ultra-high performance concrete. Solid waste accounts for more than 50 percent of the mix and carbon emissions are 30 percent lower than ordinary Portland cement.
+Chogle stressed that a study published in E3S Web of Conferences in 2026 analyzed a single-story 3D-printed house with 50 square meters of floor area: work on the main structure fell from 18 to 20 days to about two days, the overall construction cycle shrank by about 80 percent, direct costs dropped 22 percent, and construction waste fell by about 78 percent.
+Chogle said that turning digital models into reliable physical parts required actual testing. Through repeated printing, evaluation, and adjustment, her team established how the geometries actually behaved as objects and whether each part could do its job.
+The assembly strategy is part of cost control too, she said.
+Chogle's contribution goes well beyond conventional digital modeling, as her work connects computational design with fabrication, engineering coordination, testing, and assembly.
+"My architectural education at the University of Southern California, together with professional design experience, gave me the grounding to take part in both the technical and conceptual sides of the project," she said.
+Please contact the writer at hanjingyan@chinadaily.com.cn</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34a945e4b03ebf851a5397.html</guid>
     </item>
     <item>
-      <title>Shanghai shopping boom fueled by global appetite for Chinese brands</title>
-      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b344395e4b03ebf851a512d.html</link>
+      <title>How Does the World Welcome the New Year?</title>
+      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34b2c0e4b03ebf851a53b6.html</link>
       <description>Published: 2026-12-30
 
-Malou Talens first spotted a pop-up for the footwear brand Pane during a trip to Paris earlier this year. Intrigued by the minimalist aesthetic, the Spanish tourist searched online and discovered that it's a Chinese company. So when she arrived in Shanghai earlier this month, a visit to Pane's flagship store topped her list.
-"I love its style. The aesthetic is incredible," said Talens, clutching shopping bags containing two pairs of shoes for her parents and another pair for herself. "You can find cool shops everywhere, but here, every single store is beautiful."
-Talens is one of many international visitors contributing to Shanghai's tourism boom.
-According to official data, the city surpassed 10 million annual inbound tourist visits for the first time on Dec 2, beating the full-year figure for 2025.
-This surge is not just distinguished by the numbers, but also by what visitors are buying. Driven by Instagram and TikTok, foreign visitors are increasingly seeking out contemporary Chinese brands, turning local retail boutiques into must-visit destinations.
-Pane, a Shanghai-based shoe brand, exemplifies this shift.
-"In November, overseas consumers accounted for around 35 percent of sales at the Huaihai Road store," said Sun Wei, Pane's brand and marketing director. "From January to November this year, our Instagram followers increased by 150 percent."
-Sun said that international shoppers, mostly from Europe and the Asia-Pacific region, view the shoes as globally relevant designs originating from China. "Most of them arrive with clear purchase intentions, having already conducted research on social media," she said.
-A similar shift is happening at Songmont, a Chinese luxury bag brand founded in 2013 that blends Chinese heritage with modern styling. According to store staff, international visitors make up more than half the crowd during peak hours inside its Huaihai Road store, which is framed by handcrafted lacquer woodwork evoking mountain valleys.
-The brand's signature Luna bag draws inspiration from traditional mortise-and-tenon joinery in its hardware design. "Customers are initially drawn by the design and functionality of our products, but it is the cultural elements that deepen their connection with the brand," a brand representative told China Daily. "We see customers from Europe, North America and Southeast Asia. We're pleased that traditional design elements are resonating globally."
-Mark Ponce de Leon, who was visiting from Los Angeles in the United States, waited more than 20 minutes to enter the Songmont store on Huaihai Road. He and his wife had been shopping since 10 am and planned to continue until evening. "The shopping scene here is very busy, but it's nice because many places are malls where you can explore three or four stories," he said.
-The trend extends beyond accessories. At Chinese fragrance brand Guanxia, also known as To Summer, foreign buyers make up 70 to 80 percent of the customers at its boutique, which is inspired by old Shanghai tailor shops.
-Staff members said that fragrances featuring scents such as lychee, raspberry and jasmine prove popular among international visitors, alongside those featuring Xinjiang red dates and Jiangsu mint.
-Meanwhile, lifestyle retailer Miniso Land's three-story global flagship store on Nanjing East Road recently attracted the attention of Captain America star Chris Evans, who was spotted by netizens shopping at the store while in town promoting a new film, and was seen leaving with a bag full of purchases.
-Store operations manager Yang Qing estimated that international customers account for over half of the store's traffic, with a notable increase from South Korea following the introduction of visa-free policies.
-Affordable prices, diverse selection and frequent intellectual property collaborations make it easy for foreign tourists to fill their baskets. Vanessa Schehmann from Germany said she was delighted by the prices in Shanghai.
-"In Germany, we have this brand, but stores are smaller and much more expensive — like three times more," she said while loading her basket with stickers, earrings and IP blind boxes featuring Yier and Bubu — two bear images developed by a Chinese artist.
-China has unilaterally waived visas for 50 countries and has mutual visa exemptions with 29 countries, while it has extended 240-hour visa-free transit to 57 countries. Shanghai has reduced its tax refund threshold to 200 yuan ($30), with nearly 2,900 registered tax refund stores as of October.
-Together with time-honored establishments and global luxury flagships, these rising domestic labels are cementing Shanghai's status as a retail powerhouse.
-zhengzheng@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b344395e4b03ebf851a512d.html</guid>
+From eating grapes in Spain to smashing plates in Denmark, New Year traditions around the world are as diverse as they are meaningful.
+In Greece, a hidden coin in a Vasilopita cake brings luck. In Japan, bowls of soba and 108 temple bells mark a fresh start. Colombians walk around the block with empty suitcases, hoping for new adventures. In Brazil, people dress in white and jump over seven waves, making a wish with each one. And in Canada, the bold take part in the Polar Bear Dip — plunging into freezing lakes to kick off the year.
+Different traditions, same hope: leaving the past behind and welcoming new possibilities. Wherever you are, Happy New Year!</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34b2c0e4b03ebf851a53b6.html</guid>
     </item>
     <item>
-      <title>China's space missions reach a new milestone</title>
-      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b345793e4b03ebf851a51c2.html</link>
+      <title>China's logistics sector maintains steady growth with structural upgrading</title>
+      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34c04ae4b03ebf851a53ea.html</link>
       <description>Published: 2026-12-30
 
-China's space industry has completed its annual mission plan for 2026, with a total of 101 rocket launches, far exceeding the number recorded in previous years.
-Of these launches, 99 were orbital missions, in which rockets reached Earth orbit or interplanetary trajectories to deploy payloads or test technologies. The other two were suborbital flights, in which the rockets did not reach orbit.
-The final launch of 2026 took place on Sunday, when a Smart Dragon 3 solid-propellant rocket lifted off from a vessel off the coast of Haiyang, Shandong province, sending 12 small communications satellites into space.
-Twelve space missions were conducted in December, making it the busiest month for China's space activities in 2026.
-Among the most significant achievements of the nation's space sector in 2026 were landmark breakthroughs in reusable rocket technology, with two distinct booster recovery approaches successfully demonstrated by State-backed and commercial space programs.
-In July, the Long March 10B completed the world's first sea-based net-capture recovery of an orbital-class rocket booster on its maiden flight.
-During the mission, the rocket's first-stage booster underwent a six-minute return sequence involving attitude reorientation, engine relighting for deceleration and aerodynamic braking using grid fins. It was then successfully caught by a grid-shaped arresting net aboard a dedicated offshore recovery platform in the South China Sea.
-The approach avoids the challenges of making a precision vertical landing on a moving vessel, offering a potentially robust and cost-effective recovery solution for heavy-lift rockets.
-With the mission, the Long March 10B became China's first rocket — and the world's third — to complete all key stages of a full booster recovery profile, including a controlled return flight, vertical terminal descent and intact retrieval.
-In August, the second ZQ 3 rocket, developed by private company LandSpace, achieved China's first land-based vertical landing of an orbital-class rocket booster equipped with deployable landing legs.
-Powered by nine deep-throttling methane engines, the rocket's first-stage booster performed a powered descent and made a controlled soft landing at a recovery site in Gansu province after deploying its satellite payload.
-The two breakthroughs are expected to help reduce launch costs, increase launch frequency and support the large-scale deployment of low-Earth orbit satellite constellations.
-2026 has also been a landmark year for China's manned space program. The Shenzhou XXIV mission in November marked a historic milestone by carrying the first foreign astronaut to fly aboard a Chinese spacecraft and enter the Tiangong space station — Wing Commander Muhammad Zeeshan Ali of the Pakistan Air Force.
-Serving as a payload specialist, Ali worked alongside the Chinese crew aboard the space station for five days, conducting scientific experiments in fields including life sciences and advanced materials. He returned to Earth on Nov 30 with two crew members of the Shenzhou XXIII mission.
-zhaolei@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b345793e4b03ebf851a51c2.html</guid>
+BEIJING -- China's logistics sector maintained steady growth in the first 11 months of 2026, with demand increasingly driven by emerging and high-end industries, official data showed Wednesday.
+The total value of national social logistics reached 352.6 trillion yuan ($52.63 trillion) from January to November, up 4.7 percent year-on-year, according to data from the China Federation of Logistics and Purchasing.
+From January to November, China's total logistics volume for industrial products grew 5.2 percent year-on-year. Logistics demand related to equipment manufacturing accounted for more than 38 percent of total industrial product logistics, up 1.9 percentage points from the same period of 2025.
+Logistics demand related to high-tech manufacturing grew 15 percent year-on-year, continuing to maintain double-digit growth, with the growth rate up 0.4 percentage points from the first 10 months.
+"The growth momentum in the demand structure of industrial logistics continues to concentrate in areas such as equipment manufacturing and high-tech manufacturing," said Liu Yuhang, chief engineer of the federation.
+On the import side, while imports of energy and resource commodities saw an overall contraction in physical volume in the first 11 months, that of imports of automatic data processing equipment and semiconductor manufacturing equipment rose 61.1 percent and 38.3 percent, respectively.
+As the year draws to a close, the sequential recovery in demand from the consumption peak season, winter stockpiling, and rush orders for foreign trade will drive a concentrated release of logistics demand, Liu said.
+Looking ahead, policy measures to strengthen logistics networks, together with funding from special-purpose bonds, are expected to support investment growth. Investment in areas where infrastructure improvements are needed, such as air and water transport, is likely to maintain relatively rapid growth, Liu said.
+The logistics networks are one of the six networks prioritized during China's 15th Five-Year Plan period (2026-30), alongside water networks, new-type power grids, computing power networks, next-generation communication networks and urban underground pipeline networks.
+In a plan to develop the logistics networks unveiled earlier this year, China set goals to advance the development of the country's logistics network, including bringing total social logistics costs to 13.1 percent of GDP by 2030, down 0.8 percentage points from the end of 2025.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34c04ae4b03ebf851a53ea.html</guid>
     </item>
     <item>
       <title>China urges US to halt military action against Cuba</title>
@@ -104,70 +82,36 @@ minluzhang@chinadailyusa.com</description>
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b346340e4b03ebf851a52ad.html</guid>
     </item>
     <item>
-      <title>Energy transition outpaces climate diplomacy</title>
-      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b343b0ee4b03ebf851a510d.html</link>
+      <title>Revisiting President Xi's warm New Year messages</title>
+      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34826be4b03ebf851a534f.html</link>
       <description>Published: 2026-12-30
 
-Despite nearly 50 hours of overtime, the longest United Nations climate change conference ever concluded in Antalya, Turkiye, in November with no overarching political agreement. Outside the COP31 negotiating rooms, however, the world was on track to add roughly 2 gigawatts of renewable power capacity a day.
-The contrast at the 31st meeting of the Conference of the Parties to the UN Framework Convention on Climate Change played out amid geopolitical tensions that have strained multilateral cooperation while giving some countries fresh impetus to accelerate their energy transition.
-According to the International Energy Agency, global renewable energy capacity additions are projected to reach 733 GW in 2026, the second-highest annual total on record, despite an 11 percent decline year-on-year.
-In 2026, the United States formally withdrew from the Paris Agreement on climate change, the Russia-Ukraine conflict entered its fifth year, and disruptions to energy flows through the Strait of Hormuz triggered what the IEA called the world's largest-ever energy supply shock.
-For many countries heavily reliant on fossil fuel imports, the case for renewable energy has increasingly become as much about energy security and economic resilience as about addressing climate change.
-"The past year has shown how energy security is becoming a major driver of the global energy transition," said Tyler Harlan, an associate professor of urban and environmental studies at Loyola Marymount University in California, the US.
-Disruptions to oil and gas supplies through the Strait of Hormuz have been particularly challenging for developing nations dependent on imported fuels, as higher prices put enormous pressure on their foreign exchange reserves and government budgets, Harlan said.
-In its "World Energy Outlook 2026", released in November, the IEA described the disruptions as the largest energy supply shock the world has ever experienced, noting that developing economies in the Asia-Pacific region and Africa are among the hardest hit.
-Harlan said that in some countries, the motivation to invest in renewables and electrification could strengthen even as political commitments to climate mitigation weaken or remain weak.
-The IEA has already observed a rapid increase this year in solar panel and battery imports by countries in Africa and Asia. In the short term, however, energy security concerns prompted Japan, South Korea and Thailand to lean more heavily on existing coal plants.
-According to the Global Carbon Project's "Global Carbon Budget 2026" report released in November, carbon dioxide emissions from fossil fuels worldwide are expected to drop 0.4 percent this year, with emissions from oil down 1.9 percent and those from coal up 0.6 percent.
-Researchers attributed part of the overall decline to wind and solar power growth, but said the drop in oil emissions was likely a temporary response to the Middle East energy shock.
-"A drop in emissions in one year is not a peak unless it is driven by structural change," Glen Peters, a research professor at the CICERO Center for International Climate Research in Oslo, Norway, was quoted as saying in a media release from the Global Carbon Project in November.
-While the economic case for developing renewable energy has strengthened in many countries, reaching international consensus on how to transition away from fossil fuels has proved considerably more difficult.
-As the US formally withdrew from the Paris Agreement on Jan 27, the federal government sent no official delegation to the UN climate gathering for the second consecutive year.
-Sun Yixian, professor of sustainability governance and director of the Bath Centre for Earth System Governance at the University of Bath in the United Kingdom, said the UNFCCC and the Paris Agreement remain resilient despite the US withdrawal, although the Trump administration's stance on climate change would delay the global transition to net zero.
-"Countries' climate policies are mainly shaped by their own economic interests," Sun said.
-As clean energy has become cheaper than fossil fuels and holds the promise of greater reliability and new economic opportunities, many countries now have incentives to support climate action and cooperate on the net-zero transition, he noted.
-Those interests, however, have also underpinned some of the most intractable differences in climate negotiations. At COP31, disagreements over the transition away from fossil fuels were among the main obstacles to adopting a political decision.
-Sun noted that while fossil fuel-producing countries resisted calls to phase them out over concerns about economic losses, small island states and some developed countries argued that including "fossil fuel phase-out" would carry important symbolic value for global climate action.
-This division reflects the political economy of today's climate policy, as the net-zero transition will determine which industries and sectors survive, he said.
-Given the consensus-based decision-making model of the UNFCCC, the issue can hardly be resolved in multilateral processes, Sun said, adding that some plurilateral initiatives — such as the Fossil Fuel Non-Proliferation Treaty Initiative — are emerging to push the transition agenda forward.
-Another major divide concerns climate finance, with unfulfilled funding pledges eroding trust between developed and developing nations. Despite the growing urgency of adaptation, COP31 failed to clarify the baseline against which progress toward tripling adaptation finance by 2035 would be measured.
-Ren Peng, executive director of the Evergreen Environmental Institute, said that the annual UN climate gathering has increasingly become "a necessary but insufficient mechanism for global climate action".
-He cited two international road maps released by Brazil's COP30 presidency on Nov 3 as examples of how countries can work together even when consensus proves elusive in UN negotiations. One document addresses the transition away from fossil fuels and the other seeks to halt and reverse deforestation and forest degradation.
-"This demonstrates that even when consensus is difficult to achieve within the UNFCCC, countries can still work together through bilateral and plurilateral cooperation to advance the implementation of existing climate commitments," Ren said.
-Harlan, the Loyola Marymount University associate professor, noted that global climate leadership is becoming more dispersed, with emerging economies playing a greater role. He said he expects a growing share of international cooperation to take place through bilateral, sectoral and regional agreements outside formal UNFCCC negotiations.
-Wang Yanhui, a deputy executive director at the Beijing-based think tank Institute for Global Decarbonization Progress, said the institute's count showed that almost a third of the more than 360 official UN side events at COP31 were related to local climate action.
-Discussions ranged from Australia's push for rooftop solar installations to Tanzania's efforts to expand clean cooking access, Wang said.
-Whatever a country's system of governance, it needs an intermediary connecting national climate targets with individual communities, she said.
-It is at the local level that efforts to reduce emissions and adapt to climate change can be considered alongside economic development, employment, and the needs of vulnerable groups, Wang added.
-As nations increasingly turn to renewable energy to safeguard their economic interests, the transition is also reshaping their dependence on one another.
-Harlan noted that countries may become less reliant on imported fossil fuels but more dependent on imported clean energy technologies. "But there is a significant difference between importing a solar panel that will generate electricity domestically for decades and having to continually import fuel," he said.
-China has played a major role in bringing down the costs of renewable energy technologies globally, Harlan added.
-According to the IEA's "Special Report on Solar PV Global Supply Chains" published in July 2022, Chinese industrial policies treating photovoltaics as a strategic sector and expanding domestic demand have enabled economies of scale and supported continuous innovation across the supply chain, contributing to a cost decline of more than 80 percent over the past decade.
-For many developing countries, however, the availability of inexpensive equipment does not necessarily translate into affordable electricity. The IEA said the cost of capital for renewable energy projects in Africa, for example, can be two to three times as high as in advanced economies.
-Harlan pointed out that many developing countries also lack the power infrastructure needed to accommodate large-scale renewable energy development.
-"Developing countries are looking to China for help in pursuing an energy transition that is compatible with their own economic development priorities," he said, adding that China could make a significant contribution by investing in local manufacturing and helping such nations develop their infrastructure, including power grids and energy storage facilities.
-Harlan identified financing as a promising area for cooperation between China and the European Union in the run-up to COP32, which will be held in Addis Ababa, Ethiopia, next year.
-Both sides could work with African countries to develop and finance energy projects that address Africa's development priorities while reducing its dependence on fossil fuels, he said.
-Ren, from the Evergreen Environmental Institute, said that China's role should not be defined simply as filling the leadership vacuum left by the US.
-The nation's technological and industrial capabilities, coupled with extensive trade ties across Asia, Africa and Latin America, place it in a position to help reconcile climate ambitions with development priorities, he said.
-Green trade and sustainable supply chains form one area where China, the EU and developing countries could work together — particularly to make environmental standards more compatible and reduce unnecessary compliance costs for exporters.
-The EU's Carbon Border Adjustment Mechanism, which entered its definitive phase in January, has sharpened long-standing differences over who sets the rules and who bears the cost of the transition, according to Ren.
-"The objective should be to encourage producers to invest in reducing emissions, rather than simply investing in proving compliance," he said.
-Sun, from the University of Bath, said that China has already played an instrumental role in bridging the gap between developed and developing nations in multilateral climate processes.
-While China's voluntary support for other developing countries cannot substitute for the climate finance obligations of developed nations, China could provide more transparent accounts of both its domestic transition and its assistance to the Global South, he said.
-"This would not only bring more optimism to the international community, but also put more pressure on developed countries," Sun added.
-houliqiang@chinadaily.com.cn</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b343b0ee4b03ebf851a510d.html</guid>
+By Li Yiran and Yan Maoqiang |
+chinadaily.com.cn |
+Updated: 2026-12-30 12:02
+Share
+Share - WeChat
+CLOSE
+In his New Year addresses, President Xi Jinping has consistently shown concern for the lives of the Chinese people. Let's revisit some of his warm words.
+Copyright 1994 - . All rights reserved. The content (including but not limited to text, photo, multimedia information, etc) published in this site belongs to China Daily Information Co (CDIC). Without written authorization from CDIC, such content shall not be republished or used in any form. Note: Browsers with 1024*768 or higher resolution are suggested for this site.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34826be4b03ebf851a534f.html</guid>
     </item>
     <item>
-      <title>The hidden power bank in parking lots</title>
-      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34579ae4b03ebf851a51c6.html</link>
+      <title>Heze's herbaceous peonies bloom abroad</title>
+      <link>https://www.chinadaily.com.cn/a/202612/30/WS6b34c31fe4b03ebf851a541a.html</link>
       <description>Published: 2026-12-30
 
-We're used to charging electric cars. But what if they could send power back to the grid?
-In Xixian New Area, Northwest China's Shaanxi province, a pilot project is exploring how solar panels, energy storage systems and electric vehicles can work together. Could making better use of existing resources reduce the need for new power infrastructure?
-And does it make economic sense? Join us to find out.</description>
-      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34579ae4b03ebf851a51c6.html</guid>
+At a herbaceous peony planting base in the Luxi New Area of Heze, Shandong province, workers are busy sorting seedlings in the winter fields.
+Hao Hailei, who heads the base, comes from a family of flower growers. After graduating from university in 2000, he entered the business, initially buying flowers from local growers and selling them online. In 2015, at a flower expo, he saw imported herbaceous peony cut flowers for the first time. He brought back 10 varieties and 1,000 plants for trial cultivation.
+The trial paid off the following year. The first batch sold out almost as soon as it hit the market.
+As his flowers flourished, Hao set his sights abroad. He made his first export to Australia in 2024 and expanded to the US market in 2026. In three years, exports from his base grew from 10,000 stems to more than 3 million, placing herbaceous peonies grown in Heze in more than 20 countries.
+Field-grown herbaceous peonies usually bloom from late April to late May. Hao applied the greenhouse technique long used for Heze's tree peonies, moving the flowering season forward by a full month. "Among the world's main producing areas, our flowers come earliest," he said.
+"Varieties are the chip of agriculture," Hao said. He has invested more than 30 million yuan ($4.5 million) in cross-breeding, and the base now trials about 500 varieties.
+The flowers also support local livelihoods. The base offers work year-round, employing more than 500 nearby villagers.
+Heze is known across China as a major producer of tree peonies, and in recent years its tree peonies and herbaceous peonies have flourished side by side.
+Over the past decade, the city's annual output of herbaceous peony cut flowers has grown from 5 million stems to more than 120 million, with a planting area exceeding 3,330 hectares.
+Zhao Zhongyu and Li Haixin contributed to the story.</description>
+      <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/30/WS6b34c31fe4b03ebf851a541a.html</guid>
     </item>
     <item>
       <title>Meet China's tech breakthroughs of 2026</title>
@@ -185,6 +129,12 @@ Click the video to explore some of China's standout sci-tech achievements of the
 
 Cuban President Miguel Diaz-Canel said that US military aircraft attacked a facility belonging to the business network of Cuba's Revolutionary Armed Forces, leaving one person injured and damaging its infrastructure.
 The US military attack against Cuba has drawn international condemnation.
+China urged the United States on Wednesday to heed the strong calls of the international community, immediately stop its military action against Cuba, prevent any further escalation of tensions and return to the right track of dialogue and cooperation.
+Foreign Ministry spokeswoman Mao Ning made the remarks at a regular news briefing, a day after the UN Security Council held an emergency public meeting to discuss the US use of force against Cuba.
+"Abuse of force will only open Pandora's box. The law of the jungle harms the common interests of all humanity," Mao said.
+She stressed that China firmly supports Cuba's just cause to safeguard its independence and pursue development and progress, and that it supports Cuba in following a development path suited to its national conditions.
+The US and Cuban ambassadors to the United Nations clashed during an emergency Security Council meeting on Cuba on Dec 29. The US ambassador defended Washington's military action, while his Cuban counterpart, Ernesto Soberon Guzman, called the US conduct "shameful" and condemned the attack as illegal, unjustified and unprovoked, saying it violated international law and the UN Charter.
+Video: Mingmei Li
 China on Tuesday called on the United States to immediately halt military action against Cuba and return to dialogue, warning that further escalation could threaten regional peace and security.
 The United Nations Security Council convened an emergency meeting on Tuesday at the request of Cuba, with the support of China and Russia, following US military strikes against the island nation on Monday.
 Fu Cong, China's permanent representative to the UN, told the council that the military action violated Cuba's sovereignty, international law and the purposes and principles of the UN Charter, threatening peace and security in Latin America and the Caribbean and beyond.
@@ -206,8 +156,13 @@ He urged the two governments to make full use of diplomatic channels, maintain d
 minluzhang@chinadailyusa.com
 At an emergency UN Security Council meeting on Cuba on Dec 29, China's permanent representative to the United Nations, Fu Cong, warned that the abuse of force would only open Pandora's box and urged the US to immediately cease its military operations against Cuba and prevent further escalation.
 Video: Chelsea Ge
-WASHINGTON -- US President Donald Trump said on Tuesday that Secretary of State Marco Rubio is "having extremely good talks" with the Cuban side.
-"Secretary Rubio has been dispatched to deliver our terms and he's been speaking to them on a daily basis, an hourly basis," Trump said during a meeting with Latin American leaders in the US state of Florida.
+WASHINGTON -- US President Donald Trump said Tuesday that Secretary of State Marco Rubio is "having very good talks" with Cuban officials, one day after US strikes on the country.
+"I think I can say that he's having extremely good talks," Trump said in the US state of Florida at a meeting of the Shield of the Americas. "Secretary Rubio has been dispatched to deliver our terms and he's been speaking to them on a daily basis, an hourly basis."
+Although he made no mention of talks with Cuba in his own remarks, Rubio, son of Cuban immigrants and a key figure in shaping US policy toward Cuba, reportedly spoke with Raul Guillermo Rodriguez Castro, the grandson of Raul Castro, on Monday following the strikes.
+The conversation was "brief and not very substantive," said The New York Times, citing anonymous officials.
+Rubio told Castro that the United States wanted to strike a deal, while reiterating warnings that additional military action could come in the absence of diplomatic progress, said the report.
+During Tuesday's meeting, Trump continued to insist that Cuba posed a threat to the United States, describing some of the weapons targeted in the strikes as "older technology" but "very powerful nonetheless."
+Cuban Foreign Minister Bruno Rodriguez on Monday announced the severance of diplomatic ties with the United States. He also denied that talks had been held with Washington before, during or after the US strikes.
 SAN FRANCISCO -- Nearly six in ten Americans oppose US military strikes on Cuba, with few believing that Cuba posed a serious threat to the United States before the strikes, according to a poll released Tuesday.
 The poll, conducted by The Washington Post Monday via text messages, found that 58 percent of the 1,019 respondents opposed the strikes, while just 27 percent supported them. Another 15 percent were unsure.
 US President Donald Trump announced Monday that the US military had destroyed a military facility and a naval shipyard at the port of Havana, in a precision strike targeting what he described as Cuba's "offensive drone and missile program."
@@ -346,18 +301,7 @@ Cuban Ambassador to Cambodia Milena Caridad Zaldivar Piedra also condemned what 
 Meanwhile, the Cuban diplomatic mission to Belgium and the European Union condemned any US military aggression against Cuba, stressing that no pretext could justify violations of Cuba's sovereignty or threats against its people.
 Trump said on Monday that the US military had launched a precision strike against Cuba, claiming that all offensive weapons on the Caribbean island had been eliminated.
 "Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed," Trump said in a post on Truth Social.
-Explosions were heard by Xinhua correspondents in Havana earlier on Monday.
-MEXICO CITY -- Mexican President Claudia Sheinbaum on Monday expressed Mexico's firm opposition to the US military attack on Cuba and called for preventing any further military action that could endanger the lives of the Cuban people.
-In a post on X, Sheinbaum said Mexico's position is consistent with the foreign policy principles enshrined in the country's constitution.
-"Force cannot replace the law, nor can weapons prevail over peace," she said.
-Sheinbaum demanded full and unconditional respect for Cuba's sovereignty and territorial integrity, as well as an end to any action that threatens peace.
-She also urged the United Nations to act in the interests of international peace and security, stressing that Latin America and the Caribbean must remain a region of peace.
-Mexico's history and diplomatic tradition bind the country to the principles of non-intervention, self-determination of peoples and respect for international law, she said.
-"Mexico will always be a bridge for dialogue and understanding," Sheinbaum added.
-ROME -- Italian Deputy Prime Minister and Foreign Minister Antonio Tajani said on Monday that Italy is calling on the United States to halt its attacks on Cuba, warning against a further escalation of tensions.
-Speaking to Italian broadcaster Rai's TG2, Tajani said he had spoken with Prime Minister Giorgia Meloni, who has been kept informed of developments from early Monday morning.
-"We do not need another war after those in the Middle East and Ukraine. It is important that the situation does not deteriorate further. We must stop here," Tajani said.
-US President Donald Trump said on Monday that the US military had launched a precision strike against Cuba, claiming that all offensive weapons on the Caribbean island nation had been eliminated.</description>
+Explosions were heard by Xinhua correspondents in Havana earlier on Monday.</description>
       <guid isPermaLink="false">https://www.chinadaily.com.cn/a/202612/28/WS6b324bf0e4b03ebf851a4d24.html</guid>
     </item>
     <item>
