@@ -1,0 +1,41 @@
+TITLE:
+China ramps up token factories to power AI-driven economy
+
+PUBLISHED:
+2026-12-30
+
+SOURCE:
+Xinhua English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.news.cn/20261230/a06e43e40945454091f5e005a184d0d0/c.html
+
+ARTICLE TEXT:
+NINGBO, Dec. 30 (Xinhua) -- Inside a token factory in Ningbo City, east China's Zhejiang Province, a row of black server cabinets hums around the clock. On a large screen, token throughput figures flicker and climb in real time, tracing the flow of data as it is processed and transformed to power a growing range of AI applications.
+By bringing together electricity, chips, data and AI models, the facility turns computing resources into tokens, the basic units AI models use to process information. If data is the fuel of the AI era, token factories could well be its power plants.
+"We keep pushing efficiency up and costs down, so that the output of this token factory can reach more regions and more people," said Chen Yeneng, deputy general manager of the Ningbo branch of China Unicom, which houses the facility.
+What is happening inside this factory reflects a broader national push. Across China, token factories are being rolled out to connect computing power, models, data and applications, laying the groundwork for an economic ecosystem built around AI.
+LOWERING BARRIERS TO AI ADOPTION
+For many companies, putting AI to work has traditionally meant making a difficult choice: building their own computing infrastructure, renting computing power, or purchasing services directly from model developers. Each option comes with a price.
+"Building your own computing infrastructure requires heavy investment and carries a high risk of idle capacity," Chen said. Renting computing power reduces the upfront burden, Chen added, but companies still have to contend with technical barriers, rental fees and maintenance costs.
+Token factories offer a different approach. By pooling computing resources and models, they provide standardized services through a unified platform, allowing companies to access AI capabilities without having to build or manage the underlying infrastructure themselves.
+"The rise of token factories means enterprises no longer have to negotiate separately with different model developers," said Zhu Linchao, a researcher at Zhejiang University. "Through a unified gateway, they can select models according to their business needs and pay only for what they actually use."
+The benefits are already taking shape in Ningbo. This year, several local companies have connected to the token factory at the Ningbo branch of China Unicom, tapping into coordinated token services for a range of business needs. Applications range from accelerating research and development and streamlining office workflows to conducting digital pathology analysis.
+Beyond Ningbo, other parts of Zhejiang are also exploring ways to turn token services into broader industrial ecosystems. In August, Zhejiang Data Group established a token operation center covering applications in healthcare, finance, industry, security, consumption and transportation.
+Its ambition is to go beyond providing generic token services and develop solutions tailored to specific industries. "A token operation center cannot be just a 'general supermarket.' It also needs to be a 'specialty store,'" said a person in charge at Zhejiang Data Group.
+Similar efforts are gaining momentum across China, with localities seeking to develop token economies that build on their respective industrial strengths.
+In the Beijing Economic-Technological Development Area, the Chinese capital's first token factory has begun operations, with its first phase designed to handle up to 1.4 trillion tokens a day. East China's Jiangsu Province and south China's Guangdong Province have also introduced policies to foster the token economy and accelerate the development of token factories.
+INDUSTRIAL STRENGTHS FUEL GROWTH POTENTIAL
+The long-term potential of token factories will depend on more than computing capacity. It will also hinge on whether they can tap into sustained demand from the real economy, an area where China has significant advantages.
+With its vast market and comprehensive industrial system, China is seeing growing demand for AI applications as industries accelerate digital transformation. Manufacturing, finance, healthcare, transportation and education are among the sectors that are opening up new opportunities for model inference and token consumption.
+"Enterprises are no longer using AI just to generate text. It is extending into procurement, quality inspection, customer service and research, which should generate sustained token demand," said Wei Dong, general manager of the Yangtze River Delta (Jiaxing) Token Operation Center.
+Manufacturing, in particular, could become a major source of demand. Industrial quality inspection, equipment maintenance, research and design, and supply chain management all offer opportunities for AI deployment.
+These applications do more than consume tokens. They also generate real-world feedback that can help improve AI models, creating a virtuous cycle between computing supply and industrial demand, said Lin Jian, general manager of the intelligent computing center at the Ningbo branch of China Unicom.
+The market potential is reflected in industry forecasts. A research report by China International Capital Corporation, a Chinese investment bank, identifies token factories as one of the fastest-growing and most commercially promising business models for large-model developers in the near term. JPMorgan predicts that China's AI inference token consumption will grow about 370-fold between 2025 and 2030.
+But meeting this rapidly expanding demand will require more than industrial applications. Token generation relies on continuous computing operations, making reliable electricity supplies, affordable energy and efficient resource scheduling essential to the competitiveness of inference services.
+Here, China's energy resources offer another potential advantage. Sheng Shihao, an expert with the consulting committee of the Zhejiang provincial government, said the coordinated development of energy and computing infrastructure could support large-scale token production, particularly given the abundance of wind, solar and hydropower resources in China's western regions.
+Despite opening up new possibilities for the intensive use of computing resources and the large-scale delivery of intelligent services, token factories remain an emerging business model. Observers say challenges include aligning computing supply with actual market demand and establishing reliable standards for measuring, pricing and evaluating tokens.
+"A whole industrial chain will gradually take shape around the production, circulation, trading and governance of tokens," said Zhu. "Whoever breaks through first in computing efficiency, real-world deployment and institutional rules will seize the advantage in the intelligent economy." ■

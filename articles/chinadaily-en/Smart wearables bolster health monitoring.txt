@@ -1,0 +1,34 @@
+TITLE:
+Smart wearables bolster health monitoring
+
+PUBLISHED:
+2026-12-31
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/31/WS6b35af04e4b03ebf851a55c7.html
+
+ARTICLE TEXT:
+BEIJING — When you wake up, your smartwatch has sent your overnight sleep and heart-rate records to your phone. After breakfast, a discreet glucose monitor quietly syncs your blood-sugar curve to an app, turning daily routines into a continuous stream of health data.
+These scenes are becoming increasingly common in China as smart wearables expand into health monitoring, moving beyond step counting and novelty features.
+Market data underscore the change. According to the National Bureau of Statistics, sales of smart wearables at large-scale retailers surged more than 70 percent year-on-year from January to October this year. Separately, an industry research report indicates that China's wrist-worn device shipments grew 20.8 percent in 2025, with health-focused products growing faster than the industry average.
+Product mix is also widening. Smartwatches and fitness bands once dominated the market, but AI glasses, smart rings and smart electrocardiogram garments are now entering the scene, extending health monitoring from the wrist to the whole body.
+Chen Xi, a researcher at the National Development and Reform Commission, said growing demand for fitness, health management and emotional companionship is helping create a more diversified, scenario-based market for smart wearables.
+"Smart wearables can be worn around the clock and generate continuous data, which can significantly improve health assessment," said Zhang Wei, head of Huawei's smart wearables and health business.
+One area where this technology could make a significant difference is blood-pressure management. High blood pressure has long been a major public health challenge. Many people are unaware of their hypertension and only have their blood pressure measured during occasional checkups. Health experts say smart wearables are among the most practical tools for continuous blood pressure monitoring.
+Some Chinese tech companies have already moved blood pressure measurement from the clinic to the wrist. Huawei said its D-series smartwatches have more than 4 million users worldwide, and that Chinese users recorded more than 230 million blood pressure measurements on its devices in 2025.
+For users, the change is tangible. Mr Liu, a sales professional with hypertension, said he only measured his blood pressure occasionally. With a wrist device, nighttime measurements no longer disturb his sleep, and abnormal readings trigger visual alerts. "When I talk to my doctor, I can just show him the report," he said.
+Wearable health monitoring is also expanding beyond blood pressure to other areas, including glucose and cardiac monitoring. Huawei has introduced a coin-sized continuous glucose monitor that tracks blood sugar around the clock, allowing users to check readings in real time on their phone or watch.
+For heart monitoring, a Chinese firm in Harbin, Northeast China's Heilongjiang province, has developed a smart electrocardiogram shirt that enables 24-hour continuous tracking. Unlike traditional tests, it requires no adhesive electrodes or lead wires, and transmits data in real time to hospital systems for doctors to analyze, supporting post-operative assessment, high-risk management and chronic-disease screening.
+The expanding range of applications is attracting companies from outside the traditional wearable-device industry. Ant Group recently unveiled its Afu health bracelet and ring, which can monitor heart rate, sleep and menstrual cycles, while providing artificial intelligence-powered health analysis and services.
+Shao Xuefeng, general manager of a Guangxi Zhuang autonomous region-based technology firm, said its newly launched smart ring weighs just a few grams, supports heart rate, blood oxygen, blood pressure and step count monitoring, and has already received substantial orders.
+As more smart wearables enter the market and obtain medical device certification, industry observers see the sector shifting from consumer gadgets to medical instruments.
+This transformation is supported by advances in chips, sensors, batteries, and algorithms, as well as China's mature supply chain and robust manufacturing clusters.
+The country's 15th Five-Year Plan (2026-30), which prioritizes digital intelligent technologies and data as tools for improving people's well-being, further strengthens the policy framework for health-focused wearable applications.
+Yang Bin, a Tsinghua University expert on smart health, expressed optimism that once smart wearables reach medical monitoring standards, they could be integrated with people's health records to further help improve diagnostic accuracy.
+XINHUA-CHINA DAILY

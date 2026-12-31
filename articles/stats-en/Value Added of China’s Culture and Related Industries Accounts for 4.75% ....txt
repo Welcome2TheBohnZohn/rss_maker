@@ -1,0 +1,51 @@
+TITLE:
+Value Added of China’s Culture and Related Industries Accounts for 4.75% ...
+
+PUBLISHED:
+2026-12-30 15:00:00
+
+SOURCE:
+National Bureau Statistics English
+
+CATEGORY:
+Economic
+
+URL:
+https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966210.html
+
+ARTICLE TEXT:
+Value Added of China’s Culture and Related Industries Accounts for 4.75% of GDP in 2025
+Based on the accounting results, the value added of culture and related industries nationwide in 2025 reached 6.6494 trillion yuan, accounting for 4.75% of the gross domestic product (GDP), up by 0.14 percentage points from the previous year.
+By industry, in 2025, the value added of culture-related services was 4.6604 trillion yuan, accounting for 70.1% of the value added of culture and related industries, an increase of 0.4 percentage points over the previous year; the value added of culture-related manufacturing was 1.2992 trillion yuan, accounting for 19.5%, a decrease of 0.8 percentage points over the previous year; the value added of culture-related wholesale and retail was 689.8 billion yuan, accounting for 10.4%, an increase of 0.4 percentage points over the previous year.
+By nature of activities, in 2025, the value added of the core areas of culture was 4.7486 trillion yuan, accounting for 71.4% of the value added of culture and related industries; the value added of culture-related fields was 1.9008 trillion yuan, accounting for 28.6%.
+Value Added of China’s Culture and Related Industries in 2025
+| Item | Value Added (100 million yuan) | Proportion (%) | 
+| Culture and related industries | 66494 | 100.0 | 
+| By industry |  |  | 
+| Culture-related manufacturing | 12992 | 19.5 | 
+| Culture-related wholesale and retail | 6898 | 10.4 | 
+| Culture-related services | 46604 | 70.1 | 
+| By nature of activities |  |  | 
+| Core areas of culture | 47486 | 71.4 | 
+| News and information services | 9052 | 13.6 | 
+| Content creation and production | 18827 | 28.3 | 
+| Creative design services | 10286 | 15.5 | 
+| Cultural communication channels | 5853 | 8.8 | 
+| Cultural investment and operation | 597 | 0.9 | 
+| Cultural, entertainment and leisure services | 2870 | 4.3 | 
+| Culture-related fields | 19008 | 28.6 | 
+| Cultural auxiliary production and intermediary services | 10321 | 15.5 | 
+| Cultural equipment production | 2039 | 3.1 | 
+| Cultural consumption terminal production | 6648 | 10.0 | 
+| Note: Due to rounding, the subitems may not add up to the aggregate totals. No mechanical adjustments have been made. |  |  | 
+Annotations:
+1. Notes on Indicators
+Culture and related industries refer to the collection of production activities that provide cultural products and culture-related products for the public.
+The value added of culture and related industries refers to the value added created by the production activities of culture and related industries conducted by all resident units in a country within a specific period.
+Resident units refer to economic units that have their center of economic interests within the economic territory of China.
+Production refers to the activities of creating new output of goods and services using inputs of labor, capital, goods and services under the control and organization of institutional units.
+2. Accounting Scope and Classification
+The accounting scope of the value added of culture and related industries includes all cultural and related activities specified in the Classification of Culture and Related Industries (2018).
+By industry category, culture and related industries are divided into culture-related manufacturing, culture-related wholesale and retail and culture-related services. According to the nature of activities, culture and related industries are divided into two parts: the first is the core areas of culture, which refer to production activities centered on culture as their core content, aimed at directly fulfilling people’s spiritual needs through the creation, production, dissemination, and display of cultural products (including goods and services); the second is the culture-related fields, which refer to the activities necessary for the production of cultural products, such as cultural auxiliary production and intermediary services, cultural equipment production and cultural consumption terminal production (including manufacturing and sales).
+3. Accounting Method and Data Sources
+The value added of culture and related industries is calculated using the income-based approach, and the data required for the accounting are sourced from the national economic census data, national economic accounting data, statistical data on culture and related industries, among other sources.

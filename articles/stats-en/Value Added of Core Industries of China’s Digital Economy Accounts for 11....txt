@@ -1,0 +1,38 @@
+TITLE:
+Value Added of Core Industries of China’s Digital Economy Accounts for 11...
+
+PUBLISHED:
+2026-12-30 15:00:00
+
+SOURCE:
+National Bureau Statistics English
+
+CATEGORY:
+Economic
+
+URL:
+https://www.stats.gov.cn/english/PressRelease/202612/t20261230_1966209.html
+
+ARTICLE TEXT:
+Value Added of Core Industries of China’s Digital Economy Accounts for 11.0% of GDP in 2025
+Based on the accounting results, the value added of the core industries of the digital economy nationwide in 2025 reached 15.3423 trillion yuan, accounting for 11.0% of the gross domestic product (GDP).
+By composition of the core industries of the digital economy, the value added of digital technology application was 6.8942 trillion yuan, accounting for the largest share of the total value added of the core industries of the digital economy at 44.9%; that of digital product manufacturing was 5.1497 trillion yuan, accounting for 33.6%; that of digital factor-driven industries was 2.8443 trillion yuan, accounting for 18.5%; that of digital product services was 454.1 billion yuan, accounting for 3.0%.
+Value Added of Core Industries of China’s Digital Economy in 2025
+| Item | Value Added (100 million yuan) | Proportion (%) | 
+| Core industries of the digital economy | 153423 | 100.0 | 
+| Digital product manufacturing | 51497 | 33.6 | 
+| Digital product services | 4541 | 3.0 | 
+| Digital technology application | 68942 | 44.9 | 
+| Digital factor-driven industries | 28443 | 18.5 | 
+| Note: Due to rounding, the subitems may not add up to the aggregate totals. No mechanical adjustments have been made. |  |  | 
+Annotations:
+1. Notes on Indicators
+The core industries of the digital economy refer to economic activities that provide digital technologies, products, services, infrastructure, and solutions to drive the digitalization of industries, as well as those that are entirely reliant on digital technologies and data elements for their operations.
+The value added of the core industries of the digital economy refers to the value added created by the production activities conducted by all resident units engaged in the core industries of the digital economy in China within a specific period.
+Resident units refer to economic units that have their center of economic interests within the economic territory of China.
+Production refers to the activities of creating new output of goods and services using inputs of labor, capital, goods and services under the control and organization of institutional units.
+2. Accounting Classification
+The accounting classification of the core industries of the digital economy is based on the Statistical Classification of Digital Economy and Its Core Industries (2021) and encompasses four major categories: digital product manufacturing, digital product services, digital technology application, and digital factor-driven industries, corresponding to 126 subcategories of national economic industries.
+3. Accounting Method and Data Sources
+The value added of the core industries of the digital economy is calculated based on the Method for Calculating the Value Added of the Digital Economy formulated by the National Bureau of Statistics of China (NBS of China).
+The basic data required for accounting are mainly sourced from national economic census data, relevant statistics on certain domains and national economic accounting data of the NBS of China.

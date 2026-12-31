@@ -1,0 +1,30 @@
+TITLE:
+Shanghai targets world-class AI industry cluster
+
+PUBLISHED:
+2026-12-31
+
+SOURCE:
+China Daily English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://www.chinadaily.com.cn/a/202612/31/WS6b35aa4fe4b03ebf851a5549.html
+
+ARTICLE TEXT:
+Shanghai plans to build a first-class smart industrial cluster with global influence, with the scale of its intelligent industry expected to exceed 850 billion yuan ($127 billion) by 2028, according to officials.
+The ambitions are part of the municipal government's action plan to accelerate the development of the smart economy. The plan outlines 16 key tasks across four areas — computing power, models, scenarios, and the ecosystem — to speed up the deep integration of artificial intelligence with the real economy.
+"By 2028, a world-leading system featuring computing power, model innovation, data supply, and intelligent computing services will take shape, paving the way for the formation of a world-class AI industry cluster with global reach and influence," said Pan Yan, deputy director of the Shanghai Municipal Commission of Economy and Informatization, during a news conference on Tuesday.
+The goals include raising the AI agent adoption rate in key sectors to 85 percent, developing over 100 original intelligent products, incubating over 3,000 AI innovative startups, and putting 20,000 embodied intelligent robots into real-world use, Pan said.
+Liu Wen, an official from the commission's AI development division, said the action plan focuses on three areas: boosting the quantity and quality of supply while lowering costs; promoting the integration of AI into key industrial scenarios with high application value; and coordinating efforts to use AI to drive the transformation of various industries.
+Wang Shaobo, chief engineer of Shanghai Electric Automation Group Co Ltd, said the pilot-scale bases are tasked with cultivating a range of smart products and outstanding companies that can drive the intelligent upgrade of the entire industry chain.
+"We must be capable of delivering integrated industrial intelligence solutions while taking responsibility for promoting open collaboration and building an industrial ecosystem together with our partners," Wang said, adding that this would be the company's future positioning.
+According to Wang, Shanghai Electric, which has a history of more than a hundred years, aims to draw on the valuable experience accumulated by generations of engineers and skilled workers, as well as its factories, equipment and craftsmanship, to help AI understand industry and bring AI into factories.
+Yan Yijun, vice-president of Shanghai-based AI company MiniMax, said the city's strengths lie in its relatively complete industrial foundation, abundant talent and scientific research resources.
+"We look forward to Shanghai further leveraging these advantages, especially by strengthening the synergy between foundational model companies and traditional strong industries, and opening up more real business scenarios to AI companies," Yan said.
+According to Yan, the company is confident in the long-term development of Shanghai's AI industry and hopes that MiniMax can continue to prosper in the city, growing together with upstream and downstream enterprises in the industrial chain.
+To accelerate the development of original intelligent products and businesses, the action plan places emphasis on applying intelligent driving technologies in scenarios such as taxis, heavy trucks and buses.
+Pilot robotaxi services are now available in designated areas of Shanghai. The increased production of intelligent vehicles is expected to benefit local residents' transportation options in the near future, the Shanghai Observer reported.
+wang_ying@chinadaily.com.cn
