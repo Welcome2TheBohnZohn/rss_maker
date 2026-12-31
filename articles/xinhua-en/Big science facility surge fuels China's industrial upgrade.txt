@@ -1,0 +1,34 @@
+TITLE:
+Big science facility surge fuels China's industrial upgrade
+
+PUBLISHED:
+2026-12-31
+
+SOURCE:
+Xinhua English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.news.cn/20261231/9ab5a4f46dd1454cbb438e814313a2c4/c.html
+
+ARTICLE TEXT:
+HEFEI, Dec. 31 (Xinhua) -- Big science facilities are often described as engines of discovery -- vast machines built to explore the fundamental laws of nature.
+In China, however, they are taking on another role. As their numbers grow, these facilities are increasingly becoming the sources of industrial innovation, turning scientific infrastructure into a driver of technological self-reliance and manufacturing upgrading.
+East China's Anhui Province offers a striking example. To date, the province has completed four big science facilities, is building six more, and has three in the pre-research stage, placing it among the leading provinces in China in terms of the number of such facilities.
+Technologies developed in the course of building and operating these major projects have helped Anhui make breakthroughs in over 100 key core technologies, achieve domestic substitution for dozens of high-end instruments and incubate nearly 50 tech companies.
+The immediate value these facilities offer industry is unparalleled observational capability. China's first dedicated synchrotron facility, the Hefei Light Source, now operates at a world-class level of openness, providing customized services to companies in new materials, new energy, and display technologies.
+For instance, defects in optical films are often buried at the microscopic level, making it difficult for conventional testing to pinpoint the faulty layer or processing step. Using synchrotron scattering, spectroscopy, and imaging, the Hefei Light Source helped a local materials company successfully root out the source of its optical film defects.
+But these facilities do more than just give industry a "pair of sharp eyes." Their sheer complexity also pushes domestic suppliers to tackle engineering challenges beyond their previous capabilities, spurring advances across the supply chain.
+Take Hefei's Comprehensive Research Facility for Fusion Technology (CRAFT), a project aiming to become the world's highest-parameter magnetic confinement fusion platform. Building it has posed a series of hard problems for domestic suppliers.
+One of the most difficult components is the Toroidal Field coil case: standing 21 meters high, 12 meters wide and weighing 400 tonnes. It is the largest toroidal field magnet coil case in the world. The team at Shanghai Electric, which took on the task, achieved a series of technical breakthroughs, setting new industry records.
+Similarly, CRAFT's construction prompted Chinese companies to rapidly upgrade their capabilities in superconducting wires, low-temperature stainless steel, and insulation materials.
+Crucially, the hardest step for a new technology is not proving it works, but convincing others to believe it. Big science facilities supply that belief.
+In fusion research, plasma inside the Experimental Advanced Superconducting Tokamak (EAST) reaches over 100 million degrees Celsius -- too hot for any physical probe. During construction, researchers developed a terahertz diagnostic system that "sees through" the plasma from a distance in real time.
+Leveraging this technology and EAST's technical credibility, an Anhui-based company developed an active terahertz human imaging security scanner. It went on to build an intelligent terahertz security platform now in use on Tianjin's metro, with applications at airports, border checkpoints, and in industrial inspection.
+A parallel success story emerged from the construction of the Hefei Light Source. Researchers made breakthroughs in core grating technology, which was spun off into a company in 2020 to industrialize large-aperture, high-precision gratings. Backed by the facility's technical credibility, its products have entered the fields of semiconductor inspection, aerospace equipment, and high-power lasers, achieving domestic substitution for key components of high-end optical instruments.
+What is happening in Hefei reflects a broader national strategy. China now operates or is constructing over 70 major science and technology infrastructure projects, ranking second globally in total scale. Major clusters have already taken shape in Beijing, Shanghai, Hefei, and the Guangdong-Hong Kong-Macao Greater Bay Area.
+As these mega-projects proliferate, experts say China's big science facilities are rapidly evolving from hubs of basic research into engines of disruptive innovation, bottleneck breakthroughs and new quality productive forces.
+"Big science facilities generate a wealth of intermediate technologies during construction and operation," said Song Hong, a researcher with the Anhui provincial government.
+"These don't just serve research -- they translate into real-world applications in medical imaging, semiconductors and precision manufacturing, helping domestic firms achieve self-reliance on critical technologies and creating a virtuous cycle of along-the-way innovation," Song added. ■

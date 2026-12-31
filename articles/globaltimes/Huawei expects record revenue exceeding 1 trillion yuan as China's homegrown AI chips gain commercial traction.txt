@@ -1,0 +1,35 @@
+TITLE:
+Huawei expects record revenue exceeding 1 trillion yuan as China's homegrown AI chips gain commercial traction
+
+PUBLISHED:
+2026-12-31 13:32:00
+
+SOURCE:
+Global Times
+
+CATEGORY:
+PRC Non-Authoritative Media
+
+URL:
+https://www.globaltimes.cn/page/202612/1377241.shtml
+
+ARTICLE TEXT:
+Chip Illustration: Liu Xiangya/GT
+Huawei expects 2026 sales revenue to exceed 1 trillion yuan ($150.1 billion), a record high, the Chinese technology giant said in its New Year message on Wednesday, as Chinese chipmakers accelerate commercial deployment and deepen cooperation with AI model developers to meet growing domestic demand for computing power and reduce reliance on imported chips.
+Huawei's Ascend shipments surpassed 1 million units in 2026, exceeding initial expectations at the beginning of the year, according to figures released by the company earlier this month.
+The developments come as Chinese chipmakers accelerate large-scale commercial deployment and deepen cooperation with domestic AI model developers, opening up fresh opportunities for homegrown processors to replace imported alternatives in an expanding range of applications.
+Cooperation between chipmakers and model developers is increasingly extending to the early stages of model design, software development and computing infrastructure optimization, potentially shortening the time needed to deploy new models on domestic hardware, according to a research report released by Changjiang Securities on Tuesday.
+The shift is already evident in the development of some of China's leading AI models.
+On December 14, Chinese AI company DeepSeek released an updated version of its V4.1 Flash model, which was jointly trained using Nvidia graphics processing units (GPUs) and Huawei's Ascend 950DT chips, the Beijing News reported.
+Moonshot AI's Kimi K3.1 Pro achieved compatibility with Ascend supernodes upon release, while MiniMax worked with Huawei to reduce memory requirements and improve inference efficiency for its M4 model, according to information disclosed at an Ascend open-source software conference on December 12.
+Cambricon Technologies has also achieved day-one compatibility with multiple new models released by SenseTime, Zhipu AI and DeepSeek this year, according to Xinhua Finance.
+Ma Jihua, a veteran technology industry analyst, previously told the Global Times that domestic chipmakers face the challenge of translating faster model adaptation into reliable performance, lower operating costs and sustained market demand.
+Growing demand for domestic computing power is also encouraging Chinese GPU manufacturers to expand their product offerings and accelerate commercial deployment, he added.
+Chinese GPU developer Moore Threads on Tuesday unveiled its next-generation flagship GPU, the MTT S6000, and a data center inference chip, the MTT T1000, at its annual developer conference in Beijing.
+The company also introduced a 100,000-GPU cluster architecture designed to support the training of models with 10 trillion parameters, although the proposed system has yet to undergo commercial validation, according to a company filing.
+Meanwhile, the first phase of a 1,000-GPU computing center developed by China Mobile's Beijing branch, powered by Moore Threads' MTT S5000 GPUs, reached full utilization within its first month of operation in November, Xinhua Finance reported on Monday.
+The growing adoption of domestic processors is reshaping China's AI chip market amid continued US restrictions on advanced semiconductor exports to China.
+China's data center AI accelerator shipments reached approximately 2 million units in the first half of 2026. Nvidia's market share fell to 34 percent, while Huawei’s market share reached 28 percent and domestic suppliers including Alibaba's T-Head, Cambricon and Baidu's Kunlunxin also gained ground, according to media reports citing data from market research firm IDC.
+Despite the progress, domestic chipmakers still face challenges in advanced manufacturing, software compatibility and the costs of migrating AI workloads between computing platforms.
+Huawei also warned in its New Year message that geopolitical uncertainties could lead to prolonged supply constraints affecting advanced semiconductor manufacturing processes, equipment and materials.
+As China's AI applications continue to expand across manufacturing, finance and telecommunications, closer cooperation among chipmakers, model developers and end users could help domestic suppliers improve their products through commercial deployment, lower computing costs and further reduce reliance on overseas technologies, industry observers noted.
