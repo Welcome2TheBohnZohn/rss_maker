@@ -1,0 +1,41 @@
+TITLE:
+China's 2026 AI didn't just go bigger – but better synced to the grid
+
+PUBLISHED:
+2027-01-02
+
+SOURCE:
+CCTV English
+
+CATEGORY:
+Authoritative PRC Media
+
+URL:
+https://english.cctv.com/2027/01/02/ARTIBCQ9RQ2CLA27ZMzjHySV270102.shtml
+
+ARTICLE TEXT:
+China's "Grassland Cloud Valley" is blessed with a cool climate and abundant renewable energy.
+
+It's easy to see why Ulanqab, in north China's Inner Mongolia Autonomous Region, is the setting for a major data-center hub.
+
+A view of a wind farm in Ulanqab, north China's Inner Mongolia Autonomous Region, October 15, 2026. /VCG
+
+An August 2026 Goldman Sachs report called Ulanqab one of the largest and fastest-growing AI computing clusters in China and the Asia-Pacific. It put the city's operating, under-construction and planned data-center capacity commitments at about 12.5 gigawatts in June, up from roughly 1.2 gigawatts of operating capacity in 2025.
+
+By December 29, operating computing capacity reached 220,000 petaflops, over 90% of it intelligent computing, with 109 contracted data-center projects and more than 7 million contracted standard racks.
+
+And the local economy is the better for it. Ulanqab's computing industry generated 6.971 billion yuan (about $1.0457 billion) in the first nine months of 2026, up 34% year on year. Data-center projects employed 5,497 people as of December, 2,435 of whom locals.
+
+Ulanqab is one piece of China's 2026 AI computing buildup. Large domestic clusters came online, while the national computing network worked to link regional resources and match workloads with the power grid.
+
+Intelligent computing capacity reached 2,592 exaflops by late September, up 146% from the year before. A month later, the national supercomputing internet had coordinated resources across 30 plus centers and logged 288 million computing-job submissions. By mid-December, A national monitoring platform had brought 1.45 million petaflops of intelligent computing capacity into view and onboarded more than 20 scheduling operators.
+
+Guo Mingjun, director of the computing economy division at the State Information Center, a part of China's National Development and Reform Commission, said intensive development defines the national computing network linking regions together.Domestic clusters added major scale. In March 2026, Shenzhen completed a 14,000-petaflop cluster built entirely with advanced domestic chips. In July 2026, a 100,000-card AI supercluster using domestic technology began operating in Zhengzhou, a core node on the National Supercomputing Internet platform, where domestic computing makes up over 99% of resources.
+
+Other western hubs are scaling up under the "East Data, West Computing" initiative, which routes suitable workloads to regions with surplus energy and land. By mid-December, Gui'an New Area in Guizhou Province had 27 large data centers and over 179 exaflops of capacity – more than 98% of it intelligent computing. In Zhongwei, Ningxia Hui Autonomous Region, a 500-megawatt solar project directly supplying a data-center base went online in May.
+
+Cross-regional scheduling is being tested to align computing tasks with power prices. In a three-day trial led by State Grid Shanghai Electric Power, operators handled over 280,000 inference requests, generated over 33 million tokens and cut computing-power electricity costs by about 31%.
+
+In east China's Jiangsu Province, Yangzhou has linked 24 computing pools totalling 16,000 petaflops on a citywide platform. Companies can use power-price and carbon data to run flexible workloads when renewable output rises. One local animated micro-drama filmmaker using its own large model on the platform cut computing costs by 70% and raised production efficiency up to ten-fold.
+
+China's expanding computing network is bridging computing supply and industrial demand. From Ulanqab's "Grassland Cloud Valley" to a more integrated national system, the country is scaling computing for coordinated use, wider access, industrial upgrading and new quality productive forces.
